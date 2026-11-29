@@ -1,933 +1,2831 @@
 {
- "flamengo coritiba tera curitiba": {
-  "dia": "2026-11-28",
+ "flamengo coritiba escalacoes": {
+  "dia": "2026-11-29",
   "resultado": {
    "amostra": [
     {
-     "id": "2RLEwOUiWVk",
-     "titulo": "NÃO TEMOS SORTE… MÍDIA PARANAENSE DEBATE CORITIBA X FLAMENGO PELO BRASILEIRÃO!",
-     "canal": "Meu Fla React",
-     "views": 27532,
-     "likes": 766,
-     "comentarios": 5,
-     "publicado": "2026-11-27T15:55:50Z",
-     "duracao_s": 1237,
+     "id": "JtBRnK1TY1s",
+     "titulo": "Escalação do Flamengo para meter o fumo no Coritiba #flamengo #brasileirão",
+     "canal": "FLAFUT10",
+     "views": 57254,
+     "likes": 1042,
+     "comentarios": 8,
+     "publicado": "2026-11-28T12:08:00Z",
+     "duracao_s": 62,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=2RLEwOUiWVk"
+     "url": "https://www.youtube.com/watch?v=JtBRnK1TY1s"
+    },
+    {
+     "id": "LVXZCJd9P98",
+     "titulo": "ESCALAÇÃO DO FLAMENGO X CORITIBA #FLAMENGO #noticiasdoflamengo #mengão",
+     "canal": "Insider FLA",
+     "views": 43448,
+     "likes": 4535,
+     "comentarios": 101,
+     "publicado": "2026-11-28T14:11:43Z",
+     "duracao_s": 67,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=LVXZCJd9P98"
+    },
+    {
+     "id": "IbPtt91M4kw",
+     "titulo": "Escalação do flamengo contra o Coritiba #flamengo #noticiasdoflamengo",
+     "canal": "Nação Rubro-Negra ",
+     "views": 39331,
+     "likes": 2709,
+     "comentarios": 274,
+     "publicado": "2026-11-28T21:57:55Z",
+     "duracao_s": 76,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=IbPtt91M4kw"
+    },
+    {
+     "id": "LdSD-9l77iE",
+     "titulo": "CORITIBA X FLAMENGO AO VIVO COM IMAGEM NA GE TV AO VIVO | JOGO AO VIVO |FLAMENGO NA CAZE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 21164,
+     "likes": 352,
+     "comentarios": 0,
+     "publicado": "2026-11-29T15:47:16Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=LdSD-9l77iE"
+    },
+    {
+     "id": "ZXuEgZXtFYM",
+     "titulo": "PRÉ-JOGO CORITIBA X FLAMENGO AO VIVO! NOVIDADES NA ESCALAÇÃO DO MENGAO! DESFALQUES DO FLA!",
+     "canal": "DECO SRN",
+     "views": 19585,
+     "likes": 1253,
+     "comentarios": 9,
+     "publicado": "2026-11-29T14:50:59Z",
+     "duracao_s": 9854,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=ZXuEgZXtFYM"
+    },
+    {
+     "id": "i8bS1b2EQ38",
+     "titulo": "PROVÁVEL ESCALAÇÃO FLAMENGO X CORITIBA! ROGÉRIO CENI NO FLAMENGO! JARDIM DE SAÍDA! PALMEIRAS SOBERBO",
+     "canal": "Wesley FLA 12",
+     "views": 19417,
+     "likes": 640,
+     "comentarios": 53,
+     "publicado": "2026-11-28T13:02:48Z",
+     "duracao_s": 1294,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i8bS1b2EQ38"
+    },
+    {
+     "id": "73iQpwWT0KM",
+     "titulo": "ESCALAÇÃO DO FLAMENGO CONTRA CORITIBA#flamengo #coritiba #brasileirão",
+     "canal": "FlaOn_oficial",
+     "views": 17319,
+     "likes": 777,
+     "comentarios": 39,
+     "publicado": "2026-11-28T22:41:07Z",
+     "duracao_s": 63,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=73iQpwWT0KM"
+    },
+    {
+     "id": "ZUBa6p368Xc",
+     "titulo": "ROGERIO CENI É OPÇÃO PARA POSSÍVEL SAÍDA DE JARDIM? PROVÁVEL ESCALAÇÃO DO FLA CONTRA O CORITIBA",
+     "canal": "DECO SRN",
+     "views": 17246,
+     "likes": 1106,
+     "comentarios": 32,
+     "publicado": "2026-11-28T14:19:19Z",
+     "duracao_s": 7249,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=ZUBa6p368Xc"
+    },
+    {
+     "id": "zJyZ4-NyXGI",
+     "titulo": "SURPRESA NA ESCALAÇÃO DO FLAMENGO X CORITIBA! SAÍDA DE LEONARDO JARDIM! ONDE ASSISTIR FLAMENGO AO V.",
+     "canal": "Wesley FLA 12",
+     "views": 13433,
+     "likes": 546,
+     "comentarios": 34,
+     "publicado": "2026-11-29T12:00:50Z",
+     "duracao_s": 1226,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=zJyZ4-NyXGI"
+    },
+    {
+     "id": "883dqb36g20",
+     "titulo": "🔴 CORITIBA X FLAMENGO | AO VIVO | BRASILEIRÃO 2026 | JOGO AO VIVO COM IMAGENS DO COUTO PEREIRA",
+     "canal": "Na Rede Oficial",
+     "views": 11577,
+     "likes": 153,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:01:09Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=883dqb36g20"
+    },
+    {
+     "id": "MngVeKclkUQ",
+     "titulo": "FLAMENGO: DOMINGO JÁ COMEÇA ASSIM! JARDIM DEFINE ESSA ESCALAÇÃO CONTRA O CORITIBA HOJE, DESFALQUES E",
+     "canal": "#OS PIRADINHOS PELO MENGÃO",
+     "views": 6781,
+     "likes": 259,
+     "comentarios": 5,
+     "publicado": "2026-11-29T09:20:16Z",
+     "duracao_s": 628,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=MngVeKclkUQ"
+    },
+    {
+     "id": "lMBHTXSwxVI",
+     "titulo": "JARDIM SE DESPEDE DO FLAMENGO? ABEL FERREIRA DESPRESA O BRASIL! NOVIDADES NA ESCALAÇÃO DO FLAMENGO!",
+     "canal": "WESLEY FLA CORTES E LIVES",
+     "views": 5778,
+     "likes": 217,
+     "comentarios": 16,
+     "publicado": "2026-11-29T14:21:36Z",
+     "duracao_s": 3472,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=lMBHTXSwxVI"
+    },
+    {
+     "id": "shri--InVXg",
+     "titulo": "escalação do Flamengo pra enfrentar o Coritiba #flamengo #mengaomalvadao",
+     "canal": "Sempre Fla",
+     "views": 5756,
+     "likes": 133,
+     "comentarios": 1,
+     "publicado": "2026-11-28T18:15:50Z",
+     "duracao_s": 78,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=shri--InVXg"
+    },
+    {
+     "id": "8mDhpoTHwZk",
+     "titulo": "CORITIBA X FLAMENGO TRANSMISSÃO AO VIVO ESCALAÇÕES E DESFALQUES -37 ª RODADA BRASILEIRÃO 2026",
+     "canal": "EB FLA",
+     "views": 2556,
+     "likes": 27,
+     "comentarios": 4,
+     "publicado": "2026-11-28T08:00:23Z",
+     "duracao_s": 329,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=8mDhpoTHwZk"
+    },
+    {
+     "id": "JYvcYZTgMTI",
+     "titulo": "AO VIVO: CORITIBA X FLAMENGO BRASILEIRÃO DIRETO DO ESTÁDIO COUTO PEREIRA | NARRAÇÃO",
+     "canal": "Dibrou Sports Brasil",
+     "views": 1968,
+     "likes": 66,
+     "comentarios": 0,
+     "publicado": "2026-11-29T15:39:20Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=JYvcYZTgMTI"
+    },
+    {
+     "id": "7KFtf7s6mTw",
+     "titulo": "Coritiba x Flamengo | Provável escalação do Mengão",
+     "canal": "Totalmente Mengão",
+     "views": 1781,
+     "likes": 43,
+     "comentarios": 0,
+     "publicado": "2026-11-29T01:25:45Z",
+     "duracao_s": 31,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7KFtf7s6mTw"
+    },
+    {
+     "id": "9c2Ce6OQmfA",
+     "titulo": "A PROVÁVEL ESCALAÇÃO DO MENGÃO CONTRA O CORITIBA, COM DESTAQUES EM CAMPO! PEDRO BUSCA ARTILHARIA!",
+     "canal": "Paparazzo Rubro-Negro",
+     "views": 1428,
+     "likes": 86,
+     "comentarios": 3,
+     "publicado": "2026-11-28T16:48:18Z",
+     "duracao_s": 179,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=9c2Ce6OQmfA"
+    },
+    {
+     "id": "AIoyvYktQ-w",
+     "titulo": "PROVÁVEL ESCALAÇÃO! CORITIBA X FLAMENGO! #mengaomalvadao #flamengo #crf",
+     "canal": "CANAL JANINHA FLA",
+     "views": 1403,
+     "likes": 21,
+     "comentarios": 0,
+     "publicado": "2026-11-28T13:46:45Z",
+     "duracao_s": 16,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=AIoyvYktQ-w"
+    },
+    {
+     "id": "44vxhj7bk7Y",
+     "titulo": "CORITIBA X FLAMENGO AO VIVO COM IMAGENS | ONDE ASSISTIR O JOGO DO FLAMENGO AO VIVO | BRASILEIRÃO",
+     "canal": "Litoral News",
+     "views": 1337,
+     "likes": 42,
+     "comentarios": 1,
+     "publicado": "2026-11-29T15:31:01Z",
+     "duracao_s": 505,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=44vxhj7bk7Y"
+    },
+    {
+     "id": "PJ-iBCrCy3s",
+     "titulo": "CORITIBA X FLAMENGO PRÉJOGO AO VIVO ESCALAÇÕES  DESFALQUES RELACIONADOS 37 ª RODADA BRASILEIRÃO 2026",
+     "canal": "EB FLA",
+     "views": 946,
+     "likes": 16,
+     "comentarios": 2,
+     "publicado": "2026-11-29T08:00:17Z",
+     "duracao_s": 302,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=PJ-iBCrCy3s"
+    },
+    {
+     "id": "NpSojq6Iq-Q",
+     "titulo": "PULGAR E LÉO PEREIRA VOLTAM CONTRA O CORITIBA",
+     "canal": "Fla Informa",
+     "views": 921,
+     "likes": 34,
+     "comentarios": 1,
+     "publicado": "2026-11-28T17:24:33Z",
+     "duracao_s": 56,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=NpSojq6Iq-Q"
+    },
+    {
+     "id": "qms7rglW4v8",
+     "titulo": "provavel escalação contra o coritiba dom.,29 de nov #notíciasflamengo #flamengo",
+     "canal": "aqui é o flamengo ",
+     "views": 864,
+     "likes": 10,
+     "comentarios": 0,
+     "publicado": "2026-11-29T14:42:05Z",
+     "duracao_s": 16,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qms7rglW4v8"
+    },
+    {
+     "id": "qMrPBJ143pY",
+     "titulo": "Pedro pendurado! Escalação e desfalques do Flamengo contra o Coritiba #shorts",
+     "canal": "CRF Meu Amor",
+     "views": 786,
+     "likes": 23,
+     "comentarios": 2,
+     "publicado": "2026-11-29T15:08:07Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qMrPBJ143pY"
+    },
+    {
+     "id": "k-7qVI6s4Xc",
+     "titulo": "CORITIBA X FLAMENGO ONDE ASSISTIR! 5 DESFALQUES, RESPOSTA DE CENI E NOVO TÉCNICO NO MENGÃO!",
+     "canal": "Flamengo da Nação Brasil",
+     "views": 321,
+     "likes": 9,
+     "comentarios": 2,
+     "publicado": "2026-11-29T13:15:04Z",
+     "duracao_s": 747,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=k-7qVI6s4Xc"
+    },
+    {
+     "id": "U_qEk_zaeCc",
+     "titulo": "ASSISTIR JOGO CORITIBA X FLAMENGO AO VIVO | BRASILEIRÃO 2026",
+     "canal": "Tony Rocha",
+     "views": 266,
+     "likes": 37,
+     "comentarios": 2,
+     "publicado": "2026-11-29T15:30:23Z",
+     "duracao_s": 83,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=U_qEk_zaeCc"
+    }
+   ],
+   "consulta": "Flamengo Coritiba escalações",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 292666,
+   "top": [
+    {
+     "titulo": "Escalação do Flamengo para meter o fumo no Coritiba #flamengo #brasileirão",
+     "canal": "FLAFUT10",
+     "views": 57254,
+     "url": "https://www.youtube.com/watch?v=JtBRnK1TY1s",
+     "publicado": "2026-11-28T12:08:00Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "ESCALAÇÃO DO FLAMENGO X CORITIBA #FLAMENGO #noticiasdoflamengo #mengão",
+     "canal": "Insider FLA",
+     "views": 43448,
+     "url": "https://www.youtube.com/watch?v=LVXZCJd9P98",
+     "publicado": "2026-11-28T14:11:43Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Escalação do flamengo contra o Coritiba #flamengo #noticiasdoflamengo",
+     "canal": "Nação Rubro-Negra ",
+     "views": 39331,
+     "url": "https://www.youtube.com/watch?v=IbPtt91M4kw",
+     "publicado": "2026-11-28T21:57:55Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo coritiba pereira couto": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "6sJhDB5NMDA",
+     "titulo": "FLAMENGO JÁ FEZ A ESCOLHA DO NOVO TÉCNICO? ER7 LIVRE PARA ASSINAR! ONDE ASSISTIR MENGÃO X CORITIBA!",
+     "canal": "FLAZOEIRO",
+     "views": 123932,
+     "likes": 9667,
+     "comentarios": 354,
+     "publicado": "2026-11-29T11:38:16Z",
+     "duracao_s": 770,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=6sJhDB5NMDA"
+    },
+    {
+     "id": "wLLzRrZECCg",
+     "titulo": "🔴 AO VIVO: CORITIBA X FLAMENGO | BRASILEIRÃO 2026 | 37ª RODADA | PRÉ-JOGO | COM IMAGENS NA TV GLOBO",
+     "canal": "Mauro Sant Anna",
+     "views": 61987,
+     "likes": 1632,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:54:22Z",
+     "duracao_s": 15551,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=wLLzRrZECCg"
+    },
+    {
+     "id": "GriAjkvwV7E",
+     "titulo": "🔴 FLAMENGO x CORITIBA | JOGO AO VIVO | COM IMAGENS DO COUTO PEREIRA | BRASILEIRÃO 2026",
+     "canal": "Coluna do Fla",
+     "views": 45276,
+     "likes": 1402,
+     "comentarios": 0,
+     "publicado": "2026-11-28T13:13:15Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=GriAjkvwV7E"
+    },
+    {
+     "id": "xMfGvdQF7og",
+     "titulo": "AO VIVO: CHEGADA DO FLAMENGO EM CURITIBA! ÚLTIMA VIAGEM DE 2026 PARA ENCARAR O CORITIBA",
+     "canal": "Flazoeiro TV",
+     "views": 39385,
+     "likes": 1223,
+     "comentarios": 14,
+     "publicado": "2026-11-28T23:30:57Z",
+     "duracao_s": 7402,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=xMfGvdQF7og"
+    },
+    {
+     "id": "0VohSQuFvSQ",
+     "titulo": "🔴 CORITIBA X FLAMENGO | CAZÉ TV | AO VIVO | BRASILEIRÃO | JOGO AO VIVO COM IMAGEM DO COUTO PEREIRA",
+     "canal": "BTB SPORTS OFICIAL",
+     "views": 19995,
+     "likes": 419,
+     "comentarios": 0,
+     "publicado": "2026-11-29T17:41:44Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=0VohSQuFvSQ"
+    },
+    {
+     "id": "GGv43mHzIIM",
+     "titulo": "ONDE ASSISTIR CORITIBA X FLAMENGO",
+     "canal": "LS FUT",
+     "views": 18980,
+     "likes": 523,
+     "comentarios": 14,
+     "publicado": "2026-11-29T05:54:27Z",
+     "duracao_s": 22,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=GGv43mHzIIM"
+    },
+    {
+     "id": "0ChEHbh-KMI",
+     "titulo": "FLAMENGO X CORITIBA AO VIVO DIRETO DO COUTO PEREIRA / MENGÃO DECACAMPEÃO – 37ª RODADA DO BRASILEIRÃO",
+     "canal": "Flazoeiro TV",
+     "views": 17834,
+     "likes": 1559,
+     "comentarios": 0,
+     "publicado": "2026-11-29T15:46:55Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=0ChEHbh-KMI"
+    },
+    {
+     "id": "TGwvCLyMR_A",
+     "titulo": "🔴 CORITIBA X FLAMENGO | AO VIVO | CAZÉ TV | BRASILEIRÃO | JOGO AO VIVO COM IMAGEM DO COUTO PEREIRA",
+     "canal": "BTB SPORTS OFICIAL",
+     "views": 14251,
+     "likes": 315,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:44:10Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=TGwvCLyMR_A"
     },
     {
      "id": "TvwRcFxhHY8",
      "titulo": "CORITIBA X FLAMENGO - AO VIVO - CAMPEONATO BRASILEIRO ONDE ASSISTIR COM IMAGENS",
      "canal": "DVS TV",
-     "views": 168,
-     "likes": 6,
-     "comentarios": 2,
+     "views": 13974,
+     "likes": 72,
+     "comentarios": 6,
      "publicado": "2026-11-28T17:54:16Z",
      "duracao_s": 628,
      "live": true,
      "url": "https://www.youtube.com/watch?v=TvwRcFxhHY8"
     },
     {
-     "id": "yqjxSATCAYY",
-     "titulo": "TORCEDOR NÃO CANSA DE FESTEJAR! AGORA É EM CURITIBA CONTRA O COXA",
-     "canal": "COVIL RUBRO NEGRO",
-     "views": 34,
+     "id": "883dqb36g20",
+     "titulo": "🔴 CORITIBA X FLAMENGO | AO VIVO | BRASILEIRÃO 2026 | JOGO AO VIVO COM IMAGENS DO COUTO PEREIRA",
+     "canal": "Na Rede Oficial",
+     "views": 11577,
+     "likes": 153,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:01:09Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=883dqb36g20"
+    },
+    {
+     "id": "JYvcYZTgMTI",
+     "titulo": "AO VIVO: CORITIBA X FLAMENGO BRASILEIRÃO DIRETO DO ESTÁDIO COUTO PEREIRA | NARRAÇÃO",
+     "canal": "Dibrou Sports Brasil",
+     "views": 1968,
+     "likes": 66,
+     "comentarios": 0,
+     "publicado": "2026-11-29T15:39:20Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=JYvcYZTgMTI"
+    },
+    {
+     "id": "7KFtf7s6mTw",
+     "titulo": "Coritiba x Flamengo | Provável escalação do Mengão",
+     "canal": "Totalmente Mengão",
+     "views": 1781,
+     "likes": 43,
+     "comentarios": 0,
+     "publicado": "2026-11-29T01:25:45Z",
+     "duracao_s": 31,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7KFtf7s6mTw"
+    },
+    {
+     "id": "w5AyJQJ_jcA",
+     "titulo": "🔴coritiba x flamengo ao vivo | brasileirão 2026 37ª rodada | pré-jogo e onde ver  #brasileirao2026",
+     "canal": "Arena IRL",
+     "views": 1247,
+     "likes": 14,
+     "comentarios": 2,
+     "publicado": "2026-11-29T13:15:19Z",
+     "duracao_s": 11,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=w5AyJQJ_jcA"
+    },
+    {
+     "id": "5diAX8mC-ig",
+     "titulo": "Coxa encara o Flamengo no Couto Pereira lotado mirando a Sul-Americana 2027",
+     "canal": "Especialistas do Futebol",
+     "views": 1149,
+     "likes": 40,
+     "comentarios": 0,
+     "publicado": "2026-11-29T03:39:31Z",
+     "duracao_s": 180,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5diAX8mC-ig"
+    },
+    {
+     "id": "nu_4NKJtQ3M",
+     "titulo": "Flamengo: sem Rossi, BH e Léo Pereira. Saiu a lista do Coxa #Shorts",
+     "canal": "Minuto Flamengo",
+     "views": 1140,
+     "likes": 34,
+     "comentarios": 1,
+     "publicado": "2026-11-28T19:14:11Z",
+     "duracao_s": 52,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=nu_4NKJtQ3M"
+    },
+    {
+     "id": "kgR9GUPor1s",
+     "titulo": "Giro do Mengão  Pré-jogo Coritiba x Flamengo, cinco desfalques e 83 pontos em jogo",
+     "canal": "𝐂𝐡𝐢𝐜𝐨 𝐝𝐨 𝐅𝐋𝐀",
+     "views": 1112,
+     "likes": 21,
+     "comentarios": 1,
+     "publicado": "2026-11-29T03:42:17Z",
+     "duracao_s": 63,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=kgR9GUPor1s"
+    },
+    {
+     "id": "NpSojq6Iq-Q",
+     "titulo": "PULGAR E LÉO PEREIRA VOLTAM CONTRA O CORITIBA",
+     "canal": "Fla Informa",
+     "views": 921,
+     "likes": 34,
+     "comentarios": 1,
+     "publicado": "2026-11-28T17:24:33Z",
+     "duracao_s": 56,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=NpSojq6Iq-Q"
+    },
+    {
+     "id": "fD_N42bcG1o",
+     "titulo": "Flamengo: 20 jogos marcando. O 21º é no Couto Pereira #Shorts",
+     "canal": "Minuto Flamengo",
+     "views": 894,
+     "likes": 15,
+     "comentarios": 1,
+     "publicado": "2026-11-29T10:55:24Z",
+     "duracao_s": 45,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=fD_N42bcG1o"
+    },
+    {
+     "id": "5WgpKVSAmUM",
+     "titulo": "Coritiba x Flamengo | Couto Pereira em ação #Shorts",
+     "canal": "Fut Resenha Play",
+     "views": 853,
+     "likes": 18,
+     "comentarios": 0,
+     "publicado": "2026-11-28T20:31:17Z",
+     "duracao_s": 74,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5WgpKVSAmUM"
+    },
+    {
+     "id": "YXrhtY7vpgo",
+     "titulo": "ULTIMAS NOTICIAS DO MENGÃO #mengão #flamengo #flamengonoticiashoje #futebol #mengaomalvadao #bruno",
+     "canal": "FLANAMENTE",
+     "views": 828,
+     "likes": 28,
+     "comentarios": 0,
+     "publicado": "2026-11-28T15:41:43Z",
+     "duracao_s": 37,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=YXrhtY7vpgo"
+    },
+    {
+     "id": "qMrPBJ143pY",
+     "titulo": "Pedro pendurado! Escalação e desfalques do Flamengo contra o Coritiba #shorts",
+     "canal": "CRF Meu Amor",
+     "views": 786,
+     "likes": 23,
+     "comentarios": 2,
+     "publicado": "2026-11-29T15:08:07Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qMrPBJ143pY"
+    },
+    {
+     "id": "dO6wt6btl5c",
+     "titulo": "CORITIBA × FLAMENGO! O CAMPEÃO VAI TIRAR O PÉ? #flamengo #futebol",
+     "canal": "FlamengoShorts+ | Notícias do Mengão",
+     "views": 748,
+     "likes": 21,
+     "comentarios": 0,
+     "publicado": "2026-11-28T17:00:17Z",
+     "duracao_s": 51,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=dO6wt6btl5c"
+    },
+    {
+     "id": "dek8iOOkikA",
+     "titulo": "Flamengo sem Bruno Henrique, Léo Pereira e Plata contra o Coritiba, domingo (29), às 16h",
+     "canal": "Urubu Informado",
+     "views": 503,
+     "likes": 16,
+     "comentarios": 0,
+     "publicado": "2026-11-28T20:46:21Z",
+     "duracao_s": 35,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=dek8iOOkikA"
+    },
+    {
+     "id": "Nqeh_7o4wuI",
+     "titulo": "CORITIBA X FLAMENGO | AO VIVO COM IMAGENS | BRASILEIRÃO 2026 | DIRETO DO COUTO PEREIRA",
+     "canal": "O Tikitaka Sports",
+     "views": 241,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:40:11Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=Nqeh_7o4wuI"
+    },
+    {
+     "id": "qJsedlKGlHM",
+     "titulo": "FLAMENGO E CORITIBA HOJE,37 RODADA BRASILEIRÃO,VEJA HORÁRIO DO JOGO,ONDE ASSISTIR,PROVÁVEL TIME,E +",
+     "canal": "MARCELO FLA ",
+     "views": 19,
+     "likes": 2,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:41:27Z",
+     "duracao_s": 634,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qJsedlKGlHM"
+    }
+   ],
+   "consulta": "Flamengo Coritiba Pereira Couto",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 381381,
+   "top": [
+    {
+     "titulo": "FLAMENGO JÁ FEZ A ESCOLHA DO NOVO TÉCNICO? ER7 LIVRE PARA ASSINAR! ONDE ASSISTIR MENGÃO X CORITIBA!",
+     "canal": "FLAZOEIRO",
+     "views": 123932,
+     "url": "https://www.youtube.com/watch?v=6sJhDB5NMDA",
+     "publicado": "2026-11-29T11:38:16Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🔴 AO VIVO: CORITIBA X FLAMENGO | BRASILEIRÃO 2026 | 37ª RODADA | PRÉ-JOGO | COM IMAGENS NA TV GLOBO",
+     "canal": "Mauro Sant Anna",
+     "views": 61987,
+     "url": "https://www.youtube.com/watch?v=wLLzRrZECCg",
+     "publicado": "2026-11-29T16:54:22Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🔴 FLAMENGO x CORITIBA | JOGO AO VIVO | COM IMAGENS DO COUTO PEREIRA | BRASILEIRÃO 2026",
+     "canal": "Coluna do Fla",
+     "views": 45276,
+     "url": "https://www.youtube.com/watch?v=GriAjkvwV7E",
+     "publicado": "2026-11-28T13:13:15Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras estudiantes conquista montevideu": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "pW0R3t_5TN0",
+     "titulo": "JOGO COMPLETO: PALMEIRAS X ESTUDIANTES | FINAL | LIBERTADORES 2026 | ge tv",
+     "canal": "ge tv",
+     "views": 28332893,
+     "likes": 380659,
+     "comentarios": 116,
+     "publicado": "2026-11-29T00:45:51Z",
+     "duracao_s": 23771,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=pW0R3t_5TN0"
+    },
+    {
+     "id": "ttEop4vs128",
+     "titulo": "🔴 PALMEIRAS X ESTUDIANTES | AO VIVO | FINAL LIBERTADORES | JOGO AO VIVO COM IMAGENS DO CENTENÁRIO",
+     "canal": "Na Rede Oficial",
+     "views": 958731,
+     "likes": 4672,
+     "comentarios": 4,
+     "publicado": "2026-11-28T22:42:45Z",
+     "duracao_s": 20971,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=ttEop4vs128"
+    },
+    {
+     "id": "sG1OR7wHmzo",
+     "titulo": "AO VIVO: PALMEIRAS DESEMBARCA COM A TAÇA DA LIBERTADORES! | ge tv",
+     "canal": "ge tv",
+     "views": 402834,
+     "likes": 10512,
+     "comentarios": 128,
+     "publicado": "2026-11-29T07:06:10Z",
+     "duracao_s": 3935,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=sG1OR7wHmzo"
+    },
+    {
+     "id": "q0p3S3GWeCg",
+     "titulo": "PALMEIRAS X ESTUDIANTES | LIBERTADORES 2026 | VERDÃO SUPERA OS PINCHAS E CONQUISTA O TETRA!",
+     "canal": "BTB SPORTS OFICIAL",
+     "views": 193251,
+     "likes": 536,
+     "comentarios": 2,
+     "publicado": "2026-11-29T00:27:26Z",
+     "duracao_s": 12818,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=q0p3S3GWeCg"
+    },
+    {
+     "id": "bOUOgSykZZQ",
+     "titulo": "PALMEIRAS 1 X 0 ESTUDIANTES  | FINAL DA LIBERTADORES 2026 - NARRAÇÃO ",
+     "canal": "BFE | BATE FUNDO ESPORTIVO",
+     "views": 98500,
+     "likes": 157,
+     "comentarios": 0,
+     "publicado": "2026-11-28T23:03:40Z",
+     "duracao_s": 10559,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=bOUOgSykZZQ"
+    },
+    {
+     "id": "1SxTGOaXw8s",
+     "titulo": "💚ABEL FERREIRA EMOCIONADO APÓS PALMEIRAS 1 X 0 ESTUDIANTES! VERDÃO É TETRACAMPEÃO DA LIBERTADORES",
+     "canal": "FUTEBOL TOTAL OFICIAL",
+     "views": 67760,
+     "likes": 1447,
+     "comentarios": 28,
+     "publicado": "2026-11-28T23:25:01Z",
+     "duracao_s": 932,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=1SxTGOaXw8s"
+    },
+    {
+     "id": "jk3AeyEntUo",
+     "titulo": "💚PALMEIRAS 1 X 0 ESTUDIANTES! COM GOL DE SOSA, VERDÃO É TETRACAMPEÃO DA LIBERTADORES 2026!",
+     "canal": "FUTEBOL TOTAL OFICIAL",
+     "views": 62448,
+     "likes": 1214,
+     "comentarios": 44,
+     "publicado": "2026-11-28T22:31:58Z",
+     "duracao_s": 655,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=jk3AeyEntUo"
+    },
+    {
+     "id": "8kzegbnYFm8",
+     "titulo": "ABEL FERREIRA AO VIVO | COLETIVA DO PALMEIRAS AO VIVO | PALMEIRAS TETRACAMPEÃO | CAZE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 45507,
+     "likes": 343,
+     "comentarios": 0,
+     "publicado": "2026-11-29T00:10:01Z",
+     "duracao_s": 5886,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=8kzegbnYFm8"
+    },
+    {
+     "id": "I-yUnAinkz0",
+     "titulo": "💚CASAGRANDE, BENJA E GARRAFA FALAM APÓS PALMEIRAS 1 X 0 ESTUDIANTES PELA LIBERTADORES 2026!",
+     "canal": "FUTEBOL TOTAL OFICIAL",
+     "views": 40819,
+     "likes": 883,
+     "comentarios": 15,
+     "publicado": "2026-11-29T09:00:03Z",
+     "duracao_s": 992,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=I-yUnAinkz0"
+    },
+    {
+     "id": "dBqKm1lZkJM",
+     "titulo": "Tetracampeão: Palmeiras vence Estudiantes e conquista a Libertadores | Brasil Urgente",
+     "canal": "Brasil Urgente",
+     "views": 21668,
+     "likes": 459,
+     "comentarios": 20,
+     "publicado": "2026-11-28T22:25:04Z",
+     "duracao_s": 126,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=dBqKm1lZkJM"
+    },
+    {
+     "id": "LeTNTfgrCQs",
+     "titulo": "🔴 palmeiras 1 x 0 estudiantes verdao tetra campeao da libertadores 2026 arena irl#libertadores",
+     "canal": "Arena IRL",
+     "views": 10345,
+     "likes": 46,
+     "comentarios": 3,
+     "publicado": "2026-11-28T12:34:30Z",
+     "duracao_s": 12,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=LeTNTfgrCQs"
+    },
+    {
+     "id": "Q4UzjvJrHko",
+     "titulo": "Palmeiras vence Estudiantes e conquista o tetracampeonato da Copa Libertadores",
+     "canal": "Amz em Pauta",
+     "views": 10015,
+     "likes": 533,
+     "comentarios": 3,
+     "publicado": "2026-11-28T22:42:18Z",
+     "duracao_s": 61,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Q4UzjvJrHko"
+    },
+    {
+     "id": "RZkzGtMxp4Y",
+     "titulo": "Palmeiras vence Estudiantes e conquista sua quarta Libertadores | AFP",
+     "canal": "AFP Português",
+     "views": 6843,
+     "likes": 86,
+     "comentarios": 0,
+     "publicado": "2026-11-28T22:26:39Z",
+     "duracao_s": 61,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=RZkzGtMxp4Y"
+    },
+    {
+     "id": "deyQF0MWn64",
+     "titulo": "\"O ABEL FEZ DE NOVO! O HERÓI IMPROVÁVEL DO TETRA DO PALMEIRAS\"",
+     "canal": "Pedro Marques Fut",
+     "views": 4479,
+     "likes": 467,
+     "comentarios": 16,
+     "publicado": "2026-11-29T11:15:19Z",
+     "duracao_s": 777,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=deyQF0MWn64"
+    },
+    {
+     "id": "mYErpWzUlKQ",
+     "titulo": "EMOCIONANTE! EU CHOREI COM O TÍTULO! 😭💚 PALMEIRAS É TETRA CAMPEÃO DA LIBERTADORES!",
+     "canal": "Rafa Morais",
+     "views": 4023,
+     "likes": 336,
+     "comentarios": 7,
+     "publicado": "2026-11-29T06:41:53Z",
+     "duracao_s": 1797,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=mYErpWzUlKQ"
+    },
+    {
+     "id": "wd4-YSFn0MM",
+     "titulo": "Palmeiras vence o Estudiantes e conquista o tetracampeonato da Libertadores",
+     "canal": "Metrópoles",
+     "views": 3740,
+     "likes": 65,
+     "comentarios": 3,
+     "publicado": "2026-11-29T15:43:31Z",
+     "duracao_s": 514,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=wd4-YSFn0MM"
+    },
+    {
+     "id": "-kZ4JhlE3nE",
+     "titulo": "¡PALMEIRAS TETRACAMPEÓN DE AMÉRICA! Así le ganó la Final de la Copa Libertadores a Estudiantes",
+     "canal": "PM FÚTBOL",
+     "views": 2681,
+     "likes": 92,
+     "comentarios": 18,
+     "publicado": "2026-11-28T22:55:10Z",
+     "duracao_s": 699,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=-kZ4JhlE3nE"
+    },
+    {
+     "id": "lb8NRK1DPQ8",
+     "titulo": "💚PALMEIRAS 1 X 0 ESTUDIANTES! VERDÃO É TETRACAMPEÃO DA LIBERTADORES 2026!",
+     "canal": "CORINGA DA RODADA",
+     "views": 2666,
+     "likes": 43,
+     "comentarios": 2,
+     "publicado": "2026-11-28T22:47:16Z",
+     "duracao_s": 1306,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=lb8NRK1DPQ8"
+    },
+    {
+     "id": "q08YihyLl1U",
+     "titulo": "🏆 Palmeiras conquistó su cuarta Copa Libertadores tras vencer 1-0 a Estudiantes en Montevideo. 🇧🇷",
+     "canal": "Anthony 08Bastian ",
+     "views": 2531,
+     "likes": 91,
+     "comentarios": 1,
+     "publicado": "2026-11-29T00:24:08Z",
+     "duracao_s": 59,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=q08YihyLl1U"
+    },
+    {
+     "id": "CZlpJSwBtlc",
+     "titulo": "Palmeiras campeão da Libertadores 2026",
+     "canal": "Palmeiras ultimas noticias torcedor",
+     "views": 1973,
+     "likes": 75,
+     "comentarios": 3,
+     "publicado": "2026-11-29T00:57:22Z",
+     "duracao_s": 34,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=CZlpJSwBtlc"
+    },
+    {
+     "id": "6wJSWfTJrwE",
+     "titulo": "PALMEIRAS CONQUISTA O TETRACAMPEONATO DA LIBERTADORES APÓS VITÓRIA POR 1 A 0 SOBRE O ESTUDIANTES",
+     "canal": "Marcio Bernardes Oficial",
+     "views": 1466,
+     "likes": 97,
+     "comentarios": 6,
+     "publicado": "2026-11-28T23:53:49Z",
+     "duracao_s": 91,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=6wJSWfTJrwE"
+    },
+    {
+     "id": "_O485X98iIs",
+     "titulo": "TETRACAMPEONATO DA LIBERTADORES EM MONTEVIDÉU E DESTAQUES DA PARTIDA",
+     "canal": "Marcio Bernardes Oficial",
+     "views": 1421,
+     "likes": 103,
+     "comentarios": 1,
+     "publicado": "2026-11-28T23:55:04Z",
+     "duracao_s": 91,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=_O485X98iIs"
+    },
+    {
+     "id": "HgH3KFWv3wE",
+     "titulo": "Palmeiras vence Estudiantes  e conquista o tetracampeonato  da Libertadores",
+     "canal": "CG NEWS OFICIAL",
+     "views": 1265,
+     "likes": 42,
+     "comentarios": 1,
+     "publicado": "2026-11-28T23:39:15Z",
+     "duracao_s": 60,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HgH3KFWv3wE"
+    },
+    {
+     "id": "vOxcM4RocIg",
+     "titulo": "LIBERTADORES 2026 | Palmeira conquista o tetracampeonato ao bater o Estudiantes por 2X1.",
+     "canal": "Imprensananet",
+     "views": 1080,
+     "likes": 32,
+     "comentarios": 1,
+     "publicado": "2026-11-28T22:27:47Z",
+     "duracao_s": 35,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=vOxcM4RocIg"
+    },
+    {
+     "id": "AoBzuoUA6Bg",
+     "titulo": "PALMEIRAS É TETRACAMPEÃO! A conquista histórica da Libertadores",
+     "canal": "Além do apitoo",
+     "views": 487,
+     "likes": 7,
+     "comentarios": 0,
+     "publicado": "2026-11-29T00:25:34Z",
+     "duracao_s": 275,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=AoBzuoUA6Bg"
+    }
+   ],
+   "consulta": "Palmeiras Estudiantes conquista Montevidéu",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 30279426,
+   "top": [
+    {
+     "titulo": "JOGO COMPLETO: PALMEIRAS X ESTUDIANTES | FINAL | LIBERTADORES 2026 | ge tv",
+     "canal": "ge tv",
+     "views": 28332893,
+     "url": "https://www.youtube.com/watch?v=pW0R3t_5TN0",
+     "publicado": "2026-11-29T00:45:51Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🔴 PALMEIRAS X ESTUDIANTES | AO VIVO | FINAL LIBERTADORES | JOGO AO VIVO COM IMAGENS DO CENTENÁRIO",
+     "canal": "Na Rede Oficial",
+     "views": 958731,
+     "url": "https://www.youtube.com/watch?v=ttEop4vs128",
+     "publicado": "2026-11-28T22:42:45Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "AO VIVO: PALMEIRAS DESEMBARCA COM A TAÇA DA LIBERTADORES! | ge tv",
+     "canal": "ge tv",
+     "views": 402834,
+     "url": "https://www.youtube.com/watch?v=sG1OR7wHmzo",
+     "publicado": "2026-11-29T07:06:10Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras logistico desafio": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [],
+   "consulta": "Palmeiras logístico desafio",
+   "n_videos": 0,
+   "mais_de": false,
+   "views": 0,
+   "top": []
+  }
+ },
+ "flamengo coritiba neste enfrenta": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "6sJhDB5NMDA",
+     "titulo": "FLAMENGO JÁ FEZ A ESCOLHA DO NOVO TÉCNICO? ER7 LIVRE PARA ASSINAR! ONDE ASSISTIR MENGÃO X CORITIBA!",
+     "canal": "FLAZOEIRO",
+     "views": 123932,
+     "likes": 9667,
+     "comentarios": 354,
+     "publicado": "2026-11-29T11:38:16Z",
+     "duracao_s": 770,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=6sJhDB5NMDA"
+    },
+    {
+     "id": "PsKbMnZYoAo",
+     "titulo": "FLAMENGO X CORITIBA AO VIVO | CAZE TV AO VIVO | JOGO DO FLAMENGO AO VIVO COM IMAGEM | GE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 18085,
+     "likes": 280,
+     "comentarios": 0,
+     "publicado": "2026-11-29T17:48:11Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=PsKbMnZYoAo"
+    },
+    {
+     "id": "shri--InVXg",
+     "titulo": "escalação do Flamengo pra enfrentar o Coritiba #flamengo #mengaomalvadao",
+     "canal": "Sempre Fla",
+     "views": 5756,
+     "likes": 133,
+     "comentarios": 1,
+     "publicado": "2026-11-28T18:15:50Z",
+     "duracao_s": 78,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=shri--InVXg"
+    },
+    {
+     "id": "TF9Fsqb4vHg",
+     "titulo": "Coritiba ganha reforços de Jacy e Nico Fonseca para encarar o Flamengo no Couto Pereira",
+     "canal": "Jovem Pan News Paraná",
+     "views": 5714,
+     "likes": 70,
+     "comentarios": 1,
+     "publicado": "2026-11-27T22:55:40Z",
+     "duracao_s": 1598,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=TF9Fsqb4vHg"
+    },
+    {
+     "id": "KBaIsRO7qdw",
+     "titulo": "Hoje tem Flamengo x Coritiba pelo Brasileirão",
+     "canal": "Notícias Rubro Fla ",
+     "views": 3915,
+     "likes": 192,
+     "comentarios": 19,
+     "publicado": "2026-11-29T12:01:03Z",
+     "duracao_s": 17,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=KBaIsRO7qdw"
+    },
+    {
+     "id": "cM2WIiMT79E",
+     "titulo": "SAMUEL LINO aprontou essa contra o Coritiba… QUE GOLAÇO DO FLAMENGO! #aovivocomimagens #gols",
+     "canal": "Radar da Nação ",
+     "views": 3873,
+     "likes": 16,
+     "comentarios": 0,
+     "publicado": "2026-11-28T20:00:36Z",
+     "duracao_s": 103,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=cM2WIiMT79E"
+    },
+    {
+     "id": "gfb6BteIlp0",
+     "titulo": "Flamengo tem 4 desfalques para enfrentar o Coritiba #flamengo #brasileirão",
+     "canal": "Fla News2019",
+     "views": 3380,
+     "likes": 99,
+     "comentarios": 1,
+     "publicado": "2026-11-29T00:29:42Z",
+     "duracao_s": 64,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=gfb6BteIlp0"
+    },
+    {
+     "id": "jqKQS6Z0R_I",
+     "titulo": "FLAMENGO X CORITIBA AO VIVO COM IMAGEM NA GE TV AO VIVO | FLAMENGO AO VIVO AGORA",
+     "canal": "Litoral News",
+     "views": 2505,
+     "likes": 33,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:37:22Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=jqKQS6Z0R_I"
+    },
+    {
+     "id": "6hC7jkYL8ns",
+     "titulo": "EMBARQUE DO FLAMENGO PARA CURITIBA PARA ENFRENTAR O CORITIBA PELO BRASILEIRÃO #flamengo #mengão",
+     "canal": "Fla Total",
+     "views": 1686,
+     "likes": 99,
+     "comentarios": 2,
+     "publicado": "2026-11-28T19:37:05Z",
+     "duracao_s": 84,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=6hC7jkYL8ns"
+    },
+    {
+     "id": "qTlCnqW0HkQ",
+     "titulo": "FLAMENGO RUMO A CURITIBA PARA ENFRENTAR O CORITIBA PELO BRASILEIRÃO #flamengo #mengão #mengo",
+     "canal": "Fla Total",
+     "views": 1537,
+     "likes": 67,
+     "comentarios": 2,
+     "publicado": "2026-11-28T19:54:24Z",
+     "duracao_s": 41,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qTlCnqW0HkQ"
+    },
+    {
+     "id": "gDIJ5rCzdB4",
+     "titulo": "Domingo o Flamengo em enfrenta o Curitiba #flamengo #loucosporfutebol #futebol",
+     "canal": "Flamengo eternamente ",
+     "views": 1483,
+     "likes": 59,
+     "comentarios": 0,
+     "publicado": "2026-11-28T19:55:24Z",
+     "duracao_s": 40,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=gDIJ5rCzdB4"
+    },
+    {
+     "id": "rxp0zOxEvRw",
+     "titulo": "Flamengo tem desfalques no time titular para enfrentar o Coritiba #flamengo",
+     "canal": "Vai Flamengo ",
+     "views": 1359,
+     "likes": 55,
+     "comentarios": 0,
+     "publicado": "2026-11-29T00:17:23Z",
+     "duracao_s": 61,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=rxp0zOxEvRw"
+    },
+    {
+     "id": "PaDnWY0vR8o",
+     "titulo": "GLOBO ESPORTE RJ (28/11/2026) CORITIBA X FLAMENGO NO BRASILEIRÃO!!!",
+     "canal": "Israel Asaph Fla",
+     "views": 1268,
+     "likes": 63,
+     "comentarios": 0,
+     "publicado": "2026-11-28T16:23:33Z",
+     "duracao_s": 644,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=PaDnWY0vR8o"
+    },
+    {
+     "id": "nVVwOSe9K5w",
+     "titulo": "CORITIBA X FLAMENGO | PRÉ-JOGO COMPLETO! ESCALAÇÕES, DESFALQUES E O DECA EM CAMPO #shorts #flagol",
+     "canal": "FLAGOL",
+     "views": 1164,
+     "likes": 31,
+     "comentarios": 0,
+     "publicado": "2026-11-29T14:59:55Z",
+     "duracao_s": 60,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=nVVwOSe9K5w"
+    },
+    {
+     "id": "4zNRGQq8kA0",
+     "titulo": "QUATRO BAIXAS DE PESO! CONTRA O CORITIBA AMANHÃ! 💣🔥",
+     "canal": "Pulso da nação",
+     "views": 1010,
+     "likes": 20,
+     "comentarios": 0,
+     "publicado": "2026-11-28T22:12:09Z",
+     "duracao_s": 38,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=4zNRGQq8kA0"
+    },
+    {
+     "id": "yLsZC_AnRX8",
+     "titulo": "o Flamengo enfrenta Coritiba no domingo galerinha segue o canal",
+     "canal": "Wenderson artes?",
+     "views": 1010,
+     "likes": 14,
+     "comentarios": 0,
+     "publicado": "2026-11-29T01:58:44Z",
+     "duracao_s": 72,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=yLsZC_AnRX8"
+    },
+    {
+     "id": "Hqi0Ll8Cl_0",
+     "titulo": "🚨 SAIU A LISTA! MENGÃO PRONTO PARA ENFRENTAR O CORITIBA!",
+     "canal": "FlaNeles ",
+     "views": 621,
+     "likes": 18,
+     "comentarios": 0,
+     "publicado": "2026-11-29T10:52:51Z",
+     "duracao_s": 62,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Hqi0Ll8Cl_0"
+    },
+    {
+     "id": "dek8iOOkikA",
+     "titulo": "Flamengo sem Bruno Henrique, Léo Pereira e Plata contra o Coritiba, domingo (29), às 16h",
+     "canal": "Urubu Informado",
+     "views": 503,
+     "likes": 16,
+     "comentarios": 0,
+     "publicado": "2026-11-28T20:46:21Z",
+     "duracao_s": 35,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=dek8iOOkikA"
+    },
+    {
+     "id": "GWfYaFxQ8hg",
+     "titulo": "PROVÁVEL ESCALAÇÃO DO FLAMENGO PARA ENFRENTAR A EQUIPE DO CORITIBA NESTE DOMINGO ÀS 16H.",
+     "canal": "DENIS FLA",
+     "views": 292,
      "likes": 4,
      "comentarios": 0,
-     "publicado": "2026-11-27T01:30:16Z",
-     "duracao_s": 367,
+     "publicado": "2026-11-28T22:56:41Z",
+     "duracao_s": 79,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=yqjxSATCAYY"
+     "url": "https://www.youtube.com/watch?v=GWfYaFxQ8hg"
+    },
+    {
+     "id": "QeBM_6oVbEA",
+     "titulo": "Flamengo desembarca em Curitiba sob gritos da torcida",
+     "canal": "Mengão Diário",
+     "views": 262,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-11-29T00:05:05Z",
+     "duracao_s": 63,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QeBM_6oVbEA"
+    },
+    {
+     "id": "qecZ99sKlCM",
+     "titulo": "CHEGADA DO FLAMENGO NO COUTO PEREIRA PARA ENFRENTAR O CORITIBA #flamengo #mengo #mengão",
+     "canal": "Fla Total",
+     "views": 251,
+     "likes": 22,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:15:37Z",
+     "duracao_s": 63,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qecZ99sKlCM"
+    },
+    {
+     "id": "eNWK1n_yltk",
+     "titulo": "Flamengo define mudanças para enfrentar o Coritiba",
+     "canal": "Mengão Diário",
+     "views": 174,
+     "likes": 3,
+     "comentarios": 0,
+     "publicado": "2026-11-28T00:00:49Z",
+     "duracao_s": 64,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=eNWK1n_yltk"
+    },
+    {
+     "id": "zR0ag-emIPg",
+     "titulo": "CORITIBA X FLAMENGO - PRÉ-JOGO DO BRASILEIRÃO 2026 ",
+     "canal": "Geovani Rodrigues",
+     "views": 46,
+     "likes": 2,
+     "comentarios": 0,
+     "publicado": "2026-11-28T12:44:31Z",
+     "duracao_s": 194,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=zR0ag-emIPg"
+    },
+    {
+     "id": "qf-h3aXOQL4",
+     "titulo": "Flamengo prepara mudanças para enfrentar o Coritiba | Netfla News",
+     "canal": "Netfla",
+     "views": 11,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-11-29T02:53:33Z",
+     "duracao_s": 53,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qf-h3aXOQL4"
+    },
+    {
+     "id": "s47Oq_WoztI",
+     "titulo": "Coritiba Enfrenta A Flamengo Domingo 15:30 HS En Vivo Por Tv Meteoheroes Y Versus Sports ",
+     "canal": "Mateo López Ozuna",
+     "views": 5,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-11-28T23:34:17Z",
+     "duracao_s": 31,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=s47Oq_WoztI"
+    }
+   ],
+   "consulta": "Flamengo Coritiba neste enfrenta",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 179842,
+   "top": [
+    {
+     "titulo": "FLAMENGO JÁ FEZ A ESCOLHA DO NOVO TÉCNICO? ER7 LIVRE PARA ASSINAR! ONDE ASSISTIR MENGÃO X CORITIBA!",
+     "canal": "FLAZOEIRO",
+     "views": 123932,
+     "url": "https://www.youtube.com/watch?v=6sJhDB5NMDA",
+     "publicado": "2026-11-29T11:38:16Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "FLAMENGO X CORITIBA AO VIVO | CAZE TV AO VIVO | JOGO DO FLAMENGO AO VIVO COM IMAGEM | GE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 18085,
+     "url": "https://www.youtube.com/watch?v=PsKbMnZYoAo",
+     "publicado": "2026-11-29T17:48:11Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "escalação do Flamengo pra enfrentar o Coritiba #flamengo #mengaomalvadao",
+     "canal": "Sempre Fla",
+     "views": 5756,
+     "url": "https://www.youtube.com/watch?v=shri--InVXg",
+     "publicado": "2026-11-28T18:15:50Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras chega festa": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "PB8timEojKk",
+     "titulo": "VERDÃO É TETRA DA AMÉRICA! CONFIRA A FESTA DO ELENCO DO PALMEIRAS APÓS TÍTULO DA LIBERTADORES | ESPN",
+     "canal": "ESPN Brasil",
+     "views": 645309,
+     "likes": 8782,
+     "comentarios": 214,
+     "publicado": "2026-11-28T23:17:58Z",
+     "duracao_s": 1446,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=PB8timEojKk"
+    },
+    {
+     "id": "sG1OR7wHmzo",
+     "titulo": "AO VIVO: PALMEIRAS DESEMBARCA COM A TAÇA DA LIBERTADORES! | ge tv",
+     "canal": "ge tv",
+     "views": 402834,
+     "likes": 10512,
+     "comentarios": 128,
+     "publicado": "2026-11-29T07:06:10Z",
+     "duracao_s": 3935,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=sG1OR7wHmzo"
+    },
+    {
+     "id": "jQVcstyyNpQ",
+     "titulo": "PALMEIRAS CHEGA AO CT E FAZ A FESTA COM A TORCIDA! | sportv",
+     "canal": "ge tv",
+     "views": 360165,
+     "likes": 8073,
+     "comentarios": 271,
+     "publicado": "2026-11-29T07:28:01Z",
+     "duracao_s": 414,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=jQVcstyyNpQ"
+    },
+    {
+     "id": "kmrUU-z-R5M",
+     "titulo": "FESTA DO TETRA DA LIBERTADORES! IMAGENS QUE A TV NÃO MOSTROU!",
+     "canal": "Um Palmeirense",
+     "views": 262578,
+     "likes": 5329,
+     "comentarios": 148,
+     "publicado": "2026-11-29T00:15:44Z",
+     "duracao_s": 515,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=kmrUU-z-R5M"
+    },
+    {
+     "id": "hbB1SWVp62k",
+     "titulo": "O MOMENTO DA ENTREGA DA TAÇA! PALMEIRAS CAMPEÃO DA CONMEBOL LIBERTADORES 2026 | ge.globo",
+     "canal": "ge tv",
+     "views": 224216,
+     "likes": 4536,
+     "comentarios": 171,
+     "publicado": "2026-11-28T22:46:49Z",
+     "duracao_s": 377,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=hbB1SWVp62k"
+    },
+    {
+     "id": "s35dOmVzYrg",
+     "titulo": "AO VIVO! A CHEGADA DOS TETRACAMPEÕES DA LIBERTADORES!",
+     "canal": "TV Palmeiras",
+     "views": 214255,
+     "likes": 12474,
+     "comentarios": 260,
+     "publicado": "2026-11-29T08:27:20Z",
+     "duracao_s": 6876,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=s35dOmVzYrg"
+    },
+    {
+     "id": "32ymaCyRzUw",
+     "titulo": "AEROPORCO | PALMEIRAS TETRACAMPEÃO DA LIBERTADORES!",
+     "canal": "CazéTV",
+     "views": 147279,
+     "likes": 2951,
+     "comentarios": 12,
+     "publicado": "2026-11-29T07:40:06Z",
+     "duracao_s": 5146,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=32ymaCyRzUw"
+    },
+    {
+     "id": "PFYs8hqf1A4",
+     "titulo": "TORCIDA DO PALMEIRAS INVADE O URUGUAI! Surreal a quantidade de palmeirenses nas ruas de Montevidéu",
+     "canal": "Mídia do Palestra",
+     "views": 108628,
+     "likes": 2378,
+     "comentarios": 58,
+     "publicado": "2026-11-28T00:49:23Z",
+     "duracao_s": 442,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=PFYs8hqf1A4"
+    },
+    {
+     "id": "mT8RGIr4nlI",
+     "titulo": "FESTA NO TRIO ELÉTRICO! PALMEIRAS TETRA DA LIBERTADORES!",
+     "canal": "Um Palmeirense",
+     "views": 108284,
+     "likes": 2040,
+     "comentarios": 42,
+     "publicado": "2026-11-29T07:39:19Z",
+     "duracao_s": 768,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=mT8RGIr4nlI"
+    },
+    {
+     "id": "i7muGVoExs4",
+     "titulo": "LOUCURA TOTAL ! VEJA A FESTA DO PALMEIRAS APÓS TETRA DA LIBERTADORES",
+     "canal": "ESPN Brasil",
+     "views": 70452,
+     "likes": 1226,
+     "comentarios": 35,
+     "publicado": "2026-11-29T12:39:38Z",
+     "duracao_s": 434,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i7muGVoExs4"
+    },
+    {
+     "id": "HOrVlosF9mo",
+     "titulo": "AO VIVO - FESTA DO TETRA NO TRIO ELÉTRICO - PALMEIRAS CAMPEÃO LIBERTADORES 2026",
+     "canal": "Tv Alviverde",
+     "views": 69356,
+     "likes": 2407,
+     "comentarios": 15,
+     "publicado": "2026-11-29T07:30:20Z",
+     "duracao_s": 7156,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=HOrVlosF9mo"
+    },
+    {
+     "id": "eLrV5SLLX_U",
+     "titulo": "FESTA NO AVIÃO! JOGADORES DO PALMEIRAS COMEMORAM O TETRA DA LIBERTADORES!!",
+     "canal": "Um Palmeirense",
+     "views": 65108,
+     "likes": 1738,
+     "comentarios": 30,
+     "publicado": "2026-11-29T06:33:46Z",
+     "duracao_s": 304,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=eLrV5SLLX_U"
+    },
+    {
+     "id": "_t17w8XLcIs",
+     "titulo": "PALMEIRAS É RECEBIDO COM FESTA NO BRASIL DEPOIS DE CONQUISTAR A LIBERTADORES; VEJA VÍDEOS",
+     "canal": "UOL Esporte",
+     "views": 37169,
+     "likes": 377,
+     "comentarios": 16,
+     "publicado": "2026-11-29T13:10:34Z",
+     "duracao_s": 111,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=_t17w8XLcIs"
+    },
+    {
+     "id": "FrJUqQH_OB4",
+     "titulo": "AO VIVO: PALMEIRAS TETRACAMPEÃO! DESEMBARQUE COM A TAÇA E FESTA NO AEROPORCO",
+     "canal": "ARENA WEB",
+     "views": 36133,
+     "likes": 513,
+     "comentarios": 11,
+     "publicado": "2026-11-29T05:06:08Z",
+     "duracao_s": 2296,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=FrJUqQH_OB4"
+    },
+    {
+     "id": "R-yP0VOZ_wE",
+     "titulo": "Chegada do ônibus do Palmeiras para a festa de campeão da Libertadores",
+     "canal": "Palmeiras On",
+     "views": 29626,
+     "likes": 1225,
+     "comentarios": 7,
+     "publicado": "2026-11-29T11:20:24Z",
+     "duracao_s": 12,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=R-yP0VOZ_wE"
+    },
+    {
+     "id": "WXOSwc27aBQ",
+     "titulo": "😱FESTA EMOCIONANTE! VEJA COMO FOI A CHEGADA DOS JOGADORES CAMPÕES AO CT DO PLAMEIRAS",
+     "canal": "PrimerReact",
+     "views": 28209,
+     "likes": 895,
+     "comentarios": 12,
+     "publicado": "2026-11-29T10:17:55Z",
+     "duracao_s": 661,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=WXOSwc27aBQ"
+    },
+    {
+     "id": "r9I8eU70fJg",
+     "titulo": "PALMEIRAS CAMPEÃO! BASTIDORES DA FESTA, ANDREAS SE EMOCIONA E CARLOS MIGUEL FALA COM MARCÃO",
+     "canal": "Mil Grau",
+     "views": 22187,
+     "likes": 1658,
+     "comentarios": 20,
+     "publicado": "2026-11-29T02:49:56Z",
+     "duracao_s": 845,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=r9I8eU70fJg"
+    },
+    {
+     "id": "z4fN6UVGetU",
+     "titulo": "Torcida faz festa após Palmeiras conquistar o tetra da Libertadores | Jornal da Band",
+     "canal": "Band Jornalismo",
+     "views": 10295,
+     "likes": 126,
+     "comentarios": 4,
+     "publicado": "2026-11-28T23:35:31Z",
+     "duracao_s": 38,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=z4fN6UVGetU"
+    },
+    {
+     "id": "UGeBigkeXBI",
+     "titulo": "PALMEIRAS TÈTRA CAMPEÃO DA LIBERTADORES, FESTA COMPLETA 💚",
+     "canal": "RAÇA VERDÃO",
+     "views": 6888,
+     "likes": 145,
+     "comentarios": 3,
+     "publicado": "2026-11-29T12:58:16Z",
+     "duracao_s": 1147,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=UGeBigkeXBI"
+    },
+    {
+     "id": "ykZX4HJjSZo",
+     "titulo": "É CAMPEÃO! VEJA A FESTA DOS JOGADORES DO PALMEIRAS E OS BASTIDORES APÓS O TÍTULO DA LIBERTADORES 🐷🏆",
+     "canal": "Esporte na Band",
+     "views": 6535,
+     "likes": 157,
+     "comentarios": 3,
+     "publicado": "2026-11-29T12:32:16Z",
+     "duracao_s": 970,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ykZX4HJjSZo"
+    },
+    {
+     "id": "LeTNjcp6MJI",
+     "titulo": "🟢 CARAVANA DO PALMEIRAS CHEGA PARA O JOGO! 🐷",
+     "canal": "Ricardo Ikki Esportes",
+     "views": 5189,
+     "likes": 252,
+     "comentarios": 2,
+     "publicado": "2026-11-28T17:01:38Z",
+     "duracao_s": 29,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=LeTNjcp6MJI"
+    },
+    {
+     "id": "B8hd2YdyBQk",
+     "titulo": "Torcidas de Palmeiras e Estudiantes fazem festa na chegada ao estádio da final da Libertadores",
+     "canal": "Estadão",
+     "views": 4327,
+     "likes": 59,
+     "comentarios": 0,
+     "publicado": "2026-11-28T18:53:38Z",
+     "duracao_s": 90,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=B8hd2YdyBQk"
+    },
+    {
+     "id": "YbyutA9eU28",
+     "titulo": "🏆 PALMEIRAS É TETRA DA LIBERTADORES! SOSA HERÓI E FESTA DE ARREPIAR NA FRENTE DA ACADEMIA! | AO VIVO",
+     "canal": "PVA-PORTAL DA VOZ ALVIVERDE",
+     "views": 757,
+     "likes": 95,
+     "comentarios": 0,
+     "publicado": "2026-11-29T13:47:57Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=YbyutA9eU28"
+    }
+   ],
+   "consulta": "Palmeiras chega festa",
+   "n_videos": 23,
+   "mais_de": true,
+   "views": 2865779,
+   "top": [
+    {
+     "titulo": "VERDÃO É TETRA DA AMÉRICA! CONFIRA A FESTA DO ELENCO DO PALMEIRAS APÓS TÍTULO DA LIBERTADORES | ESPN",
+     "canal": "ESPN Brasil",
+     "views": 645309,
+     "url": "https://www.youtube.com/watch?v=PB8timEojKk",
+     "publicado": "2026-11-28T23:17:58Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "AO VIVO: PALMEIRAS DESEMBARCA COM A TAÇA DA LIBERTADORES! | ge tv",
+     "canal": "ge tv",
+     "views": 402834,
+     "url": "https://www.youtube.com/watch?v=sG1OR7wHmzo",
+     "publicado": "2026-11-29T07:06:10Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "PALMEIRAS CHEGA AO CT E FAZ A FESTA COM A TORCIDA! | sportv",
+     "canal": "ge tv",
+     "views": 360165,
+     "url": "https://www.youtube.com/watch?v=jQVcstyyNpQ",
+     "publicado": "2026-11-29T07:28:01Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras montevideu festa tetracampeonato": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "PB8timEojKk",
+     "titulo": "VERDÃO É TETRA DA AMÉRICA! CONFIRA A FESTA DO ELENCO DO PALMEIRAS APÓS TÍTULO DA LIBERTADORES | ESPN",
+     "canal": "ESPN Brasil",
+     "views": 645309,
+     "likes": 8782,
+     "comentarios": 214,
+     "publicado": "2026-11-28T23:17:58Z",
+     "duracao_s": 1446,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=PB8timEojKk"
+    },
+    {
+     "id": "sG1OR7wHmzo",
+     "titulo": "AO VIVO: PALMEIRAS DESEMBARCA COM A TAÇA DA LIBERTADORES! | ge tv",
+     "canal": "ge tv",
+     "views": 402834,
+     "likes": 10512,
+     "comentarios": 128,
+     "publicado": "2026-11-29T07:06:10Z",
+     "duracao_s": 3935,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=sG1OR7wHmzo"
+    },
+    {
+     "id": "X3E7PoXR4gM",
+     "titulo": "PALMEIRAS TETRACAMPEÃO DA LIBERTADORES: PÓS-JOGO DIRETO DE MONTEVIDÉU | SPORTSCENTER",
+     "canal": "ESPN Brasil",
+     "views": 300696,
+     "likes": 5393,
+     "comentarios": 27,
+     "publicado": "2026-11-28T23:39:59Z",
+     "duracao_s": 3380,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=X3E7PoXR4gM"
+    },
+    {
+     "id": "s35dOmVzYrg",
+     "titulo": "AO VIVO! A CHEGADA DOS TETRACAMPEÕES DA LIBERTADORES!",
+     "canal": "TV Palmeiras",
+     "views": 214255,
+     "likes": 12474,
+     "comentarios": 260,
+     "publicado": "2026-11-29T08:27:20Z",
+     "duracao_s": 6876,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=s35dOmVzYrg"
+    },
+    {
+     "id": "32ymaCyRzUw",
+     "titulo": "AEROPORCO | PALMEIRAS TETRACAMPEÃO DA LIBERTADORES!",
+     "canal": "CazéTV",
+     "views": 147279,
+     "likes": 2951,
+     "comentarios": 12,
+     "publicado": "2026-11-29T07:40:06Z",
+     "duracao_s": 5146,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=32ymaCyRzUw"
+    },
+    {
+     "id": "GDyWPj5pgr0",
+     "titulo": "PALMEIRAS TETRACAMPEÃO DA LIBERTADORES E AULA NA ARQUIBANCADA/ Palmeiras 1 x 0 Estudiantes",
+     "canal": "Futebol pelo Mundo",
+     "views": 122605,
+     "likes": 10030,
+     "comentarios": 252,
+     "publicado": "2026-11-29T13:16:56Z",
+     "duracao_s": 1742,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=GDyWPj5pgr0"
+    },
+    {
+     "id": "8kzegbnYFm8",
+     "titulo": "ABEL FERREIRA AO VIVO | COLETIVA DO PALMEIRAS AO VIVO | PALMEIRAS TETRACAMPEÃO | CAZE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 45507,
+     "likes": 343,
+     "comentarios": 0,
+     "publicado": "2026-11-29T00:10:01Z",
+     "duracao_s": 5886,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=8kzegbnYFm8"
+    },
+    {
+     "id": "c2BBqyO_gnE",
+     "titulo": "TORCIDA DO PALMEIRAS CONFIANTE NO TETRACAMPEONATO DA LIBERTADORES",
+     "canal": "Esporte na Band",
+     "views": 4374,
+     "likes": 57,
+     "comentarios": 1,
+     "publicado": "2026-11-28T16:30:17Z",
+     "duracao_s": 177,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=c2BBqyO_gnE"
+    },
+    {
+     "id": "9GnuYm_nqd4",
+     "titulo": "FESTA ALVIVERDE CONTINUA NA CHEGADA DO PALMEIRAS A SÃO PAULO",
+     "canal": "Voz do Esporte",
+     "views": 1907,
+     "likes": 40,
+     "comentarios": 0,
+     "publicado": "2026-11-29T02:25:39Z",
+     "duracao_s": 74,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=9GnuYm_nqd4"
+    },
+    {
+     "id": "MhoTr-qRd7g",
+     "titulo": "O PALMEIRAS É TETRACAMPEÃO DA AMÉRICA! #palmeiras #verdão",
+     "canal": "Mapas Ouro Analytics",
+     "views": 1160,
+     "likes": 74,
+     "comentarios": 1,
+     "publicado": "2026-11-29T00:54:04Z",
+     "duracao_s": 75,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=MhoTr-qRd7g"
+    },
+    {
+     "id": "c8DHqAcU_Dw",
+     "titulo": "PALMEIRAS TETRACAMPEÃO DA LIBERTADORES! VEJA A FESTA AO VIVO DIRETO DE MONTEVIDÉU | Tropa ge tv",
+     "canal": "Kel Gamer 81",
+     "views": 137,
+     "likes": null,
+     "comentarios": 0,
+     "publicado": "2026-11-28T20:35:42Z",
+     "duracao_s": 374,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=c8DHqAcU_Dw"
+    }
+   ],
+   "consulta": "Palmeiras Montevidéu FESTA tetracampeonato",
+   "n_videos": 11,
+   "mais_de": false,
+   "views": 1886063,
+   "top": [
+    {
+     "titulo": "VERDÃO É TETRA DA AMÉRICA! CONFIRA A FESTA DO ELENCO DO PALMEIRAS APÓS TÍTULO DA LIBERTADORES | ESPN",
+     "canal": "ESPN Brasil",
+     "views": 645309,
+     "url": "https://www.youtube.com/watch?v=PB8timEojKk",
+     "publicado": "2026-11-28T23:17:58Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "AO VIVO: PALMEIRAS DESEMBARCA COM A TAÇA DA LIBERTADORES! | ge tv",
+     "canal": "ge tv",
+     "views": 402834,
+     "url": "https://www.youtube.com/watch?v=sG1OR7wHmzo",
+     "publicado": "2026-11-29T07:06:10Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "PALMEIRAS TETRACAMPEÃO DA LIBERTADORES: PÓS-JOGO DIRETO DE MONTEVIDÉU | SPORTSCENTER",
+     "canal": "ESPN Brasil",
+     "views": 300696,
+     "url": "https://www.youtube.com/watch?v=X3E7PoXR4gM",
+     "publicado": "2026-11-28T23:39:59Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo ceni rogerio possibilidade": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "Kzpx2n3LhR4",
+     "titulo": "Rogério Ceni no Flamengo #flamengo #mengão #bahia #mengo #futebol",
+     "canal": "Klistube",
+     "views": 164074,
+     "likes": 6289,
+     "comentarios": 638,
+     "publicado": "2026-11-27T23:22:14Z",
+     "duracao_s": 64,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Kzpx2n3LhR4"
+    },
+    {
+     "id": "Lspf1-mrjmY",
+     "titulo": "PRESIDENTE DO FLAMENGO LIGOU PARA ROGERIO CENI? | JOSÉ BOTO DECIDIU SE FICA NO MENGÃO? ELE RESPONDEU",
+     "canal": "Venê Casagrande",
+     "views": 102608,
+     "likes": 4721,
+     "comentarios": 404,
+     "publicado": "2026-11-27T20:27:38Z",
+     "duracao_s": 495,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Lspf1-mrjmY"
+    },
+    {
+     "id": "itKlu_CxLbs",
+     "titulo": "🔥 FLAMENGO CONSULTA ROGÉRIO CENI, ARSENAL QUER NICO PAZ E UNITED RENOVA COM BRUNO FERNANDES!",
+     "canal": "LX Football",
+     "views": 79085,
+     "likes": 1363,
+     "comentarios": 5,
+     "publicado": "2026-11-28T15:00:24Z",
+     "duracao_s": 144,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=itKlu_CxLbs"
+    },
+    {
+     "id": "VAXz_jDOEqQ",
+     "titulo": "🚨🗣️ “NÃO TIVE CONTATO NENHUM COM O FLAMENGO…” COLETIVA ROGÉRIO CENI - BOTAFOGO 1X2 BAHIA",
+     "canal": "Canal do Puco",
+     "views": 52784,
+     "likes": 1378,
+     "comentarios": 110,
+     "publicado": "2026-11-29T04:40:20Z",
+     "duracao_s": 766,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VAXz_jDOEqQ"
+    },
+    {
+     "id": "RRWA4VTr4ZQ",
+     "titulo": "A PROVÁVEL ESCALAÇÃO DO FLAMENGO | ROGÉRIO CENI FALA SOBRE CHANCE DE IR PAR AO MENGÃO",
+     "canal": "Venê Casagrande",
+     "views": 48610,
+     "likes": 3455,
+     "comentarios": 299,
+     "publicado": "2026-11-29T11:17:50Z",
+     "duracao_s": 663,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=RRWA4VTr4ZQ"
+    },
+    {
+     "id": "5rmOC9lFpe0",
+     "titulo": "ROGERIO CENI no FLAMENGO em 2027 ? A VERDADE ! SAÍDA de LEONARDO JARDIM ! REVIRAVOLTA no FLAMENGO !",
+     "canal": "MEU MENGÃO REACT",
+     "views": 44352,
+     "likes": 845,
+     "comentarios": 23,
+     "publicado": "2026-11-28T18:04:53Z",
+     "duracao_s": 1501,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5rmOC9lFpe0"
+    },
+    {
+     "id": "VCwIROOV0dg",
+     "titulo": "LOUCURA TOTAL! CENI NOVO TÉCNICO DO MENGÃO? CONMEBOL RESPONDE FLAMENGO!",
+     "canal": "Mengão O MELHOR",
+     "views": 42669,
+     "likes": 3059,
+     "comentarios": 176,
+     "publicado": "2026-11-27T19:22:20Z",
+     "duracao_s": 1191,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VCwIROOV0dg"
+    },
+    {
+     "id": "YWvMsMteddU",
+     "titulo": "FLAMENGO FAZ EXIGÊNCIA ANTES DE ANUNCIAR CONTRATAÇÃO! EVERTON RIBEIRO EM 2027? CENI CONTATADO!",
+     "canal": "Lucão Vital",
+     "views": 39305,
+     "likes": 1191,
+     "comentarios": 101,
+     "publicado": "2026-11-28T12:00:03Z",
+     "duracao_s": 1387,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=YWvMsMteddU"
+    },
+    {
+     "id": "HAPRiNr9xOE",
+     "titulo": "ROGÉRIO CENI NO FLAMENGO PARA 2027? A VERDADE SOBRE O TÉCNICO PRECISA SER DITA!!!",
+     "canal": "William Godoy",
+     "views": 34623,
+     "likes": 2081,
+     "comentarios": 340,
+     "publicado": "2026-11-28T15:10:02Z",
+     "duracao_s": 937,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HAPRiNr9xOE"
+    },
+    {
+     "id": "HOmn9omCP-M",
+     "titulo": "Flamengo consulta Rogério Ceni e avalia possível retorno em 2027!",
+     "canal": "NU SOCCER",
+     "views": 32032,
+     "likes": 57,
+     "comentarios": 3,
+     "publicado": "2026-11-29T13:00:11Z",
+     "duracao_s": 6,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HOmn9omCP-M"
+    },
+    {
+     "id": "YUA0_MKARLc",
+     "titulo": "NEGOCIAÇÃO AVANÇADA! ROGÉRIO CENI NO FLAMENGO? REUNIÃO MARCADA! ÚLTIMAS DO MENGÃO!",
+     "canal": "RaFla Mello",
+     "views": 26992,
+     "likes": 2754,
+     "comentarios": 239,
+     "publicado": "2026-11-27T20:20:06Z",
+     "duracao_s": 632,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=YUA0_MKARLc"
+    },
+    {
+     "id": "vYQgefitaVA",
+     "titulo": "ROGÉRIO CENI NO FLAMENGO?",
+     "canal": "Cortes do Flow Sport Club [OFICIAL]",
+     "views": 24008,
+     "likes": 542,
+     "comentarios": 14,
+     "publicado": "2026-11-27T19:08:34Z",
+     "duracao_s": 487,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=vYQgefitaVA"
+    },
+    {
+     "id": "Lt3RHHZayuA",
+     "titulo": "Pilhado critica o interesse do Flamengo em Rogério Ceni do Bahia! #rogerioceni #FLAMENGO",
+     "canal": "Fanaticosporfutebol ",
+     "views": 23749,
+     "likes": 399,
+     "comentarios": 112,
+     "publicado": "2026-11-28T10:18:25Z",
+     "duracao_s": 76,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Lt3RHHZayuA"
+    },
+    {
+     "id": "VGQatc6dIwc",
+     "titulo": "🚨 MERCADO AGITADO! Adeus, Lucas Moura? Dorival ou Rogério Ceni no Flamengo? Martinelli no Palmeiras?",
+     "canal": "De-carona Futebol",
+     "views": 23476,
+     "likes": 368,
+     "comentarios": 27,
+     "publicado": "2026-11-28T16:19:53Z",
+     "duracao_s": 682,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VGQatc6dIwc"
+    },
+    {
+     "id": "OBzH-yD0iTc",
+     "titulo": "ROGÉRIO CENI ABRE O JOGO SOBRE TREINAR O FLAMENGO EM 2027! RIVER PLATE QUER PULGAR! PRÉ-JOGO!",
+     "canal": "RaFla Mello",
+     "views": 20975,
+     "likes": 2739,
+     "comentarios": 198,
+     "publicado": "2026-11-29T13:40:05Z",
+     "duracao_s": 840,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=OBzH-yD0iTc"
+    },
+    {
+     "id": "i8bS1b2EQ38",
+     "titulo": "PROVÁVEL ESCALAÇÃO FLAMENGO X CORITIBA! ROGÉRIO CENI NO FLAMENGO! JARDIM DE SAÍDA! PALMEIRAS SOBERBO",
+     "canal": "Wesley FLA 12",
+     "views": 19417,
+     "likes": 640,
+     "comentarios": 53,
+     "publicado": "2026-11-28T13:02:48Z",
+     "duracao_s": 1294,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i8bS1b2EQ38"
+    },
+    {
+     "id": "T46v2HEvLUs",
+     "titulo": "NOVO TÉCNICO DO FLAMENGO?",
+     "canal": "KARLUS DANIEU",
+     "views": 18020,
+     "likes": 764,
+     "comentarios": 58,
+     "publicado": "2026-11-27T21:25:19Z",
+     "duracao_s": 47,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=T46v2HEvLUs"
+    },
+    {
+     "id": "ILuk2c0xfD8",
+     "titulo": "ROGÉRIO CENI É UM BOM NOME PARA O FLAMENGO ? ",
+     "canal": "Fala, João Guilherme!",
+     "views": 17849,
+     "likes": 1037,
+     "comentarios": 175,
+     "publicado": "2026-11-28T22:00:32Z",
+     "duracao_s": 442,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ILuk2c0xfD8"
+    },
+    {
+     "id": "ZUBa6p368Xc",
+     "titulo": "ROGERIO CENI É OPÇÃO PARA POSSÍVEL SAÍDA DE JARDIM? PROVÁVEL ESCALAÇÃO DO FLA CONTRA O CORITIBA",
+     "canal": "DECO SRN",
+     "views": 17246,
+     "likes": 1106,
+     "comentarios": 32,
+     "publicado": "2026-11-28T14:19:19Z",
+     "duracao_s": 7249,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=ZUBa6p368Xc"
+    },
+    {
+     "id": "7hNUX4rAUZQ",
+     "titulo": "LEONARDO JARDIM E BOTO DEVEM SAIR DO FLA | ROGÉRIO CENI É UMA OPÇÃO PARA O BAP?! | CHURRASCO DO DECA",
+     "canal": "Zona Rubro Negra",
+     "views": 14364,
+     "likes": 846,
+     "comentarios": 27,
+     "publicado": "2026-11-28T02:47:13Z",
+     "duracao_s": 9595,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=7hNUX4rAUZQ"
+    },
+    {
+     "id": "5agFhZHVd6g",
+     "titulo": "🚨 SABADÃO DE NEGÓCIOS NO FLAMENGO! ROGÉRIO CENI PINTANDO NO MENGÃO! OLHA O BAP",
+     "canal": "Mundo Fla React",
+     "views": 13530,
+     "likes": 229,
+     "comentarios": 0,
+     "publicado": "2026-11-28T14:34:35Z",
+     "duracao_s": 1384,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5agFhZHVd6g"
+    },
+    {
+     "id": "N89v51jZ7M8",
+     "titulo": "BAP AGIU RÁPIDO!! SUBSTITUTO DO JARDIM | CHEGADA DE ROGÉRIO CENI NO FLAMENGO E MAIS...",
+     "canal": "Malvadão!",
+     "views": 12694,
+     "likes": 123,
+     "comentarios": 0,
+     "publicado": "2026-11-29T00:20:54Z",
+     "duracao_s": 42900,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=N89v51jZ7M8"
+    },
+    {
+     "id": "VsI-BCo6T3E",
+     "titulo": "ROGÉRIO CENI NO FLAMENGO? #flamengo #flamengooficial #rogerioceni",
+     "canal": "Ygor Edward (YgorShow)",
+     "views": 12233,
+     "likes": 863,
+     "comentarios": 37,
+     "publicado": "2026-11-27T20:02:07Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VsI-BCo6T3E"
+    },
+    {
+     "id": "Pok_cLhyXLY",
+     "titulo": "SAIU AGORA! CENI ABRE O JOGO SOBRE RETORNO AO FLA E NAÇÃO REPROVA! RETORNO MAIS FÁCIL SEM JARDIM?",
+     "canal": "Paparazzo Rubro-Negro",
+     "views": 10967,
+     "likes": 1247,
+     "comentarios": 117,
+     "publicado": "2026-11-29T15:37:44Z",
+     "duracao_s": 1054,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Pok_cLhyXLY"
+    },
+    {
+     "id": "OE6HbObIvnY",
+     "titulo": "Notícia Urgente! Rogério Ceni deve ser o novo técnico do flamengo #shorts",
+     "canal": "Papo de craque",
+     "views": 9270,
+     "likes": 282,
+     "comentarios": 10,
+     "publicado": "2026-11-28T01:05:29Z",
+     "duracao_s": 51,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=OE6HbObIvnY"
+    }
+   ],
+   "consulta": "Flamengo Ceni Rogério possibilidade",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 904932,
+   "top": [
+    {
+     "titulo": "Rogério Ceni no Flamengo #flamengo #mengão #bahia #mengo #futebol",
+     "canal": "Klistube",
+     "views": 164074,
+     "url": "https://www.youtube.com/watch?v=Kzpx2n3LhR4",
+     "publicado": "2026-11-27T23:22:14Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "PRESIDENTE DO FLAMENGO LIGOU PARA ROGERIO CENI? | JOSÉ BOTO DECIDIU SE FICA NO MENGÃO? ELE RESPONDEU",
+     "canal": "Venê Casagrande",
+     "views": 102608,
+     "url": "https://www.youtube.com/watch?v=Lspf1-mrjmY",
+     "publicado": "2026-11-27T20:27:38Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🔥 FLAMENGO CONSULTA ROGÉRIO CENI, ARSENAL QUER NICO PAZ E UNITED RENOVA COM BRUNO FERNANDES!",
+     "canal": "LX Football",
+     "views": 79085,
+     "url": "https://www.youtube.com/watch?v=itKlu_CxLbs",
+     "publicado": "2026-11-28T15:00:24Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras festa tetracampeonato madrugada": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "VY4ztNdqBME",
+     "titulo": "A festa do tetracampeonato da Libertadores tomou conta da chegada do Palmeiras a São Paulo! 💚🏆",
+     "canal": "OneSoccer Br",
+     "views": 815,
+     "likes": 49,
+     "comentarios": 1,
+     "publicado": "2026-11-29T15:54:53Z",
+     "duracao_s": 45,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VY4ztNdqBME"
+    },
+    {
+     "id": "2eOXcrRMVxY",
+     "titulo": "MADRUGADA ALVIVERDE: TORCIDA DO PALMEIRAS FESTEJA TETRACAMPEONATO DA LIBERTADORES",
+     "canal": "BandNews FM Esportes",
+     "views": 423,
+     "likes": 17,
+     "comentarios": 0,
+     "publicado": "2026-11-29T05:14:11Z",
+     "duracao_s": 32,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=2eOXcrRMVxY"
+    }
+   ],
+   "consulta": "Palmeiras Festa tetracampeonato madrugada",
+   "n_videos": 2,
+   "mais_de": false,
+   "views": 1238,
+   "top": [
+    {
+     "titulo": "A festa do tetracampeonato da Libertadores tomou conta da chegada do Palmeiras a São Paulo! 💚🏆",
+     "canal": "OneSoccer Br",
+     "views": 815,
+     "url": "https://www.youtube.com/watch?v=VY4ztNdqBME",
+     "publicado": "2026-11-29T15:54:53Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "MADRUGADA ALVIVERDE: TORCIDA DO PALMEIRAS FESTEJA TETRACAMPEONATO DA LIBERTADORES",
+     "canal": "BandNews FM Esportes",
+     "views": 423,
+     "url": "https://www.youtube.com/watch?v=2eOXcrRMVxY",
+     "publicado": "2026-11-29T05:14:11Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo coritiba campeao rubro-negro": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "mWOviOfXlDI",
+     "titulo": "veja o provável time do campeão Flamengo contra o Coritiba",
+     "canal": "Canal rubro-negro notícias",
+     "views": 21684,
+     "likes": 241,
+     "comentarios": 5,
+     "publicado": "2026-11-29T00:22:26Z",
+     "duracao_s": 20,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=mWOviOfXlDI"
+    },
+    {
+     "id": "cqwLB7at6Ms",
+     "titulo": "MENGÃO BUSCOU A VITÓRIA NO APAGAR DAS LUZES! 3x2 NO CORITIBA! #flamengo #brasileirão  #futebol",
+     "canal": "Universo Rubro-Negro",
+     "views": 7326,
+     "likes": 261,
+     "comentarios": 0,
+     "publicado": "2026-11-29T15:00:02Z",
+     "duracao_s": 72,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=cqwLB7at6Ms"
+    },
+    {
+     "id": "8DbmXz6X2zg",
+     "titulo": "TODAS AS INFORMAÇÕES DE CORITIBA X FLAMENGO, PELO CAMPEONATO BRASILEIRO 2026! RETA FINAL!",
+     "canal": "Paparazzo Rubro-Negro",
+     "views": 5429,
+     "likes": 212,
+     "comentarios": 7,
+     "publicado": "2026-11-29T10:00:23Z",
+     "duracao_s": 149,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=8DbmXz6X2zg"
+    },
+    {
+     "id": "LHdFh9Ud2xM",
+     "titulo": "CORITIBA X FLAMENGO I TUDO SOBRE A PARTIDA I RODADA 37 I BRASILEIRÃO 2026",
+     "canal": "Placar Rubro-Negro",
+     "views": 4690,
+     "likes": 138,
+     "comentarios": 1,
+     "publicado": "2026-11-29T12:21:00Z",
+     "duracao_s": 4151,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=LHdFh9Ud2xM"
+    },
+    {
+     "id": "9jUqzDS01Ms",
+     "titulo": "Domingo tem Mengão Deca campeão Coritiba x Flamengo 16h",
+     "canal": "Aldo Rubro-Negro",
+     "views": 1448,
+     "likes": 28,
+     "comentarios": 0,
+     "publicado": "2026-11-27T19:35:20Z",
+     "duracao_s": 11,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=9jUqzDS01Ms"
+    },
+    {
+     "id": "HMPvaop9KZs",
+     "titulo": "AGORA  Relembre a pintura do Flamengo antes do duelo contra o Coritiba",
+     "canal": "Robô Noticias",
+     "views": 943,
+     "likes": 28,
+     "comentarios": 0,
+     "publicado": "2026-11-28T23:22:34Z",
+     "duracao_s": 68,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HMPvaop9KZs"
+    },
+    {
+     "id": "pVS_bNNTj0Y",
+     "titulo": "Eh aí galera hoje tem Mengão vamos juntos torcer #flamengo #naçãorubronegra #mengão #malvadão #nação",
+     "canal": "Luciano Marks Composições ",
+     "views": 845,
+     "likes": 34,
+     "comentarios": 0,
+     "publicado": "2026-11-29T14:38:15Z",
+     "duracao_s": 11,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=pVS_bNNTj0Y"
+    },
+    {
+     "id": "fIMz0ew71Tg",
+     "titulo": "CORITIBA X FLAMENGO - AO VIVO | CAMPEONATO BRASILEIRO – 29/11/2026",
+     "canal": "Voz do Esporte",
+     "views": 797,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-11-29T17:30:01Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=fIMz0ew71Tg"
+    },
+    {
+     "id": "pK-X_h0FyQg",
+     "titulo": "DECACAMPEÃO EM CAMPO, DE OLHO EM 2027!",
+     "canal": "FALA URUBU REI",
+     "views": 529,
+     "likes": 13,
+     "comentarios": 0,
+     "publicado": "2026-11-29T13:24:33Z",
+     "duracao_s": 78,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=pK-X_h0FyQg"
+    },
+    {
+     "id": "TlmGveakDtI",
+     "titulo": "L.JARDIM DEVE SAIR DO FLAMENGO | CALENDÁRIO DO CARIOCA DE 2027 | MUDANÇAS CONTRA O CORITIBA?",
+     "canal": "Mariana e Maiara Costa - Fla",
+     "views": 309,
+     "likes": 26,
+     "comentarios": 1,
+     "publicado": "2026-11-28T12:16:21Z",
+     "duracao_s": 3745,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=TlmGveakDtI"
+    },
+    {
+     "id": "Nqeh_7o4wuI",
+     "titulo": "CORITIBA X FLAMENGO | AO VIVO COM IMAGENS | BRASILEIRÃO 2026 | DIRETO DO COUTO PEREIRA",
+     "canal": "O Tikitaka Sports",
+     "views": 248,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:40:11Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=Nqeh_7o4wuI"
+    },
+    {
+     "id": "n3Ycr61gT7Y",
+     "titulo": "🔴 CORITIBA X FLAMENGO HOJE – ONDE ASSISTIR AO VIVO COM IMAGENS | GLOBO E PREMIERE",
+     "canal": "O Mengão Em Campo",
+     "views": 215,
+     "likes": null,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:07:04Z",
+     "duracao_s": 5,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=n3Ycr61gT7Y"
+    },
+    {
+     "id": "Pr0MDdVDiug",
+     "titulo": "CORITIBA X FLAMENGO | AO VIVO COM IMAGENS DO COUTO PEREIRA | BRASILEIRÃO 2026 | FLAMENGO AO VIVO",
+     "canal": "O Tikitaka Sports",
+     "views": 152,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:36:00Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=Pr0MDdVDiug"
+    },
+    {
+     "id": "mBSFrVoVy-I",
+     "titulo": "FLAMENGO ENFRENTA O CORITIBA HOJE! Veja escalação, desfalques e onde assistir!",
+     "canal": "Por Dentro da Gávea",
+     "views": 152,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:34:32Z",
+     "duracao_s": 177,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=mBSFrVoVy-I"
+    },
+    {
+     "id": "F-u0BrU-f-M",
+     "titulo": "Resumão da manhã: Pedro busca artilharia do campeonato contra o Coritiba",
+     "canal": "Mengão Diário",
+     "views": 51,
+     "likes": 2,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:00:38Z",
+     "duracao_s": 78,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=F-u0BrU-f-M"
+    },
+    {
+     "id": "QIviAGjD4Pg",
+     "titulo": "TUDO SOBRE CORITIBA X FLAMENGO! ESCALAÇÕES, ANÁLISE TÁTICA E PALPITE | PRÉ-JOGO FRN",
+     "canal": "Flanálise RN",
+     "views": 7,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-11-28T21:30:39Z",
+     "duracao_s": 504,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QIviAGjD4Pg"
+    },
+    {
+     "id": "_H4AKha_mn0",
+     "titulo": "🏆 CAMPEÃO EM CAMPO! COMO VEM O FLAMENGO CONTRA O CORITIBA? | Rapidinha com Baesso",
+     "canal": "Bruno Baesso",
+     "views": 1,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-11-29T18:09:13Z",
+     "duracao_s": 84,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=_H4AKha_mn0"
+    },
+    {
+     "id": "4J8gebfgBrU",
+     "titulo": "O Coxa fez 2 a 0 no Maracanã e o Flamengo VIROU EM 8 MINUTOS 😱🔴⚫ #shorts",
+     "canal": "Manto Contado",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-11-27T21:21:21Z",
+     "duracao_s": 54,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=4J8gebfgBrU"
+    }
+   ],
+   "consulta": "Flamengo Coritiba campeão Rubro-Negro",
+   "n_videos": 18,
+   "mais_de": false,
+   "views": 44826,
+   "top": [
+    {
+     "titulo": "veja o provável time do campeão Flamengo contra o Coritiba",
+     "canal": "Canal rubro-negro notícias",
+     "views": 21684,
+     "url": "https://www.youtube.com/watch?v=mWOviOfXlDI",
+     "publicado": "2026-11-29T00:22:26Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "MENGÃO BUSCOU A VITÓRIA NO APAGAR DAS LUZES! 3x2 NO CORITIBA! #flamengo #brasileirão  #futebol",
+     "canal": "Universo Rubro-Negro",
+     "views": 7326,
+     "url": "https://www.youtube.com/watch?v=cqwLB7at6Ms",
+     "publicado": "2026-11-29T15:00:02Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "TODAS AS INFORMAÇÕES DE CORITIBA X FLAMENGO, PELO CAMPEONATO BRASILEIRO 2026! RETA FINAL!",
+     "canal": "Paparazzo Rubro-Negro",
+     "views": 5429,
+     "url": "https://www.youtube.com/watch?v=8DbmXz6X2zg",
+     "publicado": "2026-11-29T10:00:23Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "corinthians escalacoes arbitragem": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [],
+   "consulta": "Corinthians escalações arbitragem",
+   "n_videos": 0,
+   "mais_de": false,
+   "views": 0,
+   "top": []
+  }
+ },
+ "flamengo coritiba": {
+  "dia": "2026-11-29",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "ukFKXeo2XP8",
+     "titulo": "EMOCIONANTE! TORCIDA DO FLAMENGO QUASE DERRUBOU A GRADE DO HOTEL! CHEGADA EM CURITIBA! LINDA FESTA!",
+     "canal": "Redação Ninho",
+     "views": 131620,
+     "likes": 3645,
+     "comentarios": 71,
+     "publicado": "2026-11-28T22:17:29Z",
+     "duracao_s": 552,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ukFKXeo2XP8"
+    },
+    {
+     "id": "6sJhDB5NMDA",
+     "titulo": "FLAMENGO JÁ FEZ A ESCOLHA DO NOVO TÉCNICO? ER7 LIVRE PARA ASSINAR! ONDE ASSISTIR MENGÃO X CORITIBA!",
+     "canal": "FLAZOEIRO",
+     "views": 123932,
+     "likes": 9667,
+     "comentarios": 354,
+     "publicado": "2026-11-29T11:38:16Z",
+     "duracao_s": 770,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=6sJhDB5NMDA"
+    },
+    {
+     "id": "wLLzRrZECCg",
+     "titulo": "🔴 AO VIVO: CORITIBA X FLAMENGO | BRASILEIRÃO 2026 | 37ª RODADA | PRÉ-JOGO | COM IMAGENS NA TV GLOBO",
+     "canal": "Mauro Sant Anna",
+     "views": 61987,
+     "likes": 1632,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:54:22Z",
+     "duracao_s": 15551,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=wLLzRrZECCg"
+    },
+    {
+     "id": "JtBRnK1TY1s",
+     "titulo": "Escalação do Flamengo para meter o fumo no Coritiba #flamengo #brasileirão",
+     "canal": "FLAFUT10",
+     "views": 57254,
+     "likes": 1042,
+     "comentarios": 8,
+     "publicado": "2026-11-28T12:08:00Z",
+     "duracao_s": 62,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=JtBRnK1TY1s"
+    },
+    {
+     "id": "X1ZTuesCqh0",
+     "titulo": "Tem titular do Mengão na mira de gringo, baixa até o fim do ano e Pedro atrás de um feito inédito e+",
+     "canal": "Giro Fla ",
+     "views": 49672,
+     "likes": 2628,
+     "comentarios": 41,
+     "publicado": "2026-11-29T08:45:20Z",
+     "duracao_s": 126,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=X1ZTuesCqh0"
+    },
+    {
+     "id": "GriAjkvwV7E",
+     "titulo": "🔴 FLAMENGO x CORITIBA | JOGO AO VIVO | COM IMAGENS DO COUTO PEREIRA | BRASILEIRÃO 2026",
+     "canal": "Coluna do Fla",
+     "views": 45276,
+     "likes": 1402,
+     "comentarios": 0,
+     "publicado": "2026-11-28T13:13:15Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=GriAjkvwV7E"
+    },
+    {
+     "id": "LVXZCJd9P98",
+     "titulo": "ESCALAÇÃO DO FLAMENGO X CORITIBA #FLAMENGO #noticiasdoflamengo #mengão",
+     "canal": "Insider FLA",
+     "views": 43448,
+     "likes": 4535,
+     "comentarios": 101,
+     "publicado": "2026-11-28T14:11:43Z",
+     "duracao_s": 67,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=LVXZCJd9P98"
     },
     {
      "id": "-5-TEDepBoI",
      "titulo": "🔴 AO VIVO: FLAMENGO CHEGA A CURITIBA! BRASILEIRÃO 2026! FESTA DA TORCIDA! COM IMAGEM DIRETO DO HOTEL",
      "canal": "Mauro Sant Anna",
-     "views": 0,
-     "likes": 9,
-     "comentarios": 0,
-     "publicado": "2026-11-28T14:32:54Z",
-     "duracao_s": 0,
+     "views": 40934,
+     "likes": 1221,
+     "comentarios": 11,
+     "publicado": "2026-11-28T22:29:21Z",
+     "duracao_s": 7401,
      "live": true,
      "url": "https://www.youtube.com/watch?v=-5-TEDepBoI"
-    }
-   ],
-   "consulta": "Flamengo Coritiba terá Curitiba",
-   "n_videos": 4,
-   "mais_de": false,
-   "views": 27734,
-   "top": [
-    {
-     "titulo": "NÃO TEMOS SORTE… MÍDIA PARANAENSE DEBATE CORITIBA X FLAMENGO PELO BRASILEIRÃO!",
-     "canal": "Meu Fla React",
-     "views": 27532,
-     "url": "https://www.youtube.com/watch?v=2RLEwOUiWVk",
-     "publicado": "2026-11-27T15:55:50Z",
-     "do_canal": false
     },
     {
-     "titulo": "CORITIBA X FLAMENGO - AO VIVO - CAMPEONATO BRASILEIRO ONDE ASSISTIR COM IMAGENS",
-     "canal": "DVS TV",
-     "views": 168,
-     "url": "https://www.youtube.com/watch?v=TvwRcFxhHY8",
-     "publicado": "2026-11-28T17:54:16Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "TORCEDOR NÃO CANSA DE FESTEJAR! AGORA É EM CURITIBA CONTRA O COXA",
-     "canal": "COVIL RUBRO NEGRO",
-     "views": 34,
-     "url": "https://www.youtube.com/watch?v=yqjxSATCAYY",
-     "publicado": "2026-11-27T01:30:16Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "corinthians atrasados salarios": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "OmbTM75MWPk",
-     "titulo": "PEDIU RESCISÃO!! POR ATRASO DE SALÁRIOS! CARRILLO SOLTA BOMBA! NÃO JOGA MAIS NO CORINTHIANS!",
-     "canal": "VAI CORINTHIANS TV",
-     "views": 18171,
-     "likes": 149,
-     "comentarios": 3,
-     "publicado": "2026-11-28T18:24:59Z",
-     "duracao_s": 42900,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=OmbTM75MWPk"
-    },
-    {
-     "id": "ZO7g2uSPhYQ",
-     "titulo": "OSMAR STABILE, ATUAL PRESIDENTE DO CORINTHIANS, FALA SOBRE PAGAMENTO DE SALÁRIOS ATRASADOS",
-     "canal": "Meu Timão",
-     "views": 3777,
-     "likes": 156,
-     "comentarios": 15,
-     "publicado": "2026-11-28T16:46:06Z",
-     "duracao_s": 31,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ZO7g2uSPhYQ"
-    },
-    {
-     "id": "RzBx40SlrxU",
-     "titulo": "ANDRÉ CASTRO ANTES DO DEBATE DA BAND: SALÁRIOS ATRASADOS E PROPOSTAS PARA O CORINTHIANS",
-     "canal": "Meu Timão",
-     "views": 3393,
-     "likes": 58,
-     "comentarios": 1,
-     "publicado": "2026-11-27T23:29:39Z",
-     "duracao_s": 264,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=RzBx40SlrxU"
-    },
-    {
-     "id": "Jgw72NrxWUI",
-     "titulo": "BOMBA: CORINTHIANS TENTA ANTECIPAÇÃO COM A NIKE PARA PAGAMENTOS DE SALÁRIOS",
-     "canal": "Corinthiano Informa",
-     "views": 3309,
-     "likes": 90,
-     "comentarios": 10,
-     "publicado": "2026-11-27T14:59:39Z",
-     "duracao_s": 598,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Jgw72NrxWUI"
-    },
-    {
-     "id": "v167A_-aYsQ",
-     "titulo": "🚨 JUSTIÇA IMPÕE TRAVAS NO TIMÃO! CRISE DE SALÁRIOS E RECADO DO ELENCO ANTES DO GRÊMIO! #Shorts",
-     "canal": "Campo Alvinegro",
-     "views": 976,
-     "likes": 20,
-     "comentarios": 1,
-     "publicado": "2026-11-27T15:08:30Z",
-     "duracao_s": 140,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=v167A_-aYsQ"
-    },
-    {
-     "id": "7kgw4tWfy_I",
-     "titulo": "Presidente do Corinthians diz que time vai enfrentar Grêmio com salários atrasados",
-     "canal": "Estadão Esportes",
-     "views": 759,
-     "likes": 12,
-     "comentarios": 1,
-     "publicado": "2026-11-28T15:38:19Z",
-     "duracao_s": 90,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=7kgw4tWfy_I"
-    },
-    {
-     "id": "lGy88CY4UN0",
-     "titulo": "André Castro afirma ter recursos para quitar salários atrasados no Corinthians",
-     "canal": "Rádio Coringão",
-     "views": 284,
-     "likes": 6,
-     "comentarios": 0,
-     "publicado": "2026-11-27T23:30:32Z",
-     "duracao_s": 265,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=lGy88CY4UN0"
-    },
-    {
-     "id": "kBCLmVbaZk4",
-     "titulo": "#Corinthians alega p justica q se houver intervenção judicial, vai ter atraso na folha salarial 🤣🤣🤣",
-     "canal": "OIDEOTA",
-     "views": 219,
-     "likes": 20,
-     "comentarios": 0,
-     "publicado": "2026-11-26T20:11:19Z",
-     "duracao_s": 173,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=kBCLmVbaZk4"
-    },
-    {
-     "id": "36-NDX3p02k",
-     "titulo": "Fatura R$ 863 milhões e atrasa salário: o rastro da dívida do Corinthians",
-     "canal": "Rastro do Dinheiro",
-     "views": 52,
-     "likes": 2,
-     "comentarios": 0,
-     "publicado": "2026-11-26T20:00:06Z",
-     "duracao_s": 568,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=36-NDX3p02k"
-    },
-    {
-     "id": "yWnhxG3jGNw",
-     "titulo": "Atraso salarial complica relação no elenco do Corinthians | Corinthians 247",
-     "canal": "Corinthians 247 -  Noticias sobre o Timão",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-11-28T16:41:41Z",
-     "duracao_s": 65,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=yWnhxG3jGNw"
-    }
-   ],
-   "consulta": "Corinthians atrasados salários",
-   "n_videos": 10,
-   "mais_de": false,
-   "views": 30940,
-   "top": [
-    {
-     "titulo": "PEDIU RESCISÃO!! POR ATRASO DE SALÁRIOS! CARRILLO SOLTA BOMBA! NÃO JOGA MAIS NO CORINTHIANS!",
-     "canal": "VAI CORINTHIANS TV",
-     "views": 18171,
-     "url": "https://www.youtube.com/watch?v=OmbTM75MWPk",
-     "publicado": "2026-11-28T18:24:59Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "OSMAR STABILE, ATUAL PRESIDENTE DO CORINTHIANS, FALA SOBRE PAGAMENTO DE SALÁRIOS ATRASADOS",
-     "canal": "Meu Timão",
-     "views": 3777,
-     "url": "https://www.youtube.com/watch?v=ZO7g2uSPhYQ",
-     "publicado": "2026-11-28T16:46:06Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "ANDRÉ CASTRO ANTES DO DEBATE DA BAND: SALÁRIOS ATRASADOS E PROPOSTAS PARA O CORINTHIANS",
-     "canal": "Meu Timão",
-     "views": 3393,
-     "url": "https://www.youtube.com/watch?v=RzBx40SlrxU",
-     "publicado": "2026-11-27T23:29:39Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras estudiantes abel enfrentar": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "hq9GAxNa6HM",
-     "titulo": "ABEL DEU SPOILER? PALMEIRAS DEVE TER NA FINAL TIME QUE JOGOU CONTRA O FLAMENGO, AFIRMA PVC",
-     "canal": "UOL Esporte",
-     "views": 25674,
-     "likes": 292,
-     "comentarios": 18,
-     "publicado": "2026-11-26T18:34:01Z",
-     "duracao_s": 1506,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=hq9GAxNa6HM"
-    },
-    {
-     "id": "ryY2QPpkHhQ",
-     "titulo": "PALMEIRAS X ESTUDIANTES - LIVE PRÉ JOGO | MANO A MANO, COLETIVA DO ABEL FERREIRA, ANÁLISE TÁTICA",
-     "canal": "Parmera Com Emoção",
-     "views": 1521,
-     "likes": 74,
-     "comentarios": 0,
-     "publicado": "2026-11-28T03:59:50Z",
-     "duracao_s": 12773,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=ryY2QPpkHhQ"
-    },
-    {
-     "id": "rtEbMAZNlNc",
-     "titulo": "😱 ABEL SE EMOCIONA COM O CARINHO DA TORCIDA DO VERDÃO!",
-     "canal": "Canal do Verdão",
-     "views": 849,
-     "likes": 34,
-     "comentarios": 3,
-     "publicado": "2026-11-26T23:15:00Z",
-     "duracao_s": 1041,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=rtEbMAZNlNc"
-    },
-    {
-     "id": "tsRgdGO-mFY",
-     "titulo": "Palmeiras em Montevidéu",
-     "canal": "BiA News Brasil & Mundo",
-     "views": 244,
-     "likes": 11,
-     "comentarios": 0,
-     "publicado": "2026-11-27T17:47:48Z",
-     "duracao_s": 105,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=tsRgdGO-mFY"
-    },
-    {
-     "id": "VP4vED_RGr0",
-     "titulo": "📡 RADAR GLOBAL Futebol Abel Ferreira busca terceiro título em nova final da Libertadores",
-     "canal": "Radar Global Futebol",
-     "views": 160,
-     "likes": 14,
-     "comentarios": 0,
-     "publicado": "2026-11-28T00:22:47Z",
-     "duracao_s": 30,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=VP4vED_RGr0"
-    },
-    {
-     "id": "K09PvLOOjAA",
-     "titulo": "Abel Ferreira não pode falhar de novo! Palmeiras busca o tetra da Libertadores",
-     "canal": "Além do apitoo",
-     "views": 46,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-11-27T22:29:13Z",
-     "duracao_s": 259,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=K09PvLOOjAA"
-    }
-   ],
-   "consulta": "Palmeiras Estudiantes Abel enfrentar",
-   "n_videos": 6,
-   "mais_de": false,
-   "views": 28494,
-   "top": [
-    {
-     "titulo": "ABEL DEU SPOILER? PALMEIRAS DEVE TER NA FINAL TIME QUE JOGOU CONTRA O FLAMENGO, AFIRMA PVC",
-     "canal": "UOL Esporte",
-     "views": 25674,
-     "url": "https://www.youtube.com/watch?v=hq9GAxNa6HM",
-     "publicado": "2026-11-26T18:34:01Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "PALMEIRAS X ESTUDIANTES - LIVE PRÉ JOGO | MANO A MANO, COLETIVA DO ABEL FERREIRA, ANÁLISE TÁTICA",
-     "canal": "Parmera Com Emoção",
-     "views": 1521,
-     "url": "https://www.youtube.com/watch?v=ryY2QPpkHhQ",
-     "publicado": "2026-11-28T03:59:50Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "😱 ABEL SE EMOCIONA COM O CARINHO DA TORCIDA DO VERDÃO!",
-     "canal": "Canal do Verdão",
-     "views": 849,
-     "url": "https://www.youtube.com/watch?v=rtEbMAZNlNc",
-     "publicado": "2026-11-26T23:15:00Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo coritiba henrique bruno": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [],
-   "consulta": "Flamengo Coritiba Henrique Bruno",
-   "n_videos": 0,
-   "mais_de": false,
-   "views": 0,
-   "top": []
-  }
- },
- "corinthians eleicao candidatos escolha": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "BG1tkPOebzA",
-     "titulo": "ÍNTEGRA: DEBATE ELEIÇÃO CORINTHIANS 2026 | CANDIDATOS À PRESIDÊNCIA DO TIMÃO NA BANDEIRANTES",
-     "canal": "Rádio Bandeirantes",
-     "views": 19841,
-     "likes": 453,
-     "comentarios": 42,
-     "publicado": "2026-11-28T02:47:52Z",
-     "duracao_s": 8353,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=BG1tkPOebzA"
-    },
-    {
-     "id": "IHf9M0ZPrD8",
-     "titulo": "ELEIÇÃO NO CORINTHIANS OLHA O QUE OS CINCO CANDIDATOS À PRESIDÊNCIA FALARAM NO ÚLTIMO DEBATE NA BAND",
-     "canal": "Plantão Fiel TV",
-     "views": 8887,
-     "likes": 158,
-     "comentarios": 8,
-     "publicado": "2026-11-28T02:15:16Z",
-     "duracao_s": 1877,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=IHf9M0ZPrD8"
-    }
-   ],
-   "consulta": "Corinthians Eleição candidatos escolha",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 28728,
-   "top": [
-    {
-     "titulo": "ÍNTEGRA: DEBATE ELEIÇÃO CORINTHIANS 2026 | CANDIDATOS À PRESIDÊNCIA DO TIMÃO NA BANDEIRANTES",
-     "canal": "Rádio Bandeirantes",
-     "views": 19841,
-     "url": "https://www.youtube.com/watch?v=BG1tkPOebzA",
-     "publicado": "2026-11-28T02:47:52Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "ELEIÇÃO NO CORINTHIANS OLHA O QUE OS CINCO CANDIDATOS À PRESIDÊNCIA FALARAM NO ÚLTIMO DEBATE NA BAND",
-     "canal": "Plantão Fiel TV",
-     "views": 8887,
-     "url": "https://www.youtube.com/watch?v=IHf9M0ZPrD8",
-     "publicado": "2026-11-28T02:15:16Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras pereira jogador recebeu": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "A3l7XdoFRWI",
-     "titulo": "Paredão do Grêmio: Leila explica a saída de Weverton",
-     "canal": "O Gremista",
-     "views": 81779,
-     "likes": 2366,
-     "comentarios": 90,
-     "publicado": "2026-11-27T14:00:22Z",
-     "duracao_s": 98,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=A3l7XdoFRWI"
-    },
-    {
-     "id": "1MIm6d3ViCE",
-     "titulo": "Mauro respondeu Leila Pereira após dizer que o Flamengo não é rival do Palmeiras #flamengo#palmeiras",
-     "canal": "Fanaticosporfutebol ",
-     "views": 74279,
-     "likes": 1882,
-     "comentarios": 207,
-     "publicado": "2026-11-27T18:37:54Z",
-     "duracao_s": 55,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=1MIm6d3ViCE"
-    },
-    {
-     "id": "0x4GUXZ7tI8",
-     "titulo": "URGENTE! LEILA ACERTA COM CLUBE GIGANTE BRASILEIRO!“ELA CONFIRMOU..TÁ TODO MUNDO EM CHOQUE”",
-     "canal": "Nação Clubista",
-     "views": 73139,
-     "likes": 904,
-     "comentarios": 110,
-     "publicado": "2026-11-27T10:00:16Z",
-     "duracao_s": 550,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=0x4GUXZ7tI8"
-    },
-    {
-     "id": "61N0OlH9SQc",
-     "titulo": "LEILA PEREIRA FALA SOBRE AS FINANÇAS DO PALMEIRAS | #shorts | ge.globo",
-     "canal": "ge tv",
-     "views": 63095,
-     "likes": 1611,
-     "comentarios": 57,
-     "publicado": "2026-11-27T17:41:23Z",
-     "duracao_s": 51,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=61N0OlH9SQc"
-    },
-    {
-     "id": "uaZPj8Zul8o",
-     "titulo": "JORNALISTA INCOMODA LEILA PEREIRA AO CITAR O FLAMENGO E VICE DO PALMEIRAS BRASILEIRO. OLHA ISSO!🤣🤣🤣🤣",
-     "canal": "Michael Fla",
-     "views": 53351,
-     "likes": 956,
-     "comentarios": 47,
-     "publicado": "2026-11-26T23:38:02Z",
-     "duracao_s": 1629,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uaZPj8Zul8o"
-    },
-    {
-     "id": "h5cEQrxA3HU",
-     "titulo": "LEILA PEREIRA SOBRE PAULINHO NO PALMEIRAS: ERA A MELHOR OPÇÃO...ISSO ACONTECE NO FUTEBOL",
-     "canal": "Canal do Fragoso",
-     "views": 52731,
-     "likes": 1832,
-     "comentarios": 87,
-     "publicado": "2026-11-26T19:22:00Z",
-     "duracao_s": 136,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=h5cEQrxA3HU"
-    },
-    {
-     "id": "CJlrjOu3l80",
-     "titulo": "LEILA PEREIRA FALOU O QUE O PALMEIRAS NÃO PODE REPETIR DE 2025 NA FINAL DE 2026 NA LIBERTADORES",
-     "canal": "Canal do Fragoso",
-     "views": 43889,
-     "likes": 1160,
-     "comentarios": 49,
-     "publicado": "2026-11-26T19:20:55Z",
-     "duracao_s": 61,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=CJlrjOu3l80"
-    },
-    {
-     "id": "JFlP00Ixxv0",
-     "titulo": "'PALMEIRAS VAI HONRAR COM O CONTRATO': LEILA PEREIRA FALA SOBRE SITUAÇÃO DE PAULINHO #shorts",
-     "canal": "ESPN Brasil",
-     "views": 42171,
-     "likes": 837,
-     "comentarios": 74,
-     "publicado": "2026-11-26T19:45:54Z",
-     "duracao_s": 95,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=JFlP00Ixxv0"
-    },
-    {
-     "id": "6we5foxrjoY",
-     "titulo": "LEILA PEREIRA E O PIX DA LIBERTADORES! 💰🏆",
-     "canal": "Energia 97 FM",
-     "views": 30165,
-     "likes": 949,
-     "comentarios": 17,
-     "publicado": "2026-11-27T01:24:19Z",
-     "duracao_s": 160,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=6we5foxrjoY"
-    },
-    {
-     "id": "GfypqHnbES0",
-     "titulo": "Andreas Pereira pode ser o azar do Palmeiras na Libertadores!",
-     "canal": "LINE FUTEBOL",
-     "views": 15731,
-     "likes": 34,
-     "comentarios": 3,
-     "publicado": "2026-11-28T01:39:51Z",
-     "duracao_s": 6,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=GfypqHnbES0"
-    },
-    {
-     "id": "L3-EK5VIFQc",
-     "titulo": "APÓS POLÊMICA, LEILA PEREIRA FALA E DEIXA RECADO SOBRE O PALMEIRAS #palmeiras",
-     "canal": "ALERTA VERDÃO ",
-     "views": 12891,
-     "likes": 313,
-     "comentarios": 26,
-     "publicado": "2026-11-27T06:00:13Z",
-     "duracao_s": 152,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=L3-EK5VIFQc"
-    },
-    {
-     "id": "xwcAVZXLeuA",
-     "titulo": "LEILA PEREIRA FALA SOBRE PROFISSIONALIZAÇÃO DO PALMEIRAS | #shorts | ge.globo",
-     "canal": "ge tv",
-     "views": 12387,
-     "likes": 308,
+     "id": "xMfGvdQF7og",
+     "titulo": "AO VIVO: CHEGADA DO FLAMENGO EM CURITIBA! ÚLTIMA VIAGEM DE 2026 PARA ENCARAR O CORITIBA",
+     "canal": "Flazoeiro TV",
+     "views": 39385,
+     "likes": 1223,
      "comentarios": 14,
-     "publicado": "2026-11-27T17:41:18Z",
-     "duracao_s": 129,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=xwcAVZXLeuA"
+     "publicado": "2026-11-28T23:30:57Z",
+     "duracao_s": 7402,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=xMfGvdQF7og"
     },
     {
-     "id": "76flsTERorc",
-     "titulo": "Leila Pereira manda recado sobre o futuro do Palmeiras após sua saída!",
-     "canal": "B15 FUTEBOL",
-     "views": 9052,
-     "likes": 28,
-     "comentarios": 0,
-     "publicado": "2026-11-27T04:08:25Z",
-     "duracao_s": 6,
+     "id": "IbPtt91M4kw",
+     "titulo": "Escalação do flamengo contra o Coritiba #flamengo #noticiasdoflamengo",
+     "canal": "Nação Rubro-Negra ",
+     "views": 39331,
+     "likes": 2709,
+     "comentarios": 274,
+     "publicado": "2026-11-28T21:57:55Z",
+     "duracao_s": 76,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=76flsTERorc"
+     "url": "https://www.youtube.com/watch?v=IbPtt91M4kw"
     },
     {
-     "id": "qja9dWFSPIY",
-     "titulo": "LEILA PEREIRA FALA SOBRE A IMPORTÂNCIA DO TÍTULO DA LIBERTADORES 2026 | #shorts | ge.globo",
-     "canal": "ge tv",
-     "views": 5779,
-     "likes": 137,
-     "comentarios": 4,
-     "publicado": "2026-11-27T17:41:12Z",
-     "duracao_s": 122,
+     "id": "iXCwfEif7j0",
+     "titulo": "A CHEGADA DO FLAMENGO EM CURITIBA PARA JOGO CONTRA O CORITIBA | BRASILEIRÃO 2026",
+     "canal": "Coluna do Fla",
+     "views": 38706,
+     "likes": 657,
+     "comentarios": 10,
+     "publicado": "2026-11-28T22:38:03Z",
+     "duracao_s": 637,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=qja9dWFSPIY"
+     "url": "https://www.youtube.com/watch?v=iXCwfEif7j0"
     },
     {
-     "id": "Dk6U6X4yvt8",
-     "titulo": "🟢⚪ Leila garante Paulinho no Palmeiras em 2027! #futebol #youtubeshorts #palmeiras",
-     "canal": "Reino do Futebol",
-     "views": 3787,
-     "likes": 94,
-     "comentarios": 0,
-     "publicado": "2026-11-26T21:49:04Z",
-     "duracao_s": 41,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Dk6U6X4yvt8"
+     "id": "b2tC3B2cwio",
+     "titulo": "🔴 AO VIVO: EMBARQUE DO FLAMENGO PARA JOGO CONTRA O CORITIBA | BRASILEIRÃO 2026",
+     "canal": "Coluna do Fla",
+     "views": 36653,
+     "likes": 867,
+     "comentarios": 9,
+     "publicado": "2026-11-28T19:30:45Z",
+     "duracao_s": 3819,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=b2tC3B2cwio"
     },
     {
-     "id": "rFeXO7z3CbY",
-     "titulo": "DESABAFO! QUE DECLARAÇÃO PATÉTICA DE LEILA PEREIRA NA VÉSPERA DA FINAL!",
-     "canal": "Douglas Maciel ",
-     "views": 3725,
-     "likes": 214,
-     "comentarios": 43,
-     "publicado": "2026-11-27T02:20:17Z",
-     "duracao_s": 724,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=rFeXO7z3CbY"
-    },
-    {
-     "id": "idA-VedENn0",
-     "titulo": "CLIMA QUENTE! LEILA PEREIRA, FELIPE MELO E RIZEK ANTES DA FINAL DA LIBERTADORES! 🔥#palmeiras",
-     "canal": "FUT TV",
-     "views": 3562,
-     "likes": 72,
+     "id": "TVbbNe-0pyY",
+     "titulo": "O EMBARQUE DO FLAMENGO PARA JOG CONTRA O CORITIBA PELO BRASILEIRÃO 2026!",
+     "canal": "Coluna do Fla",
+     "views": 34814,
+     "likes": 394,
      "comentarios": 3,
-     "publicado": "2026-11-28T08:30:12Z",
-     "duracao_s": 94,
+     "publicado": "2026-11-28T19:32:16Z",
+     "duracao_s": 398,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=idA-VedENn0"
+     "url": "https://www.youtube.com/watch?v=TVbbNe-0pyY"
     },
     {
-     "id": "l1sdffRli0c",
-     "titulo": "CUTUCOU O FLAMENGO LEILA PEREIRA EM ENTREVISTA SOBRE O VICE DO BRASILEIRÃO  #flamengo",
-     "canal": "Arena Futebol Flamengo",
-     "views": 3038,
-     "likes": null,
-     "comentarios": 5,
-     "publicado": "2026-11-27T22:30:31Z",
-     "duracao_s": 132,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=l1sdffRli0c"
-    },
-    {
-     "id": "ULmZgvXPZ6w",
-     "titulo": "Mauricio é um jogador mais completo que Matheus Pereira? #palmeiras  #cruzeiro  #futebol  #final",
-     "canal": "LINK ALVIVERDE",
-     "views": 3031,
-     "likes": 75,
-     "comentarios": 15,
-     "publicado": "2026-11-26T20:58:46Z",
-     "duracao_s": 43,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ULmZgvXPZ6w"
-    },
-    {
-     "id": "4g34shfp6k8",
-     "titulo": "Leila Pereira prometeu dançar se o Palmeiras ganhar a Libertadores",
-     "canal": "FutBrito",
-     "views": 2677,
-     "likes": 106,
-     "comentarios": 1,
-     "publicado": "2026-11-27T19:17:29Z",
+     "id": "x_3nyuCCcvQ",
+     "titulo": "O FLAMENGO CHEGOU EM CURITIBA PARA ENCARAR O CORITIBA#flamengo #brasileirão #coritiba #mengão",
+     "canal": "FlaOn_oficial",
+     "views": 30551,
+     "likes": 1607,
+     "comentarios": 37,
+     "publicado": "2026-11-29T03:19:32Z",
      "duracao_s": 71,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=4g34shfp6k8"
+     "url": "https://www.youtube.com/watch?v=x_3nyuCCcvQ"
     },
     {
-     "id": "1q914qaMIcI",
-     "titulo": "Leila Pereira abre o jogo sobre a chegada de Paulinho ao Palmeiras",
-     "canal": "Lance!",
-     "views": 2118,
-     "likes": 41,
+     "id": "LdSD-9l77iE",
+     "titulo": "CORITIBA X FLAMENGO AO VIVO COM IMAGEM NA GE TV AO VIVO | JOGO AO VIVO |FLAMENGO NA CAZE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 21164,
+     "likes": 352,
      "comentarios": 0,
-     "publicado": "2026-11-26T22:29:43Z",
-     "duracao_s": 120,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=1q914qaMIcI"
+     "publicado": "2026-11-29T15:47:16Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=LdSD-9l77iE"
     },
     {
-     "id": "GWoqintHQ3s",
-     "titulo": "LEILA PEREIRA FALA QUE O FLAMENGO NÃO É RIVAL DO PALMEIRAS! #futebol",
-     "canal": "Futebol Invicto ",
-     "views": 1725,
-     "likes": 39,
-     "comentarios": 7,
-     "publicado": "2026-11-27T17:37:37Z",
-     "duracao_s": 60,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=GWoqintHQ3s"
-    },
-    {
-     "id": "uy_HEqpALEs",
-     "titulo": "Leila Pereira pode ir pro Corinthians? #futebol #viral #palmeiras #corinthians",
-     "canal": "PLAYZUCA ",
-     "views": 1523,
-     "likes": 17,
-     "comentarios": 4,
-     "publicado": "2026-11-27T15:54:22Z",
-     "duracao_s": 102,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uy_HEqpALEs"
-    },
-    {
-     "id": "JjpjbYyRKpg",
-     "titulo": "LEILA PEREIRA FALA SOBRE INFLUÊNCIA NO TRABALHO DE ABEL FERREIRA NO PALMEIRAS: 'SERIA RIDÍCULO'",
-     "canal": "Itatiaia Esporte",
-     "views": 1495,
-     "likes": 20,
+     "id": "0VohSQuFvSQ",
+     "titulo": "🔴 CORITIBA X FLAMENGO | CAZÉ TV | AO VIVO | BRASILEIRÃO | JOGO AO VIVO COM IMAGEM DO COUTO PEREIRA",
+     "canal": "BTB SPORTS OFICIAL",
+     "views": 20601,
+     "likes": 419,
      "comentarios": 0,
-     "publicado": "2026-11-26T21:50:09Z",
-     "duracao_s": 144,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=JjpjbYyRKpg"
-    }
-   ],
-   "consulta": "Palmeiras Pereira jogador recebeu",
-   "n_videos": 24,
-   "mais_de": true,
-   "views": 597120,
-   "top": [
-    {
-     "titulo": "Paredão do Grêmio: Leila explica a saída de Weverton",
-     "canal": "O Gremista",
-     "views": 81779,
-     "url": "https://www.youtube.com/watch?v=A3l7XdoFRWI",
-     "publicado": "2026-11-27T14:00:22Z",
-     "do_canal": false
+     "publicado": "2026-11-29T17:41:44Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=0VohSQuFvSQ"
     },
     {
-     "titulo": "Mauro respondeu Leila Pereira após dizer que o Flamengo não é rival do Palmeiras #flamengo#palmeiras",
-     "canal": "Fanaticosporfutebol ",
-     "views": 74279,
-     "url": "https://www.youtube.com/watch?v=1MIm6d3ViCE",
-     "publicado": "2026-11-27T18:37:54Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "URGENTE! LEILA ACERTA COM CLUBE GIGANTE BRASILEIRO!“ELA CONFIRMOU..TÁ TODO MUNDO EM CHOQUE”",
-     "canal": "Nação Clubista",
-     "views": 73139,
-     "url": "https://www.youtube.com/watch?v=0x4GUXZ7tI8",
-     "publicado": "2026-11-27T10:00:16Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras deyverson idolo maradona": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [],
-   "consulta": "Palmeiras Deyverson ídolo Maradona",
-   "n_videos": 0,
-   "mais_de": false,
-   "views": 0,
-   "top": []
-  }
- },
- "corinthians stabile atrasos relacionamento": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "yWnhxG3jGNw",
-     "titulo": "Atraso salarial complica relação no elenco do Corinthians | Corinthians 247",
-     "canal": "Corinthians 247 -  Noticias sobre o Timão",
-     "views": 0,
-     "likes": 0,
+     "id": "cbvjHkL-cjU",
+     "titulo": "FLAMENGO TERÁ MUDANÇAS CONTRA O CORITIBA! PULGAR E LÉO PEREIRA ESTÃO DE VOLTA! #shorts",
+     "canal": "RailtonFla",
+     "views": 20559,
+     "likes": 309,
      "comentarios": 0,
-     "publicado": "2026-11-28T16:41:41Z",
-     "duracao_s": 65,
+     "publicado": "2026-11-28T02:41:00Z",
+     "duracao_s": 61,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=yWnhxG3jGNw"
-    }
-   ],
-   "consulta": "Corinthians Stabile atrasos relacionamento",
-   "n_videos": 1,
-   "mais_de": false,
-   "views": 0,
-   "top": [
+     "url": "https://www.youtube.com/watch?v=cbvjHkL-cjU"
+    },
     {
-     "titulo": "Atraso salarial complica relação no elenco do Corinthians | Corinthians 247",
-     "canal": "Corinthians 247 -  Noticias sobre o Timão",
-     "views": 0,
-     "url": "https://www.youtube.com/watch?v=yWnhxG3jGNw",
-     "publicado": "2026-11-28T16:41:41Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo coritiba escalacoes arbitragem": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "8mDhpoTHwZk",
-     "titulo": "CORITIBA X FLAMENGO TRANSMISSÃO AO VIVO ESCALAÇÕES E DESFALQUES -37 ª RODADA BRASILEIRÃO 2026",
-     "canal": "EB FLA",
-     "views": 747,
-     "likes": 14,
+     "id": "Iw2a5nNd5W0",
+     "titulo": "DOMINGO TEM CORITIBA X FLAMENGO",
+     "canal": "MDMC | Mengão Do Meu Coração",
+     "views": 20454,
+     "likes": 312,
      "comentarios": 2,
-     "publicado": "2026-11-28T08:00:23Z",
-     "duracao_s": 329,
+     "publicado": "2026-11-27T19:30:16Z",
+     "duracao_s": 72,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=8mDhpoTHwZk"
-    }
-   ],
-   "consulta": "Flamengo Coritiba escalações arbitragem",
-   "n_videos": 1,
-   "mais_de": false,
-   "views": 747,
-   "top": [
-    {
-     "titulo": "CORITIBA X FLAMENGO TRANSMISSÃO AO VIVO ESCALAÇÕES E DESFALQUES -37 ª RODADA BRASILEIRÃO 2026",
-     "canal": "EB FLA",
-     "views": 747,
-     "url": "https://www.youtube.com/watch?v=8mDhpoTHwZk",
-     "publicado": "2026-11-28T08:00:23Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras andreas busca decisao": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "LiDcljsWbhI",
-     "titulo": "Quem deve ser o titular do palmeiras nessa reta final Andreas ou Evangelista? #palmeiras #futebol",
-     "canal": "Resumo Alviverde",
-     "views": 1318,
-     "likes": null,
-     "comentarios": 4,
-     "publicado": "2026-11-27T00:09:21Z",
-     "duracao_s": 42,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=LiDcljsWbhI"
+     "url": "https://www.youtube.com/watch?v=Iw2a5nNd5W0"
     },
     {
-     "id": "Nwgpled6Cf4",
-     "titulo": "Andreas vê Palmeiras como 'melhor decisão' e busca redenção na Libertadores #Shorts",
-     "canal": "Noticias Show de Bola",
-     "views": 423,
-     "likes": 12,
+     "id": "n5dcLsmt5aU",
+     "titulo": "DOMINGO TEM FLAMENGO X CORITIBA! 🔴⚫🔥 // PALPITES? #futebol #flamengo #edit #foyoupage #viral",
+     "canal": "ʀᴜᴀɴ.ᴄʀꜰ",
+     "views": 19546,
+     "likes": 660,
+     "comentarios": 23,
+     "publicado": "2026-11-28T01:17:35Z",
+     "duracao_s": 20,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=n5dcLsmt5aU"
+    },
+    {
+     "id": "i8bS1b2EQ38",
+     "titulo": "PROVÁVEL ESCALAÇÃO FLAMENGO X CORITIBA! ROGÉRIO CENI NO FLAMENGO! JARDIM DE SAÍDA! PALMEIRAS SOBERBO",
+     "canal": "Wesley FLA 12",
+     "views": 19417,
+     "likes": 640,
+     "comentarios": 53,
+     "publicado": "2026-11-28T13:02:48Z",
+     "duracao_s": 1294,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i8bS1b2EQ38"
+    },
+    {
+     "id": "PsKbMnZYoAo",
+     "titulo": "FLAMENGO X CORITIBA AO VIVO | CAZE TV AO VIVO | JOGO DO FLAMENGO AO VIVO COM IMAGEM | GE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 18085,
+     "likes": 280,
      "comentarios": 0,
-     "publicado": "2026-11-28T15:04:27Z",
-     "duracao_s": 23,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Nwgpled6Cf4"
-    }
-   ],
-   "consulta": "Palmeiras Andreas busca decisão",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 1741,
-   "top": [
-    {
-     "titulo": "Quem deve ser o titular do palmeiras nessa reta final Andreas ou Evangelista? #palmeiras #futebol",
-     "canal": "Resumo Alviverde",
-     "views": 1318,
-     "url": "https://www.youtube.com/watch?v=LiDcljsWbhI",
-     "publicado": "2026-11-27T00:09:21Z",
-     "do_canal": false
+     "publicado": "2026-11-29T17:48:11Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=PsKbMnZYoAo"
     },
     {
-     "titulo": "Andreas vê Palmeiras como 'melhor decisão' e busca redenção na Libertadores #Shorts",
-     "canal": "Noticias Show de Bola",
-     "views": 423,
-     "url": "https://www.youtube.com/watch?v=Nwgpled6Cf4",
-     "publicado": "2026-11-28T15:04:27Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras america arrecadou quanto": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [],
-   "consulta": "Palmeiras América arrecadou quanto",
-   "n_videos": 0,
-   "mais_de": false,
-   "views": 0,
-   "top": []
-  }
- },
- "palmeiras estudiantes argentinos hegemonia": {
-  "dia": "2026-11-28",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "AiK36vqTgdo",
-     "titulo": "FIM DA HEGEMONIA DO BRASIL? ARGENTINOS FALAM DO PALMEIRAS X ESTUDIANTES",
-     "canal": "Lucas Gregório",
-     "views": 15803,
-     "likes": 203,
-     "comentarios": 40,
-     "publicado": "2026-11-27T14:15:31Z",
-     "duracao_s": 715,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=AiK36vqTgdo"
-    },
-    {
-     "id": "_hUJiwDwvAM",
-     "titulo": "Palmeiras x Estudiantes, chegou o grande dia da final da Libertadores !",
-     "canal": "Hora Extra 90+",
-     "views": 31,
-     "likes": 0,
+     "id": "0ChEHbh-KMI",
+     "titulo": "FLAMENGO X CORITIBA AO VIVO DIRETO DO COUTO PEREIRA / MENGÃO DECACAMPEÃO – 37ª RODADA DO BRASILEIRÃO",
+     "canal": "Flazoeiro TV",
+     "views": 17941,
+     "likes": 1561,
      "comentarios": 0,
-     "publicado": "2026-11-28T18:15:38Z",
-     "duracao_s": 70,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=_hUJiwDwvAM"
+     "publicado": "2026-11-29T15:46:55Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=0ChEHbh-KMI"
+    },
+    {
+     "id": "E-CNTGeyZ2Q",
+     "titulo": "MISSÃO SULAMERICANA | PRÉ-JOGO CORITIBA FLAMENGO",
+     "canal": "Meu Coritiba",
+     "views": 15685,
+     "likes": 934,
+     "comentarios": 11,
+     "publicado": "2026-11-27T23:38:47Z",
+     "duracao_s": 6318,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=E-CNTGeyZ2Q"
+    },
+    {
+     "id": "TGwvCLyMR_A",
+     "titulo": "🔴 CORITIBA X FLAMENGO | AO VIVO | CAZÉ TV | BRASILEIRÃO | JOGO AO VIVO COM IMAGEM DO COUTO PEREIRA",
+     "canal": "BTB SPORTS OFICIAL",
+     "views": 14251,
+     "likes": 315,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:44:10Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=TGwvCLyMR_A"
+    },
+    {
+     "id": "FzJfug74xKM",
+     "titulo": "FLAMENGO AO VIVO COM IMAGENS NA GE TV AO VIVO | FLAMENGO X CORITIBA | CAZE TV AO VIVO",
+     "canal": "Litoral News",
+     "views": 13187,
+     "likes": 259,
+     "comentarios": 0,
+     "publicado": "2026-11-29T16:52:54Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=FzJfug74xKM"
     }
    ],
-   "consulta": "Palmeiras Estudiantes Argentinos hegemonia",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 15834,
+   "consulta": "Flamengo Coritiba",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 974453,
    "top": [
     {
-     "titulo": "FIM DA HEGEMONIA DO BRASIL? ARGENTINOS FALAM DO PALMEIRAS X ESTUDIANTES",
-     "canal": "Lucas Gregório",
-     "views": 15803,
-     "url": "https://www.youtube.com/watch?v=AiK36vqTgdo",
-     "publicado": "2026-11-27T14:15:31Z",
+     "titulo": "EMOCIONANTE! TORCIDA DO FLAMENGO QUASE DERRUBOU A GRADE DO HOTEL! CHEGADA EM CURITIBA! LINDA FESTA!",
+     "canal": "Redação Ninho",
+     "views": 131620,
+     "url": "https://www.youtube.com/watch?v=ukFKXeo2XP8",
+     "publicado": "2026-11-28T22:17:29Z",
      "do_canal": false
     },
     {
-     "titulo": "Palmeiras x Estudiantes, chegou o grande dia da final da Libertadores !",
-     "canal": "Hora Extra 90+",
-     "views": 31,
-     "url": "https://www.youtube.com/watch?v=_hUJiwDwvAM",
-     "publicado": "2026-11-28T18:15:38Z",
+     "titulo": "FLAMENGO JÁ FEZ A ESCOLHA DO NOVO TÉCNICO? ER7 LIVRE PARA ASSINAR! ONDE ASSISTIR MENGÃO X CORITIBA!",
+     "canal": "FLAZOEIRO",
+     "views": 123932,
+     "url": "https://www.youtube.com/watch?v=6sJhDB5NMDA",
+     "publicado": "2026-11-29T11:38:16Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🔴 AO VIVO: CORITIBA X FLAMENGO | BRASILEIRÃO 2026 | 37ª RODADA | PRÉ-JOGO | COM IMAGENS NA TV GLOBO",
+     "canal": "Mauro Sant Anna",
+     "views": 61987,
+     "url": "https://www.youtube.com/watch?v=wLLzRrZECCg",
+     "publicado": "2026-11-29T16:54:22Z",
      "do_canal": false
     }
    ]

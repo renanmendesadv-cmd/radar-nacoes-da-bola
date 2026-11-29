@@ -1,33 +1,33 @@
 {
- "gerado_em": "2026-11-28T18:29:56.593119+00:00",
+ "gerado_em": "2026-11-29T18:53:46.661240+00:00",
  "canal": {
   "id": "UC7OnJqzY_AFkpMR0pmtR0OQ",
   "nome": "NAÇÕES DA BOLA o canal de todas as torcidas",
   "inscritos": 5940
  },
  "periodo": {
-  "inicio": "2026-10-29",
-  "fim": "2026-11-25",
-  "janela_inicio": "2026-08-28"
+  "inicio": "2026-10-30",
+  "fim": "2026-11-26",
+  "janela_inicio": "2026-08-29"
  },
- "n_videos": 57,
+ "n_videos": 56,
  "n_videos_v7": 40,
  "mediana_v7": 110,
  "resumo_semana": {
   "views": {
-   "atual": 1810,
-   "anterior": 7839,
-   "variacao": -76.9
+   "atual": 1672,
+   "anterior": 7779,
+   "variacao": -78.5
   },
   "minutos": {
-   "atual": 1589,
-   "anterior": 3954,
-   "variacao": -59.8
+   "atual": 1883,
+   "anterior": 4198,
+   "variacao": -55.1
   },
   "inscritos_ganhos": {
    "atual": 2,
-   "anterior": 17,
-   "variacao": -88.2
+   "anterior": 18,
+   "variacao": -88.9
   },
   "inscritos_perdidos": {
    "atual": 0,
@@ -54,7 +54,7 @@
    "indice": null,
    "pct_assistido": null,
    "views": 55,
-   "pct_views": 0.4,
+   "pct_views": 0.5,
    "inscritos": 0,
    "minutos": 19
   },
@@ -64,10 +64,10 @@
    "mediana_v7": 110,
    "indice": 1.0,
    "pct_assistido": 4.0,
-   "views": 12206,
-   "pct_views": 99.3,
-   "inscritos": 21,
-   "minutos": 10189
+   "views": 12043,
+   "pct_views": 99.2,
+   "inscritos": 22,
+   "minutos": 10517
   }
  ],
  "tipos": [
@@ -214,22 +214,6 @@
    "chega_ao_fim": 1
   },
   {
-   "titulo": "SÃO PAULO  X   VASCO DA GAMA",
-   "url": "https://www.youtube.com/watch?v=CQisa7_8LAg",
-   "formato": "Lives",
-   "duracao": "2:26:35",
-   "pct_assistido": 0.8,
-   "fica_30s": null,
-   "metade_sai_em": "2:56",
-   "metade_sai_pct": 2,
-   "maior_queda": {
-    "de": "1:28",
-    "ate": "2:56",
-    "pontos": 79
-   },
-   "chega_ao_fim": 2
-  },
-  {
    "titulo": "SÃO PAULO  X  SANTOS -  RODADA 21",
    "url": "https://www.youtube.com/watch?v=HU2ftPLYSfI",
    "formato": "Lives",
@@ -249,42 +233,42 @@
  "trafego": [
   {
    "origem": "Página inicial e inscrições",
-   "views": 9237,
-   "pct": 75.1
+   "views": 9055,
+   "pct": 74.6
   },
   {
    "origem": "Vídeos sugeridos",
-   "views": 1892,
-   "pct": 15.4
+   "views": 1899,
+   "pct": 15.6
   },
   {
    "origem": "Sites e apps externos",
-   "views": 403,
-   "pct": 3.3
+   "views": 414,
+   "pct": 3.4
   },
   {
    "origem": "Busca do YouTube",
-   "views": 301,
-   "pct": 2.4
+   "views": 299,
+   "pct": 2.5
   },
   {
    "origem": "Página do canal",
-   "views": 200,
+   "views": 189,
    "pct": 1.6
   },
   {
    "origem": "Notificações",
-   "views": 103,
-   "pct": 0.8
+   "views": 110,
+   "pct": 0.9
   },
   {
    "origem": "Outras páginas do YouTube",
-   "views": 91,
-   "pct": 0.7
+   "views": 95,
+   "pct": 0.8
   },
   {
    "origem": "Acesso direto ou desconhecido",
-   "views": 73,
+   "views": 72,
    "pct": 0.6
   }
  ],
@@ -358,7 +342,7 @@
    "url": "https://www.youtube.com/watch?v=g4VaXPhpK1s",
    "formato": "Lives",
    "inscritos": 11,
-   "views": 7003
+   "views": 7004
   },
   {
    "titulo": "SAI PRO JOGO    #221",
@@ -442,12 +426,12 @@
   "Jogo e resultado": 1.148
  },
  "alcance": {
-  "impressoes": 71874,
+  "impressoes": 71042,
   "ctr": 7.5,
   "por_formato": [
    {
     "nome": "Lives",
-    "impressoes": 70346,
+    "impressoes": 69535,
     "ctr": 7.6,
     "n_videos": 55
    }
@@ -455,25 +439,25 @@
   "por_tipo": [
    {
     "nome": "Transmissão de jogo",
-    "impressoes": 50503,
+    "impressoes": 49915,
     "ctr": 10.0,
     "n_videos": 29
    },
    {
     "nome": "Perguntas do público",
-    "impressoes": 1128,
+    "impressoes": 1124,
     "ctr": 3.2,
     "n_videos": 3
    },
    {
     "nome": "Resenha multitemas",
-    "impressoes": 16397,
+    "impressoes": 16202,
     "ctr": 1.4,
     "n_videos": 16
    },
    {
     "nome": "Sai pro Jogo (programa)",
-    "impressoes": 2304,
+    "impressoes": 2285,
     "ctr": 1.2,
     "n_videos": 6
    }
@@ -498,7 +482,7 @@
    {
     "titulo": "SANTOS  X  GRÊMIO  -  RODADA 36",
     "url": "https://www.youtube.com/watch?v=g3KESb4RqJY",
-    "impressoes": 4261,
+    "impressoes": 4275,
     "ctr": 6.4,
     "formato": "Lives",
     "pct_assistido": 0.8
@@ -522,20 +506,20 @@
   ],
   "piores": [
    {
+    "titulo": "AINDA  SOBRE A CONQUISTA DO MENGÃO/PEIXE REBOLOU?/AS \"BRIGAS\":FLU  E RAPOSA. QUEM CAI ? VC APOSTA?",
+    "url": "https://www.youtube.com/watch?v=5-9yjwQ_uk4",
+    "impressoes": 2025,
+    "ctr": 0.9,
+    "formato": "Lives",
+    "pct_assistido": 6.4
+   },
+   {
     "titulo": "VERDÃO SAI NA FRENTE NA CB/IMORTAL DERRUBA O GALO/O BRAGA DÁ TRABALHO EM CASA/RAPOSA  CAMPEÃ/SÉRIE B",
     "url": "https://www.youtube.com/watch?v=wYbEKOkn5wE",
-    "impressoes": 3397,
+    "impressoes": 3398,
     "ctr": 0.9,
     "formato": "Lives",
     "pct_assistido": 9.2
-   },
-   {
-    "titulo": "TIMÃO ALERTA/VERDÃO DORME LIDER/MIRASSOL FEZ TRICOLOR SUAR/SANTOS EMPATA SEM NEYMAR /MENGO  NO TOPO",
-    "url": "https://www.youtube.com/watch?v=HdsAvcQROg8",
-    "impressoes": 2260,
-    "ctr": 0.9,
-    "formato": "Lives",
-    "pct_assistido": 5.8
    },
    {
     "titulo": "MAJESTOSO TEVE EMPATE. BOM PRA QUEM?/FLA SÓ PRECISOU DE MEIO TEMPO/NAU VASCAINA ATRAVESSOU O FURACÃO",
@@ -546,32 +530,32 @@
     "pct_assistido": 6.3
    },
    {
-    "titulo": "BAHIA FORTE NO SEU  TERREIRO/PEIXE PARA O VERDÃO, MENGO AGRADECE/ FLU  COMPLICA INTER/TEM CONVOCAÇÃO",
-    "url": "https://www.youtube.com/watch?v=Jxfar_BA1D0",
-    "impressoes": 2462,
-    "ctr": 1.7,
-    "formato": "Lives",
-    "pct_assistido": 7.9
-   },
-   {
     "titulo": "SÃO PAULO  X  FLUMINENSE - RODADA 35",
     "url": "https://www.youtube.com/watch?v=JTjl23QRaSU",
-    "impressoes": 3007,
-    "ctr": 2.3,
+    "impressoes": 3008,
+    "ctr": 2.4,
     "formato": "Lives",
-    "pct_assistido": 2.4
+    "pct_assistido": 2.3
+   },
+   {
+    "titulo": "VASCÃO LUTOU MAS VERDÃO  É O  FINALISTA DA CB/IMORTAL E O CONTRASTE , LIBERTA E Z-4/SELECÃO DE VOLTA",
+    "url": "https://www.youtube.com/watch?v=kjHyIoGZgJM",
+    "impressoes": 2170,
+    "ctr": 2.6,
+    "formato": "Lives",
+    "pct_assistido": 12.3
    }
   ],
-  "n_videos": 19,
+  "n_videos": 20,
   "ativado_em": "2026-09-30T04:22:41.545419+00:00"
  },
  "monetizacao": {
-  "views_28d": 12297,
-  "media_diaria": 439,
+  "views_28d": 12135,
+  "media_diaria": 433,
   "tendencia_pct": 30.0,
   "previsao_views_30d": {
    "Vídeos longos": 77,
-   "Lives": 17000,
+   "Lives": 16774,
    "Shorts": 52
   },
   "rpm_referencia": {
@@ -592,15 +576,11 @@
    ]
   },
   "estimativa_rs": {
-   "pessimista": 25.66,
-   "provavel": 51.32,
-   "otimista": 102.63
+   "pessimista": 25.32,
+   "provavel": 50.64,
+   "otimista": 101.28
   },
   "serie_diaria": [
-   {
-    "dia": "2026-10-29",
-    "views": 343
-   },
    {
     "dia": "2026-10-30",
     "views": 46
@@ -708,16 +688,20 @@
    {
     "dia": "2026-11-25",
     "views": 69
+   },
+   {
+    "dia": "2026-11-26",
+    "views": 181
    }
   ],
   "elegibilidade": {
    "inscritos": 5940,
-   "horas_12m": 2169,
+   "horas_12m": 2176,
    "shorts_90d": 86,
    "meta_inscritos": 1000,
    "meta_horas": 4000,
    "meta_shorts": 10000000,
-   "horas_mes_ritmo": 182,
+   "horas_mes_ritmo": 188,
    "horas_mes_necessarias": 333,
    "monetizado": true,
    "cumpre": true
@@ -730,12 +714,12 @@
    {
     "id": "horas_12m",
     "nome": "Horas assistidas públicas (12 meses)",
-    "atual": 2169,
+    "atual": 2176,
     "meta": 4000,
     "nivel": "anúncios",
     "status": "abaixo",
-    "texto": "2.169 h públicas nos últimos 12 meses (vídeos longos e lives; Shorts, privados e apagados não contam). Nos próximos 30 dias saem da conta ~253 h e entram ~181 h no ritmo atual: projeção de 2.097 h.",
-    "acao": "Faltam 1.831 h. Lives longas e vídeos longos contam; seriam uns 153 h a mais por mês durante um ano."
+    "texto": "2.176 h públicas nos últimos 12 meses (vídeos longos e lives; Shorts, privados e apagados não contam). Nos próximos 30 dias saem da conta ~254 h e entram ~187 h no ritmo atual: projeção de 2.109 h.",
+    "acao": "Faltam 1.824 h. Lives longas e vídeos longos contam; seriam uns 152 h a mais por mês durante um ano."
    },
    {
     "id": "inscritos",
@@ -764,17 +748,17 @@
     "meta": null,
     "nivel": "Supers e membros",
     "status": "abaixo",
-    "texto": "5.940 de 500 inscritos, 57 de 3 envios públicos em 90 dias e 2.169 de 3.000 h (ou 3.000.000 views de Shorts em 90 dias).",
+    "texto": "5.940 de 500 inscritos, 56 de 3 envios públicos em 90 dias e 2.176 de 3.000 h (ou 3.000.000 views de Shorts em 90 dias).",
     "acao": null
    },
    {
     "id": "atividade",
     "nome": "Canal ativo (envios públicos)",
-    "atual": 0,
+    "atual": 1,
     "meta": 180,
     "nivel": "manter a monetização",
     "status": "ok",
-    "texto": "Último envio público: hoje. Canais sem envios por 6 meses podem ter a monetização revisada.",
+    "texto": "Último envio público há 1 dia. Canais sem envios por 6 meses podem ter a monetização revisada.",
     "acao": null
    },
    {
@@ -818,12 +802,12 @@
     "acao": null
    }
   ],
-  "horas_publicas": 2169,
+  "horas_publicas": 2176,
   "horas": {
    "por_mes": [
     {
      "mes": "2025-11",
-     "horas": 27
+     "horas": 25
     },
     {
      "mes": "2025-12",
@@ -871,12 +855,12 @@
     },
     {
      "mes": "2026-11",
-     "horas": 162
+     "horas": 174
     }
    ],
-   "saem_30d": 253,
-   "entram_30d": 181,
-   "projecao_30d": 2097,
+   "saem_30d": 254,
+   "entram_30d": 187,
+   "projecao_30d": 2109,
    "fora_da_conta": 15
   },
   "pendencias": [
@@ -886,12 +870,12 @@
   "nota": "O canal já está no Programa de Parcerias: requisitos de entrada abaixo da meta não tiram a monetização, mas indicam queda de audiência. O que pode tirar é inatividade, advertências ou violação de políticas."
  },
  "recomendacoes": [
-  "Quem mais traz inscritos: Lives (21 nas últimas 4 semanas).",
+  "Quem mais traz inscritos: Lives (22 nas últimas 4 semanas).",
   "Tipo de conteúdo que mais rende: Transmissão de jogo (3,0x a mediana, 21 vídeos); o que menos rende: Resenha multitemas (0,6x).",
   "Tema que mais rende: Jogo e resultado (1,5x a mediana). O radar já dá peso maior a ele.",
-  "Taxa de cliques das miniaturas: 7,5% em 71,874 impressões nas últimas 4 semanas (a maioria dos canais fica entre 2% e 10%).",
+  "Taxa de cliques das miniaturas: 7,5% em 71,042 impressões nas últimas 4 semanas (a maioria dos canais fica entre 2% e 10%).",
   "Miniatura que mais atrai cliques: Transmissão de jogo (10,0%); a que menos atrai: Sai pro Jogo (programa) (1,2%). Copie o estilo da primeira.",
-  "\"VERDÃO SAI NA FRENTE NA CB/IMORTAL DERRUBA O GALO/O BRAGA DÁ\" foi muito mostrado, mas pouco clicado (0,9%): troque a miniatura e o título (o YouTube Studio permite testar até 3 miniaturas).",
+  "\"AINDA  SOBRE A CONQUISTA DO MENGÃO/PEIXE REBOLOU?/AS \"BRIGAS\" foi muito mostrado, mas pouco clicado (0,9%): troque a miniatura e o título (o YouTube Studio permite testar até 3 miniaturas).",
   "Maior origem de público: Página inicial e inscrições (75% das views).",
   "Melhor momento para publicar: domingo, noite (18h–24h) (mediana de views nos 7 primeiros dias)."
  ],
