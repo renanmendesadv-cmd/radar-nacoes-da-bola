@@ -1,35 +1,34 @@
 {
- "atualizado_em": "2026-11-22T18:35:16.629492+00:00",
+ "atualizado_em": "2026-12-01T16:17:21.652519+00:00",
  "alertas": [
   {
-   "id": "5oI4kqv7A7c",
-   "tema": "O deboche humilhante do Flamengo 😧. #flamengo #palmeiras #futebol",
+   "id": "ntcsj5KMctw",
+   "tema": "O Flamengo também não tinha Mundial #futebol #loucosporfutebol#flamengo",
    "clubes": [
-    "Flamengo",
-    "Palmeiras"
+    "Flamengo"
    ],
    "origem": "Em alta no YouTube (Esportes)",
    "formato_em_alta": "Shorts",
    "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
    "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
    "n_videos": 1,
-   "views": 433787,
-   "velocidade": 176.2,
-   "engajamento": 1.0,
-   "engajamento_pct": 3.0,
+   "views": 1008938,
+   "velocidade": 248.0,
+   "engajamento": 1.2,
+   "engajamento_pct": 3.2,
    "ganho_hora": null,
    "exemplos": [
     {
-     "titulo": "O deboche humilhante do Flamengo 😧. #flamengo #palmeiras #futebol",
-     "canal": "Futebol Curioso",
-     "views": 433787,
-     "url": "https://www.youtube.com/watch?v=5oI4kqv7A7c",
+     "titulo": "O Flamengo também não tinha Mundial #futebol #loucosporfutebol#flamengo",
+     "canal": "FuteStick",
+     "views": 1008938,
+     "url": "https://www.youtube.com/watch?v=ntcsj5KMctw",
      "formato": "Shorts",
-     "views_hora": 21840
+     "views_hora": 52232
     }
    ],
-   "gancho": "O deboche humilhante do Flamengo . #flamengo #palmeiras #futebol. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
-   "avisado_em": "2026-11-22T18:35:16.629492+00:00",
+   "gancho": "O Flamengo também não tinha Mundial #futebol #loucosporfutebol#flamengo. E agora: o que muda para o Flamengo?",
+   "avisado_em": "2026-12-01T16:17:21.652519+00:00",
    "pelo_vigia": true
   }
  ]
