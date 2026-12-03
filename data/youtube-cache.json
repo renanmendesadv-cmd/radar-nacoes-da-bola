@@ -1,50 +1,1126 @@
 {
- "flamengo chapecoense": {
-  "dia": "2026-12-02",
+ "palmeiras andreas empate coritiba": {
+  "dia": "2026-12-03",
   "resultado": {
    "amostra": [
     {
-     "id": "JJlYTVw2vy0",
-     "titulo": "FLAMENGO NÃO VAI ATRÁS DE TÉCNICO PORTUGUÊS! PVC REVELA PERFIL DE PRÓXIMO TREINADOR",
+     "id": "AmM_FK8tjzk",
+     "titulo": "GOL DO PALMEIRAS! ANDREAS PEREIRA MARCA DE PÊNALTI E EMPATA A PARTIDA CONTRA O CORITIBA",
      "canal": "UOL Esporte",
-     "views": 80267,
-     "likes": 1483,
-     "comentarios": 94,
-     "publicado": "2026-12-01T17:18:24Z",
-     "duracao_s": 1576,
+     "views": 2768,
+     "likes": 16,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:26:46Z",
+     "duracao_s": 52,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=JJlYTVw2vy0"
+     "url": "https://www.youtube.com/watch?v=AmM_FK8tjzk"
     },
     {
-     "id": "h6M-yNCSCcI",
-     "titulo": "Futuro do Jardim, Ceni nega contato e Luiz Araújo pode sair | Giro do Flamengo",
-     "canal": "Giro Fla ",
-     "views": 49793,
-     "likes": 2646,
-     "comentarios": 83,
-     "publicado": "2026-11-30T08:55:36Z",
+     "id": "P5yjBqAVFTw",
+     "titulo": "Gol Andreas Pereira Palmeiras 1 Coritiba 1 #palmeiras",
+     "canal": "RAÇA VERDÃO",
+     "views": 1184,
+     "likes": 60,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:20:27Z",
+     "duracao_s": 38,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=P5yjBqAVFTw"
+    }
+   ],
+   "consulta": "Palmeiras Andreas empate Coritiba",
+   "n_videos": 2,
+   "mais_de": false,
+   "views": 3952,
+   "top": [
+    {
+     "titulo": "GOL DO PALMEIRAS! ANDREAS PEREIRA MARCA DE PÊNALTI E EMPATA A PARTIDA CONTRA O CORITIBA",
+     "canal": "UOL Esporte",
+     "views": 2768,
+     "url": "https://www.youtube.com/watch?v=AmM_FK8tjzk",
+     "publicado": "2026-12-03T03:26:46Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Gol Andreas Pereira Palmeiras 1 Coritiba 1 #palmeiras",
+     "canal": "RAÇA VERDÃO",
+     "views": 1184,
+     "url": "https://www.youtube.com/watch?v=P5yjBqAVFTw",
+     "publicado": "2026-12-03T03:20:27Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo titulo festa": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "kFgt5ROhYXM",
+     "titulo": "FESTA DO TÍTULO DO MAIOR TIME DA AMÉRICA E DECACAMPEÃO BRASILEIRO - Flamengo x Chapecoense",
+     "canal": "Minuto Europa 2.0",
+     "views": 44908,
+     "likes": 746,
+     "comentarios": 29,
+     "publicado": "2026-12-03T03:51:07Z",
+     "duracao_s": 501,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=kFgt5ROhYXM"
+    },
+    {
+     "id": "kLILXAU19C4",
+     "titulo": "Olha quem chegou para o festa do título dos jogadores do Flamengo. #Flamengo #Futebol",
+     "canal": "Momentos do Futebol 007",
+     "views": 25094,
+     "likes": 475,
+     "comentarios": 1,
+     "publicado": "2026-12-01T16:35:58Z",
+     "duracao_s": 42,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=kLILXAU19C4"
+    },
+    {
+     "id": "dla5-0KTiPs",
+     "titulo": "FLAMENGO TEM NOITE DE FESTA E COMEMORAÇÃO DO TÍTULO BRASILEIRO | ge.globo",
+     "canal": "ge tv",
+     "views": 18232,
+     "likes": 476,
+     "comentarios": 8,
+     "publicado": "2026-12-01T17:44:27Z",
+     "duracao_s": 47,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=dla5-0KTiPs"
+    },
+    {
+     "id": "CVakzxJmqw8",
+     "titulo": "AO VIVO: ACOMPANHE A FESTA DO DECA DO FLAMENGO | DIRETO DO GRAMADO DO MARACANÃ | CAZE TV",
+     "canal": "Litoral News",
+     "views": 17051,
+     "likes": 140,
+     "comentarios": 2,
+     "publicado": "2026-12-03T03:26:47Z",
+     "duracao_s": 3102,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=CVakzxJmqw8"
+    },
+    {
+     "id": "7SdVo2J-1Qw",
+     "titulo": "Royal na festa do título. #flamengo #futebol",
+     "canal": "Momentos do Futebol 007",
+     "views": 7347,
+     "likes": 136,
+     "comentarios": 2,
+     "publicado": "2026-12-02T08:26:54Z",
+     "duracao_s": 30,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7SdVo2J-1Qw"
+    },
+    {
+     "id": "r7ho3OIIX0E",
+     "titulo": "\"EU APOSENTO QUANDO QUISER!\" JOGADORES DO MENGÃO COMEMORAM NO GRAMADO! FESTA DO TÍTULO DO FLAMENGO!",
+     "canal": "Redação Ninho",
+     "views": 6594,
+     "likes": 1179,
+     "comentarios": 20,
+     "publicado": "2026-12-03T04:41:19Z",
+     "duracao_s": 482,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=r7ho3OIIX0E"
+    },
+    {
+     "id": "qU2HJAUajVI",
+     "titulo": "JARDIM ANUNCIA SAÍDA E SE DESPEDE DO FLAMENGO APÓS TÍTULO BRASILEIRO: VEJA A DECLARAÇÃO!",
+     "canal": "Litoral News",
+     "views": 6580,
+     "likes": 152,
+     "comentarios": 7,
+     "publicado": "2026-12-03T03:48:37Z",
+     "duracao_s": 605,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=qU2HJAUajVI"
+    },
+    {
+     "id": "sn3svCpjatk",
+     "titulo": "FLAMENGO CAMPEÃO BRASILEIRO! A FESTA DOS JOGADORES NO MARACANÃ E A EXPLOSÃO DA TORCIDA!",
+     "canal": "ESPN Brasil",
+     "views": 6308,
+     "likes": 372,
+     "comentarios": 3,
+     "publicado": "2026-12-03T03:29:10Z",
+     "duracao_s": 550,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=sn3svCpjatk"
+    },
+    {
+     "id": "Xh1tEE7aqPc",
+     "titulo": "A FESTA DO DECA RENDEU! 🤣😂 #shorts",
+     "canal": "ESPN Brasil",
+     "views": 6221,
+     "likes": 138,
+     "comentarios": 15,
+     "publicado": "2026-12-01T18:54:07Z",
+     "duracao_s": 32,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Xh1tEE7aqPc"
+    },
+    {
+     "id": "LWm2KHtMI4c",
+     "titulo": "🚨BAP DEFINE NOME E CENTRALIZA BUSCA POR NOVO TÉCNICO!🚨FESTA DO TÍTULO NO MARACANÃ COM A NAÇÃO! E+!🚨",
+     "canal": "RaFla Mello II",
+     "views": 4527,
+     "likes": 310,
+     "comentarios": 18,
+     "publicado": "2026-12-02T21:03:05Z",
+     "duracao_s": 510,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=LWm2KHtMI4c"
+    },
+    {
+     "id": "OsbM5jNvOyM",
+     "titulo": "MELHORES MOMENTOS DA FESTA DO TÍTULO BRASILEIRO DO FLAMENGO ",
+     "canal": "FazoM",
+     "views": 3478,
+     "likes": 53,
+     "comentarios": 2,
+     "publicado": "2026-12-02T05:54:19Z",
+     "duracao_s": 263,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=OsbM5jNvOyM"
+    },
+    {
+     "id": "Nyz9exISLp0",
+     "titulo": "Ô, LIMAAAA! KKKKKKKK 🤣🔴⚫⁣ ⁣ Durante a festa do título",
+     "canal": "G4 do Cartola FC",
+     "views": 3100,
+     "likes": null,
+     "comentarios": 0,
+     "publicado": "2026-12-01T15:00:02Z",
+     "duracao_s": 11,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Nyz9exISLp0"
+    },
+    {
+     "id": "xXN2bjAF43U",
+     "titulo": "NOITE DE CAMPEÃO! FLAMENGO 0 X 0 CHAPECOENSE - FESTA NO MARACANÃ E ENTREGA DA TAÇA!",
+     "canal": "FLAJÁ",
+     "views": 2494,
+     "likes": 41,
+     "comentarios": 1,
+     "publicado": "2026-12-03T03:47:12Z",
+     "duracao_s": 518,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=xXN2bjAF43U"
+    },
+    {
+     "id": "F9BuUFKAOBk",
+     "titulo": "MOZER RELEMBRA FESTA DO TÍTULO MUNDIAL DE 81 #flamengo #mengo #mengão #futebol  #mozer #zico",
+     "canal": "UM FLAMENGUISTA SINCERO",
+     "views": 2396,
+     "likes": 104,
+     "comentarios": 2,
+     "publicado": "2026-12-01T18:29:55Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=F9BuUFKAOBk"
+    },
+    {
+     "id": "hgQRWDfVbgg",
+     "titulo": "Com shows e presença de Bap, Flamengo realiza festa para celebrar título brasileiro",
+     "canal": "Alex Sá FLA ",
+     "views": 2194,
+     "likes": 114,
+     "comentarios": 1,
+     "publicado": "2026-12-01T13:01:32Z",
+     "duracao_s": 43,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=hgQRWDfVbgg"
+    },
+    {
+     "id": "ydMx9IggYpQ",
+     "titulo": "SAÚL PEDIU MÚSICA DO DECACAMPEÃO FLAMENGO 😂#flamengo #flamengonoticiashoje",
+     "canal": "FlaReact",
+     "views": 2042,
+     "likes": 122,
+     "comentarios": 3,
+     "publicado": "2026-12-03T03:25:18Z",
+     "duracao_s": 174,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ydMx9IggYpQ"
+    },
+    {
+     "id": "kJ7UzkSD3w4",
+     "titulo": "EXCLUSIVO! BASTIDORES SECRETOS DA FESTA DO DECA CAMPEONATO DO FLAMENGO!",
+     "canal": "Pedrão [OFICIAL]",
+     "views": 1957,
+     "likes": 181,
+     "comentarios": 2,
+     "publicado": "2026-12-03T03:58:34Z",
+     "duracao_s": 937,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=kJ7UzkSD3w4"
+    },
+    {
+     "id": "7KtPPRxf9nM",
+     "titulo": "Jogadores do Flamengo fazem festa para comemorar título no Brasileirão",
+     "canal": "Folha Vitória",
+     "views": 1832,
+     "likes": 50,
+     "comentarios": 1,
+     "publicado": "2026-12-01T15:45:36Z",
+     "duracao_s": 24,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7KtPPRxf9nM"
+    },
+    {
+     "id": "eS3U2f8BkCk",
+     "titulo": "Em 25, eu vi o Danilo voar... e na festa do título ele voou de novo! 🔴⚫ #flamengo #brasileirão",
+     "canal": "Fabbra Sports",
+     "views": 1678,
+     "likes": 65,
+     "comentarios": 0,
+     "publicado": "2026-12-01T15:00:56Z",
+     "duracao_s": 50,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=eS3U2f8BkCk"
+    },
+    {
+     "id": "pVkTG722iUo",
+     "titulo": "Flamengo faz festão para comemorar o 10º título do Brasileirão! 🔴⚫🏆",
+     "canal": "Guilherme Miranda ",
+     "views": 1655,
+     "likes": 45,
+     "comentarios": 1,
+     "publicado": "2026-12-01T15:00:04Z",
+     "duracao_s": 45,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=pVkTG722iUo"
+    },
+    {
+     "id": "p10N9A0kw6c",
+     "titulo": "FESTA DO TÍTULO! TORCIDA DO FLAMENGO DÁ SHOW NO MARACANÃ CONTRA A CHAPECOENSE ",
+     "canal": "Torcida do Flamengo",
+     "views": 1385,
+     "likes": 65,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:04:10Z",
+     "duracao_s": 525,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=p10N9A0kw6c"
+    },
+    {
+     "id": "TfEUUhO6Qug",
+     "titulo": "COMEMORAÇÃO COMPLETA DOS JOGADORES DO FLAMENGO COM O TÍTULO DO CAMPEONATO BRASILEIRO",
+     "canal": "Gabe Futebol",
+     "views": 1314,
+     "likes": 85,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:31:18Z",
+     "duracao_s": 528,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=TfEUUhO6Qug"
+    },
+    {
+     "id": "RK4eE2ztQGc",
+     "titulo": "Flamengo chega à festa do título com 81 pontos #flamengo #flamengonoticiashoje #flamaniacos",
+     "canal": "FLAmaniacos",
+     "views": 1238,
+     "likes": 37,
+     "comentarios": 1,
+     "publicado": "2026-12-02T20:00:19Z",
+     "duracao_s": 48,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=RK4eE2ztQGc"
+    },
+    {
+     "id": "zdwrFQJ4gPg",
+     "titulo": "FESTA DO TÍTULO: O FLAMENGO LEVANTANDO O TROFÉU DE CAMPEÃO DO BRASILEIRÃO 2026!",
+     "canal": "Coluna do Fla",
+     "views": 1192,
+     "likes": 73,
+     "comentarios": 2,
+     "publicado": "2026-12-03T04:15:55Z",
      "duracao_s": 151,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=h6M-yNCSCcI"
+     "url": "https://www.youtube.com/watch?v=zdwrFQJ4gPg"
     },
     {
-     "id": "PYocsse7q10",
-     "titulo": "LEONARDO JARDIM FORA! TÉCNICO AVISA FLAMENGO QUE NÃO FICA; ANÚNCIO SERÁ AMANHÃ, DIZ JOANNA",
-     "canal": "UOL Esporte",
-     "views": 43957,
-     "likes": 736,
-     "comentarios": 57,
-     "publicado": "2026-12-01T16:50:26Z",
-     "duracao_s": 863,
+     "id": "ZT7GUJiRNGI",
+     "titulo": "JARDIM E BOTO PAGARAM A FESTA DO DECA! Despedida à altura #flamengo",
+     "canal": "Dossiê Rubro-Negro",
+     "views": 1046,
+     "likes": 25,
+     "comentarios": 0,
+     "publicado": "2026-12-01T20:00:08Z",
+     "duracao_s": 36,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=PYocsse7q10"
+     "url": "https://www.youtube.com/watch?v=ZT7GUJiRNGI"
+    }
+   ],
+   "consulta": "Flamengo título festa",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 171863,
+   "top": [
+    {
+     "titulo": "FESTA DO TÍTULO DO MAIOR TIME DA AMÉRICA E DECACAMPEÃO BRASILEIRO - Flamengo x Chapecoense",
+     "canal": "Minuto Europa 2.0",
+     "views": 44908,
+     "url": "https://www.youtube.com/watch?v=kFgt5ROhYXM",
+     "publicado": "2026-12-03T03:51:07Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Olha quem chegou para o festa do título dos jogadores do Flamengo. #Flamengo #Futebol",
+     "canal": "Momentos do Futebol 007",
+     "views": 25094,
+     "url": "https://www.youtube.com/watch?v=kLILXAU19C4",
+     "publicado": "2026-12-01T16:35:58Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "FLAMENGO TEM NOITE DE FESTA E COMEMORAÇÃO DO TÍTULO BRASILEIRO | ge.globo",
+     "canal": "ge tv",
+     "views": 18232,
+     "url": "https://www.youtube.com/watch?v=dla5-0KTiPs",
+     "publicado": "2026-12-01T17:44:27Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo chapecoense empata taca": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "394c8Jylpdk",
+     "titulo": "Flamengo empata SEM GOLS, mas levanta a TAÇA do Brasileirão",
+     "canal": "Diário Rubro-Negro",
+     "views": 365,
+     "likes": 8,
+     "comentarios": 0,
+     "publicado": "2026-12-03T02:33:32Z",
+     "duracao_s": 43,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=394c8Jylpdk"
+    },
+    {
+     "id": "NMYi5tpKOzw",
+     "titulo": "FLAMENGO EMPATA COM A CHAPECOENSE E LEVANTA A TAÇA DO DECACAMPEONATO",
+     "canal": "Jornalão",
+     "views": 280,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:09:26Z",
+     "duracao_s": 71,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=NMYi5tpKOzw"
+    },
+    {
+     "id": "LPCWMMfDIAI",
+     "titulo": "Flamengo x Chapecoense | Pós-jogo | Brasileirão Série A",
+     "canal": "Olympic Esportes",
+     "views": 213,
+     "likes": 4,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:19:42Z",
+     "duracao_s": 50,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=LPCWMMfDIAI"
+    },
+    {
+     "id": "9-kwaoqr8EM",
+     "titulo": "Flamengo empata com a chapecoense em clima de festa e levanta a taça de campeão brasileiro de 2026",
+     "canal": "PEDRO FLA",
+     "views": 10,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-03T12:03:42Z",
+     "duracao_s": 88,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=9-kwaoqr8EM"
+    },
+    {
+     "id": "I6R6s-Ea0cc",
+     "titulo": "Flamengo 0x0, taça do DECA e Jardim de saída quem vem",
+     "canal": "FLAmaniacos",
+     "views": 1,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-03T08:36:35Z",
+     "duracao_s": 445,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=I6R6s-Ea0cc"
+    }
+   ],
+   "consulta": "Flamengo Chapecoense empata taça",
+   "n_videos": 5,
+   "mais_de": false,
+   "views": 869,
+   "top": [
+    {
+     "titulo": "Flamengo empata SEM GOLS, mas levanta a TAÇA do Brasileirão",
+     "canal": "Diário Rubro-Negro",
+     "views": 365,
+     "url": "https://www.youtube.com/watch?v=394c8Jylpdk",
+     "publicado": "2026-12-03T02:33:32Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "FLAMENGO EMPATA COM A CHAPECOENSE E LEVANTA A TAÇA DO DECACAMPEONATO",
+     "canal": "Jornalão",
+     "views": 280,
+     "url": "https://www.youtube.com/watch?v=NMYi5tpKOzw",
+     "publicado": "2026-12-03T03:09:26Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Flamengo x Chapecoense | Pós-jogo | Brasileirão Série A",
+     "canal": "Olympic Esportes",
+     "views": 213,
+     "url": "https://www.youtube.com/watch?v=LPCWMMfDIAI",
+     "publicado": "2026-12-03T03:19:42Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo pontos corridos": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "947jH0mIE40",
+     "titulo": "🔴 TABELA FINAL DO BRASILEIRÃO 2026! BOTAFOGO E INTER REBAIXADOS E FLAMENGO CAMPEÃO! 🏆😱 #Shorts",
+     "canal": "Arena IRL",
+     "views": 65263,
+     "likes": 702,
+     "comentarios": 58,
+     "publicado": "2026-12-03T03:34:10Z",
+     "duracao_s": 11,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=947jH0mIE40"
+    },
+    {
+     "id": "ly61dG4q3Wg",
+     "titulo": "Quem TERMINOU MAIS NA FRENTE do RIVAL nos PONTOS CORRIDOS?",
+     "canal": "Canedo",
+     "views": 12400,
+     "likes": 340,
+     "comentarios": 28,
+     "publicado": "2026-12-01T17:25:22Z",
+     "duracao_s": 875,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ly61dG4q3Wg"
+    },
+    {
+     "id": "HfnJoKnUTZg",
+     "titulo": "Quem é o rei dos pontos corridos no Brasileirão? #shorts",
+     "canal": "Chart Wars BR",
+     "views": 1483,
+     "likes": 11,
+     "comentarios": 0,
+     "publicado": "2026-12-01T15:02:26Z",
+     "duracao_s": 67,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HfnJoKnUTZg"
+    },
+    {
+     "id": "17zf3dYczow",
+     "titulo": "FLAMENGO É O MAIOR CAMPEÃO BRASILEIRO DA ERA DOS PONTOS CORRIDOS",
+     "canal": "Futebol Clubista",
+     "views": 1223,
+     "likes": 69,
+     "comentarios": 1,
+     "publicado": "2026-12-02T21:50:04Z",
+     "duracao_s": 62,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=17zf3dYczow"
+    },
+    {
+     "id": "QwoV7yU5whc",
+     "titulo": "38ª rodada do Brasileirão e podemos falar: chega de pontos corridos!",
+     "canal": "Francisco Paulo",
+     "views": 1121,
+     "likes": 32,
+     "comentarios": 2,
+     "publicado": "2026-12-02T20:45:36Z",
+     "duracao_s": 90,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QwoV7yU5whc"
+    },
+    {
+     "id": "eong93Sw0nc",
+     "titulo": "Flamengo x Chapecoense #brasileirão #futebol #jogosaovivo #shorts #funny #viral #jogos #aovivo",
+     "canal": "Tv Arena Mix",
+     "views": 1116,
+     "likes": 6,
+     "comentarios": 0,
+     "publicado": "2026-12-02T21:00:22Z",
+     "duracao_s": 24,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=eong93Sw0nc"
+    },
+    {
+     "id": "NaqPz77eLVA",
+     "titulo": "CURIOSIDADE DO MENGÃO | Mengão 2019: título 4 rodadas antes e RECORDE de pontos",
+     "canal": "Diário Rubro-Negro",
+     "views": 893,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-12-02T20:16:45Z",
+     "duracao_s": 37,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=NaqPz77eLVA"
+    },
+    {
+     "id": "3t6t81qzXYY",
+     "titulo": "Giro do Mengão  Pós jogo Flamengo 0 x 0 Chapecoense, a festa da taça e o fechamento do Brasileirão",
+     "canal": "𝐂𝐡𝐢𝐜𝐨 𝐝𝐨 𝐅𝐋𝐀",
+     "views": 618,
+     "likes": 36,
+     "comentarios": 3,
+     "publicado": "2026-12-03T05:21:24Z",
+     "duracao_s": 88,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=3t6t81qzXYY"
+    },
+    {
+     "id": "RlBO7YZWY24",
+     "titulo": "CAMPEONATO DE PONTOS CORRIDOS NÃO SE QUESTIONA O MÉRITO DO CAMPEÃO!#Flamengo #Palmeiras #Brasileirão",
+     "canal": "CANAL FDP | FORA DO PONTO",
+     "views": 390,
+     "likes": 10,
+     "comentarios": 0,
+     "publicado": "2026-12-01T21:49:38Z",
+     "duracao_s": 149,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=RlBO7YZWY24"
+    },
+    {
+     "id": "NoV2jdsXMbs",
+     "titulo": "Qual time tem mais títulos brasileiros seguidos? #Shorts",
+     "canal": "Joga pra escanteio",
+     "views": 237,
+     "likes": 4,
+     "comentarios": 0,
+     "publicado": "2026-12-02T13:00:04Z",
+     "duracao_s": 61,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=NoV2jdsXMbs"
+    },
+    {
+     "id": "Zd_zE55dDHY",
+     "titulo": "O MELHOR Jogador de CADA Campeão Brasileiro (Pontos Corridos)",
+     "canal": "UM M",
+     "views": 78,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-02T15:00:23Z",
+     "duracao_s": 912,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Zd_zE55dDHY"
+    },
+    {
+     "id": "QFihx15amfU",
+     "titulo": "Flamengo pode bater marca histórica; Pedro mira artilharia #Shorts",
+     "canal": "Fut do Gui",
+     "views": 22,
+     "likes": 1,
+     "comentarios": 1,
+     "publicado": "2026-12-01T22:15:51Z",
+     "duracao_s": 50,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QFihx15amfU"
+    },
+    {
+     "id": "DP8Mnwpz1O8",
+     "titulo": "Quiz de futebol do Brasileirão! Flamengo campeão brasileiro de 2026 e a última rodada é amanhã. Você",
+     "canal": "samias4u",
+     "views": 12,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-01T15:00:34Z",
+     "duracao_s": 24,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=DP8Mnwpz1O8"
+    },
+    {
+     "id": "lITlOgua7kM",
+     "titulo": "ACONTECEU de tudo nessa final de pontos corridos 🤔😯#incrível #flamengo #palmeiras ",
+     "canal": "Gilgamer 💣",
+     "views": 3,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-02T13:45:48Z",
+     "duracao_s": 624,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=lITlOgua7kM"
+    }
+   ],
+   "consulta": "Flamengo pontos corridos",
+   "n_videos": 14,
+   "mais_de": true,
+   "views": 84859,
+   "top": [
+    {
+     "titulo": "🔴 TABELA FINAL DO BRASILEIRÃO 2026! BOTAFOGO E INTER REBAIXADOS E FLAMENGO CAMPEÃO! 🏆😱 #Shorts",
+     "canal": "Arena IRL",
+     "views": 65263,
+     "url": "https://www.youtube.com/watch?v=947jH0mIE40",
+     "publicado": "2026-12-03T03:34:10Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Quem TERMINOU MAIS NA FRENTE do RIVAL nos PONTOS CORRIDOS?",
+     "canal": "Canedo",
+     "views": 12400,
+     "url": "https://www.youtube.com/watch?v=ly61dG4q3Wg",
+     "publicado": "2026-12-01T17:25:22Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Quem é o rei dos pontos corridos no Brasileirão? #shorts",
+     "canal": "Chart Wars BR",
+     "views": 1483,
+     "url": "https://www.youtube.com/watch?v=HfnJoKnUTZg",
+     "publicado": "2026-12-01T15:02:26Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras danilo rebaixamento negociacao": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [],
+   "consulta": "Palmeiras Danilo rebaixamento negociação",
+   "n_videos": 0,
+   "mais_de": false,
+   "views": 0,
+   "top": []
+  }
+ },
+ "flamengo leonardo jardim substituir": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "r6xecG2daww",
+     "titulo": "MAURO: \"SUBSTITUTO de L. JARDIM no FLA vai ser o SERGIO CONCEIÇÃO? SERÁ? #flamengo #futebol #mengão",
+     "canal": "Imperador da Nação React",
+     "views": 111491,
+     "likes": 2288,
+     "comentarios": 115,
+     "publicado": "2026-12-01T18:36:37Z",
+     "duracao_s": 80,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=r6xecG2daww"
+    },
+    {
+     "id": "N-iU5Ix6Tb8",
+     "titulo": "Jardim deixa o Flamengo, Boto também sai e a lista de técnicos já está na mesa",
+     "canal": "Giro Fla ",
+     "views": 54355,
+     "likes": 2726,
+     "comentarios": 60,
+     "publicado": "2026-12-02T09:08:34Z",
+     "duracao_s": 142,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=N-iU5Ix6Tb8"
+    },
+    {
+     "id": "oBIx-iYeySs",
+     "titulo": "Rafael Guanaes é nome forte para o Flamengo!",
+     "canal": "Bernardo Ramos",
+     "views": 31749,
+     "likes": 1499,
+     "comentarios": 181,
+     "publicado": "2026-12-02T13:26:02Z",
+     "duracao_s": 489,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=oBIx-iYeySs"
+    },
+    {
+     "id": "XlmArGQg6xw",
+     "titulo": "POR QUE LEONARDO JARDIM VAI DEIXAR O FLAMENGO? QUEM PODE SUBSTITUIR O TREINADOR?",
+     "canal": "ESPN Brasil",
+     "views": 30149,
+     "likes": 495,
+     "comentarios": 29,
+     "publicado": "2026-12-02T16:46:37Z",
+     "duracao_s": 1064,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=XlmArGQg6xw"
+    },
+    {
+     "id": "_mzav1koZ_0",
+     "titulo": "NOVO TÉCNICO DO FLAMENGO: SÉRGIO CONCEIÇÃO, CENI OU GUANAES? QUEM DEVE SUBSTITUIR JARDIM?",
+     "canal": "Falso Nove",
+     "views": 29701,
+     "likes": 2051,
+     "comentarios": 192,
+     "publicado": "2026-12-02T17:15:07Z",
+     "duracao_s": 1490,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=_mzav1koZ_0"
+    },
+    {
+     "id": "osNVpg9Ly4Y",
+     "titulo": "QUEM DEVE ASSUMIR NO LUGAR DO LEONARDO JARDIM?",
+     "canal": "Cortes da TNT Sports",
+     "views": 20512,
+     "likes": 478,
+     "comentarios": 19,
+     "publicado": "2026-12-01T16:05:13Z",
+     "duracao_s": 39,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=osNVpg9Ly4Y"
+    },
+    {
+     "id": "wrQHiRt8IlQ",
+     "titulo": "Flamengo 6 treinadores oferecidos para substituir Leonardo Jardim",
+     "canal": "FLAMENGUISTA ORIGINAL ",
+     "views": 18870,
+     "likes": 144,
+     "comentarios": 28,
+     "publicado": "2026-12-01T15:15:16Z",
+     "duracao_s": 19,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=wrQHiRt8IlQ"
+    },
+    {
+     "id": "ok2vlhUYQwE",
+     "titulo": "Urgente! Técnico André Jardine ganha força no Flamengo!",
+     "canal": "Bernardo Ramos",
+     "views": 11397,
+     "likes": 687,
+     "comentarios": 100,
+     "publicado": "2026-12-02T19:11:17Z",
+     "duracao_s": 490,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ok2vlhUYQwE"
+    },
+    {
+     "id": "S6g0r3qoFF0",
+     "titulo": "Moral com o elenco! 🙌 Jogadores pedem a entrada de Dyogo Alves e Jardim atende na hora 🔴⚫🧤",
+     "canal": "Lance!",
+     "views": 10942,
+     "likes": 1101,
+     "comentarios": 13,
+     "publicado": "2026-12-03T02:17:08Z",
+     "duracao_s": 31,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=S6g0r3qoFF0"
+    },
+    {
+     "id": "c6iL7js0LtM",
+     "titulo": "3 nomes cotados para substituir Leonardo Jardim e José Boto #flamengo #noticiasdoflamengo",
+     "canal": "Nação Rubro-Negra ",
+     "views": 6071,
+     "likes": 364,
+     "comentarios": 14,
+     "publicado": "2026-12-01T22:06:27Z",
+     "duracao_s": 77,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=c6iL7js0LtM"
+    },
+    {
+     "id": "VRB3KEB9UHg",
+     "titulo": "NEGOCIAÇÕES COM CENI, MULTA CONHECIDA | CRESCE ANDRÉ JARDINE | JARDIM X JARDINE | DEFESA DE JORGINHO",
+     "canal": "Flamenguista em Portugal",
+     "views": 5892,
+     "likes": 521,
+     "comentarios": 41,
+     "publicado": "2026-12-02T15:06:19Z",
+     "duracao_s": 840,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=VRB3KEB9UHg"
+    },
+    {
+     "id": "4_w-Z1xHNlk",
+     "titulo": "GLOBO ESPORTE FLAMENGO (01/12/2026) FERNANDO DINIZ SUBSTITUTO DE LEONARDO JARDIM? TERÇA MOVIMENTADA",
+     "canal": "DIÁRIO DO FLAMENGO",
+     "views": 5410,
+     "likes": 84,
+     "comentarios": 11,
+     "publicado": "2026-12-01T16:50:19Z",
+     "duracao_s": 871,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=4_w-Z1xHNlk"
+    },
+    {
+     "id": "PTEpCVYyA5Y",
+     "titulo": "Que técnico o Flamengo busca para substituir Jardim?",
+     "canal": "Sala do VAR",
+     "views": 3382,
+     "likes": 57,
+     "comentarios": 1,
+     "publicado": "2026-12-01T19:40:34Z",
+     "duracao_s": 63,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=PTEpCVYyA5Y"
+    },
+    {
+     "id": "EYYZTl6e5Q8",
+     "titulo": "3 nomes cotados para substituir Leonardo Jardim e José Boto no Flamengo. #flamengo #futebol",
+     "canal": "FL4MENGO NEWS ",
+     "views": 1638,
+     "likes": 40,
+     "comentarios": 0,
+     "publicado": "2026-12-02T08:00:28Z",
+     "duracao_s": 71,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=EYYZTl6e5Q8"
+    },
+    {
+     "id": "8f9Xjtqm0zg",
+     "titulo": "NOVO TÉCNICO CONFIRMADO PARA SUBSTITUIR LEONARDO JARDIM! ÚLTIMAS NOTÍCIAS DO FLAMENGO HOJE ",
+     "canal": "FLA NEWS",
+     "views": 1457,
+     "likes": 37,
+     "comentarios": 0,
+     "publicado": "2026-12-01T21:57:38Z",
+     "duracao_s": 296,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=8f9Xjtqm0zg"
+    },
+    {
+     "id": "AKaSLOc9ubs",
+     "titulo": "Olha o possível substituto do Leonardo Jardim no Flamengo!",
+     "canal": "Efeito Futebol",
+     "views": 1329,
+     "likes": 55,
+     "comentarios": 0,
+     "publicado": "2026-12-01T16:05:30Z",
+     "duracao_s": 62,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=AKaSLOc9ubs"
+    },
+    {
+     "id": "_K7vdPgghvY",
+     "titulo": "Fernando Diniz no Flamengo? 😱 Os 4 nomes pra substituir o Jardim. Vota: 1, 2, 3 ou 4 #Shorts",
+     "canal": "Mengão Explica",
+     "views": 1229,
+     "likes": 50,
+     "comentarios": 2,
+     "publicado": "2026-12-01T21:54:10Z",
+     "duracao_s": 81,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=_K7vdPgghvY"
+    },
+    {
+     "id": "rDUzlLHaJGU",
+     "titulo": "🔴⚫⚠️André Jardine ganha força no #Flamengo para substituir Leonardo Jardim; Rafael Guanaes também .",
+     "canal": "Flabaixadasantista013",
+     "views": 1194,
+     "likes": 31,
+     "comentarios": 1,
+     "publicado": "2026-12-02T14:42:40Z",
+     "duracao_s": 94,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=rDUzlLHaJGU"
+    },
+    {
+     "id": "NhhjwWnxRDs",
+     "titulo": "ESSES SÃO BONS CANDIDATOS PARA SUBSTITUIR O LEONARDO JARDIM #futebolbrasileiro #flamengo #mengão",
+     "canal": "Abreuzeiraa",
+     "views": 1015,
+     "likes": 30,
+     "comentarios": 5,
+     "publicado": "2026-12-01T14:47:12Z",
+     "duracao_s": 32,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=NhhjwWnxRDs"
+    },
+    {
+     "id": "B0nBtV5gdqQ",
+     "titulo": "ANDRÉ JARDINE NO FLAMENGO? 🔴⚫ O técnico preferido do Bap está livre | Flamengo 2027 #flamengo",
+     "canal": "resenhasemfiltro",
+     "views": 890,
+     "likes": 8,
+     "comentarios": 4,
+     "publicado": "2026-12-02T16:21:10Z",
+     "duracao_s": 68,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=B0nBtV5gdqQ"
+    },
+    {
+     "id": "1wuAzdKPgjs",
+     "titulo": "Sérgio Conceição pode estar a caminho do Brasil para substituir outro treinador português",
+     "canal": "Portal dos Dragões",
+     "views": 714,
+     "likes": 21,
+     "comentarios": 0,
+     "publicado": "2026-12-02T16:35:14Z",
+     "duracao_s": 89,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=1wuAzdKPgjs"
+    },
+    {
+     "id": "gJTxod5pkpc",
+     "titulo": "André Jardine ganha força nos bastidores do Flamengo para assumir lugar de Leonardo Jardim",
+     "canal": "JEFÃO TV",
+     "views": 600,
+     "likes": 23,
+     "comentarios": 3,
+     "publicado": "2026-12-02T16:45:19Z",
+     "duracao_s": 88,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=gJTxod5pkpc"
+    },
+    {
+     "id": "DJ5jj1udcPY",
+     "titulo": "DIGUINHO REAGE: COMENTARISTAS FALANDO SOBRE NOVO TÉCNICO DO FLAMENGO",
+     "canal": "Diguinho Reage",
+     "views": 294,
+     "likes": 6,
+     "comentarios": 0,
+     "publicado": "2026-12-01T18:45:12Z",
+     "duracao_s": 724,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=DJ5jj1udcPY"
+    },
+    {
+     "id": "z8TdO1UF4w8",
+     "titulo": "Flamengo: nomes cotados para substituir Jardim e Boto",
+     "canal": "Radar One IA",
+     "views": 259,
+     "likes": 4,
+     "comentarios": 0,
+     "publicado": "2026-12-02T10:01:15Z",
+     "duracao_s": 37,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=z8TdO1UF4w8"
+    },
+    {
+     "id": "Vn-KwrZrZwQ",
+     "titulo": "Flamengo age rápido para trocar Jardim por Sérgio Conceição",
+     "canal": "Flamengo Hoje",
+     "views": 164,
+     "likes": 4,
+     "comentarios": 0,
+     "publicado": "2026-12-01T16:36:27Z",
+     "duracao_s": 498,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Vn-KwrZrZwQ"
+    }
+   ],
+   "consulta": "Flamengo Leonardo Jardim substituir",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 350704,
+   "top": [
+    {
+     "titulo": "MAURO: \"SUBSTITUTO de L. JARDIM no FLA vai ser o SERGIO CONCEIÇÃO? SERÁ? #flamengo #futebol #mengão",
+     "canal": "Imperador da Nação React",
+     "views": 111491,
+     "url": "https://www.youtube.com/watch?v=r6xecG2daww",
+     "publicado": "2026-12-01T18:36:37Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Jardim deixa o Flamengo, Boto também sai e a lista de técnicos já está na mesa",
+     "canal": "Giro Fla ",
+     "views": 54355,
+     "url": "https://www.youtube.com/watch?v=N-iU5Ix6Tb8",
+     "publicado": "2026-12-02T09:08:34Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Rafael Guanaes é nome forte para o Flamengo!",
+     "canal": "Bernardo Ramos",
+     "views": 31749,
+     "url": "https://www.youtube.com/watch?v=oBIx-iYeySs",
+     "publicado": "2026-12-02T13:26:02Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo leonardo jardim jose": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "OlDz6vaI9oY",
+     "titulo": "ACABOU A NOVELA! BAP DECIDE PERFIL DE NOVO TÉCNICO DO FLAMENGO E LEONARDO JARDIM VAI EMBORA! REUNIÃO",
+     "canal": "FLAZOEIRO",
+     "views": 222672,
+     "likes": 17256,
+     "comentarios": 562,
+     "publicado": "2026-12-01T19:58:26Z",
+     "duracao_s": 665,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=OlDz6vaI9oY"
+    },
+    {
+     "id": "lyjEDcUP0gw",
+     "titulo": "UNITED QUER RICHARLISON! l DINIZ NO FLAMENGO? l VIVEROS POR R$ 163 MILHÕES!",
+     "canal": "Tode",
+     "views": 117235,
+     "likes": 7519,
+     "comentarios": 158,
+     "publicado": "2026-12-01T15:00:20Z",
+     "duracao_s": 578,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=lyjEDcUP0gw"
+    },
+    {
+     "id": "ABt8no6N3uM",
+     "titulo": "LEONARDO JARDIM NÃO FICA NO FLAMENGO! E QUEM SERÁ O SUBSTITUTO?",
+     "canal": "Marcos FLA React",
+     "views": 63359,
+     "likes": 1864,
+     "comentarios": 141,
+     "publicado": "2026-12-01T22:41:54Z",
+     "duracao_s": 1565,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ABt8no6N3uM"
+    },
+    {
+     "id": "N-iU5Ix6Tb8",
+     "titulo": "Jardim deixa o Flamengo, Boto também sai e a lista de técnicos já está na mesa",
+     "canal": "Giro Fla ",
+     "views": 54355,
+     "likes": 2726,
+     "comentarios": 60,
+     "publicado": "2026-12-02T09:08:34Z",
+     "duracao_s": 142,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=N-iU5Ix6Tb8"
+    },
+    {
+     "id": "5p70mi-VoBg",
+     "titulo": "FLAMENGO: BAP INFORMA SAÍDA DE LEONARDO JARDIM E JOSÉ BOTO AOS JOGADORES | FALA A FONTE",
+     "canal": "ESPN Brasil",
+     "views": 39845,
+     "likes": 566,
+     "comentarios": 20,
+     "publicado": "2026-12-01T16:09:19Z",
+     "duracao_s": 491,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5p70mi-VoBg"
+    },
+    {
+     "id": "JT1qsd_K3sw",
+     "titulo": "URGENTE! LEONARDO JARDIM NÃO FICA NO FLAMENGO! E BOTO? SÉRGIO CONCEIÇÃO SERÁ O NOVO TÉCNICO? 📱",
+     "canal": "Juliano Braga Fla",
+     "views": 39628,
+     "likes": 32,
+     "comentarios": 0,
+     "publicado": "2026-12-02T01:19:29Z",
+     "duracao_s": 8563,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=JT1qsd_K3sw"
     },
     {
      "id": "l7AtVXzCGEs",
      "titulo": "🔴 AO VIVO: URGENTE NO FLAMENGO! ÚLTIMO TREINO! SAÍDA DE BOTO E JARDIM | COM IMAGENS DIRETO DO NINHO",
      "canal": "Mauro Sant Anna",
-     "views": 34236,
-     "likes": 1183,
+     "views": 34868,
+     "likes": 1177,
      "comentarios": 2,
      "publicado": "2026-12-01T21:14:17Z",
      "duracao_s": 9436,
@@ -52,1768 +1128,1128 @@
      "url": "https://www.youtube.com/watch?v=l7AtVXzCGEs"
     },
     {
-     "id": "eyiGUflqIEw",
-     "titulo": "FLAMENGO AO VIVO HOJE (ÚLTIMAS NOTÍCIAS: LEO JARDIM FORA DO FLA) FLAMENGO X CHAPECOENSE PRÉ-JOGO",
-     "canal": "Basílio Neto",
-     "views": 28046,
-     "likes": 129,
-     "comentarios": 4,
-     "publicado": "2026-12-01T22:45:52Z",
-     "duracao_s": 3236,
+     "id": "xeHXW0O5LXc",
+     "titulo": "🚨 REUNIÃO DECISIVA SELA DESTINO DE BOTO E JARDIM 💣 TUDO SOBRE YURI ALBERTO E 70 MILHÕES NO FLAMENGO",
+     "canal": "Fla Nação VVP / Flamengo",
+     "views": 32585,
+     "likes": 3672,
+     "comentarios": 88,
+     "publicado": "2026-12-01T21:05:06Z",
+     "duracao_s": 1115,
      "live": true,
-     "url": "https://www.youtube.com/watch?v=eyiGUflqIEw"
+     "url": "https://www.youtube.com/watch?v=xeHXW0O5LXc"
     },
     {
-     "id": "dLx6aRijJ6A",
-     "titulo": "Quando acaba a novela Jardim no Flamengo? O contrato prevê em prazo",
-     "canal": "Rodrigo Mattos",
-     "views": 23886,
-     "likes": 1297,
-     "comentarios": 36,
-     "publicado": "2026-11-30T20:49:30Z",
-     "duracao_s": 168,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=dLx6aRijJ6A"
-    },
-    {
-     "id": "e7vOZUaLKcc",
-     "titulo": "GLOBO ESPORTE DE HOJE RJ FLAMENGO X CHAPECOENSE",
-     "canal": "Flamengo Conectado",
-     "views": 19925,
-     "likes": 320,
-     "comentarios": 5,
-     "publicado": "2026-12-01T16:45:16Z",
-     "duracao_s": 686,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=e7vOZUaLKcc"
-    },
-    {
-     "id": "HBx5CQLrZ9A",
-     "titulo": "SAÍDA de LEONARDO JARDIM no FLAMENGO ! FESTA dos JOGADORES do FLAMENGO ! FLAMENGO X CHAPECOENSE",
-     "canal": "MEU MENGÃO REACT",
-     "views": 10395,
-     "likes": 285,
-     "comentarios": 3,
-     "publicado": "2026-12-01T16:19:29Z",
-     "duracao_s": 917,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=HBx5CQLrZ9A"
-    },
-    {
-     "id": "HW7yBylvR0A",
-     "titulo": "PRE JOGO DE FLAMENGO E CHAPECOENSE PELA ULTIMA RODADA DO BRASILEIRÃO  📱",
-     "canal": "MARIANO FLA",
-     "views": 7914,
-     "likes": 27,
-     "comentarios": 0,
-     "publicado": "2026-12-02T04:32:16Z",
-     "duracao_s": 9585,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=HW7yBylvR0A"
-    },
-    {
-     "id": "sejMQLgWnig",
-     "titulo": "TREINO DO FLAMENGO! CAMPEÃO DO BRASILEIRÃO ENFRENTA A CHAPECOENSE NA ÚLTIMA RODADA!",
+     "id": "XlmArGQg6xw",
+     "titulo": "POR QUE LEONARDO JARDIM VAI DEIXAR O FLAMENGO? QUEM PODE SUBSTITUIR O TREINADOR?",
      "canal": "ESPN Brasil",
-     "views": 6953,
-     "likes": 165,
-     "comentarios": 5,
-     "publicado": "2026-12-01T20:38:53Z",
-     "duracao_s": 1151,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=sejMQLgWnig"
-    },
-    {
-     "id": "tJCDDFs6PLI",
-     "titulo": "Flamengo x Chapecoense (02/12/2026) Campeonato Brasileiro 2026 - eFootball 2026",
-     "canal": "eFootball Brasil™",
-     "views": 5266,
-     "likes": 168,
-     "comentarios": 4,
-     "publicado": "2026-11-30T14:30:17Z",
-     "duracao_s": 773,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=tJCDDFs6PLI"
-    },
-    {
-     "id": "QnWF0kNZWi0",
-     "titulo": "HOJE TEM FLAMENGO X CHAPECOENSE, PALPITES?! 🔴⚫️🔥 / #edit #flamengo #futebol",
-     "canal": "ᴘᴇᴅʀɪɴ.ᴄʀꜰx",
-     "views": 5102,
-     "likes": 268,
-     "comentarios": 18,
-     "publicado": "2026-12-01T23:41:59Z",
-     "duracao_s": 28,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=QnWF0kNZWi0"
-    },
-    {
-     "id": "_ADlKKFSqIw",
-     "titulo": "AMANHÃ TEM FLAMENGO X CHAPECOENSE! 🔴⚫️🔥 / #edit #flamengo #futebol",
-     "canal": "ᴘᴇᴅʀɪɴ.ᴄʀꜰx",
-     "views": 4370,
-     "likes": 215,
-     "comentarios": 13,
-     "publicado": "2026-12-01T16:00:10Z",
-     "duracao_s": 28,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=_ADlKKFSqIw"
-    },
-    {
-     "id": "vsoz9ud2dN8",
-     "titulo": "PALPITES PARA TRIGESIMA OITAVA RODADA DO BRASILEIRÃO #BRASILEIRÃO #FLAMENGO #CHAPECOENSE #PALPITES ",
-     "canal": "KENEDY FERREIRA",
-     "views": 4332,
-     "likes": 60,
-     "comentarios": 0,
-     "publicado": "2026-12-01T01:04:03Z",
-     "duracao_s": 359,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=vsoz9ud2dN8"
-    },
-    {
-     "id": "4Unw7--y3jQ",
-     "titulo": "FLAMENGO X CHAPECOENSE - AO VIVO - 38º RODADA DO CAMPEONATO BRASILEIRO ONDE ASSISTIR COM IMAGENS",
-     "canal": "DVS TV",
-     "views": 3171,
-     "likes": 28,
-     "comentarios": 6,
-     "publicado": "2026-12-01T21:15:07Z",
-     "duracao_s": 719,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=4Unw7--y3jQ"
-    },
-    {
-     "id": "pFV9c-u6T2w",
-     "titulo": "Clima de despedida no Flamengo! Leonardo Jardim deve sair após jogo contra a Chapecoense.",
-     "canal": "SÉRGIO FLA NOTÍCIAS",
-     "views": 2968,
-     "likes": 82,
-     "comentarios": 3,
-     "publicado": "2026-11-30T12:36:24Z",
-     "duracao_s": 91,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=pFV9c-u6T2w"
-    },
-    {
-     "id": "pf8CUo7t8Lo",
-     "titulo": "GLOBO ESPORTE - Flamengo prepara festa no Maracanã amanhã contra Chapecoense pelo Brasileirão.",
-     "canal": "FlaPaixao",
-     "views": 2416,
-     "likes": 112,
-     "comentarios": 2,
-     "publicado": "2026-12-01T18:18:20Z",
-     "duracao_s": 181,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=pf8CUo7t8Lo"
-    },
-    {
-     "id": "pmxh0QTExPE",
-     "titulo": "NOVIDADE NA ESCALAÇÃO DO FLAMENGO X CHAPECOENSE! TREINO DO FLAMENGO!DESPEDIDA DE JARDIM DO FLAMENGO!",
-     "canal": "WESLEY FLA CORTES E LIVES",
-     "views": 1966,
-     "likes": 83,
-     "comentarios": 9,
-     "publicado": "2026-12-01T23:00:57Z",
-     "duracao_s": 947,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=pmxh0QTExPE"
-    }
-   ],
-   "consulta": "Flamengo Chapecoense",
-   "n_videos": 18,
-   "mais_de": true,
-   "views": 334963,
-   "top": [
-    {
-     "titulo": "FLAMENGO NÃO VAI ATRÁS DE TÉCNICO PORTUGUÊS! PVC REVELA PERFIL DE PRÓXIMO TREINADOR",
-     "canal": "UOL Esporte",
-     "views": 80267,
-     "url": "https://www.youtube.com/watch?v=JJlYTVw2vy0",
-     "publicado": "2026-12-01T17:18:24Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Futuro do Jardim, Ceni nega contato e Luiz Araújo pode sair | Giro do Flamengo",
-     "canal": "Giro Fla ",
-     "views": 49793,
-     "url": "https://www.youtube.com/watch?v=h6M-yNCSCcI",
-     "publicado": "2026-11-30T08:55:36Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "LEONARDO JARDIM FORA! TÉCNICO AVISA FLAMENGO QUE NÃO FICA; ANÚNCIO SERÁ AMANHÃ, DIZ JOANNA",
-     "canal": "UOL Esporte",
-     "views": 43957,
-     "url": "https://www.youtube.com/watch?v=PYocsse7q10",
-     "publicado": "2026-12-01T16:50:26Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo chapecoense escalacoes provaveis": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "5f1nbrby7k8",
-     "titulo": "PROVÁVEL ESCALAÇÃO DO FLAMENGO X CHPECOENSE! TREINO DO FLAMENGO! FESTA DE DESPEDIDA DE JARDIM? E+",
-     "canal": "Wesley FLA 12",
-     "views": 15154,
-     "likes": 710,
-     "comentarios": 26,
-     "publicado": "2026-12-01T12:09:37Z",
-     "duracao_s": 1149,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=5f1nbrby7k8"
-    },
-    {
-     "id": "urmWQuQ9ZiA",
-     "titulo": "Jardim DEIXA o Flamengo saída combinada e os nomes cotados para 2027",
-     "canal": "FLAmaniacos",
-     "views": 7,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-01T22:21:58Z",
-     "duracao_s": 397,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=urmWQuQ9ZiA"
-    },
-    {
-     "id": "c67Z3Nhsqt0",
-     "titulo": "🔴⚫ FLAMENGO x CHAPECOENSE: PRÉ-JOGO DO BRASILEIRÃO! 🔥 | Giro de Notícias",
-     "canal": "Bruno Baesso",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-01T11:14:21Z",
-     "duracao_s": 0,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=c67Z3Nhsqt0"
-    },
-    {
-     "id": "c69mCK28tgA",
-     "titulo": "Flamengo x Chapecoense: provável escalação e transmissão | Flamengo 247",
-     "canal": "Flamengo 247 - Notícias sobre o Mengão",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-02T06:04:40Z",
-     "duracao_s": 83,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=c69mCK28tgA"
-    },
-    {
-     "id": "KKFtX-ITFzM",
-     "titulo": "Flamengo x Chapecoense: onde assistir ao vivo, horário,  prováveis escalações do jogo do Brasileirão",
-     "canal": "Sintonia Rubro-Negra",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-02T07:11:27Z",
-     "duracao_s": 0,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=KKFtX-ITFzM"
-    },
-    {
-     "id": "xRXeDg43XLk",
-     "titulo": "🔴⚫ FLAMENGO x CHAPECOENSE: PRÉ-JOGO DO BRASILEIRÃO! 🔥 | Giro de Notícias 📱",
-     "canal": "Bruno Baesso",
-     "views": 0,
-     "likes": 1,
-     "comentarios": 0,
-     "publicado": "2026-12-01T11:14:21Z",
-     "duracao_s": 0,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=xRXeDg43XLk"
-    }
-   ],
-   "consulta": "Flamengo Chapecoense escalações prováveis",
-   "n_videos": 6,
-   "mais_de": false,
-   "views": 15161,
-   "top": [
-    {
-     "titulo": "PROVÁVEL ESCALAÇÃO DO FLAMENGO X CHPECOENSE! TREINO DO FLAMENGO! FESTA DE DESPEDIDA DE JARDIM? E+",
-     "canal": "Wesley FLA 12",
-     "views": 15154,
-     "url": "https://www.youtube.com/watch?v=5f1nbrby7k8",
-     "publicado": "2026-12-01T12:09:37Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Jardim DEIXA o Flamengo saída combinada e os nomes cotados para 2027",
-     "canal": "FLAmaniacos",
-     "views": 7,
-     "url": "https://www.youtube.com/watch?v=urmWQuQ9ZiA",
-     "publicado": "2026-12-01T22:21:58Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "🔴⚫ FLAMENGO x CHAPECOENSE: PRÉ-JOGO DO BRASILEIRÃO! 🔥 | Giro de Notícias",
-     "canal": "Bruno Baesso",
-     "views": 0,
-     "url": "https://www.youtube.com/watch?v=c67Z3Nhsqt0",
-     "publicado": "2026-12-01T11:14:21Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo leonardo jardim conquista": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "_CAkDY7BKyk",
-     "titulo": "LEONARDO JARDIM FORA DO FLAMENGO? CORINTHIANS ESCAPOU DO REBAIXAMENTO? PALMEIRAS TETRA DA LIBERTA E+",
-     "canal": "UOL Esporte",
-     "views": 18614,
-     "likes": 408,
-     "comentarios": 7,
-     "publicado": "2026-11-30T22:02:38Z",
-     "duracao_s": 3750,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=_CAkDY7BKyk"
-    },
-    {
-     "id": "-1HnWxTCPYg",
-     "titulo": "SAMUEL LINO ABRE O JOGO E DIZ SE LEONARDO JARDIM JÁ SE DESPEDIU DO ELENCO DO FLAMENGO | COLETIVA",
-     "canal": "ESPN Brasil",
-     "views": 10897,
-     "likes": 98,
-     "comentarios": 3,
-     "publicado": "2026-12-01T23:29:06Z",
-     "duracao_s": 268,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=-1HnWxTCPYg"
-    },
-    {
-     "id": "SFx69_zkP3Y",
-     "titulo": "LEONARDO JARDIM IRÁ CONTINUAR NO FLAMENGO EM 2026? ALEXANDRE ARAÚJO TRAZ INFORMAÇÕES",
-     "canal": "UOL Esporte",
-     "views": 7431,
-     "likes": 90,
-     "comentarios": 1,
-     "publicado": "2026-11-30T22:00:33Z",
-     "duracao_s": 346,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=SFx69_zkP3Y"
-    },
-    {
-     "id": "J7mGqtuxEuM",
-     "titulo": "#Flamengo #Shorts: Boto anuncia possível despedida!",
-     "canal": "Flamengo Replay ",
-     "views": 1164,
-     "likes": 31,
-     "comentarios": 1,
-     "publicado": "2026-12-01T12:50:03Z",
-     "duracao_s": 61,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=J7mGqtuxEuM"
-    },
-    {
-     "id": "MqdE3WojrYI",
-     "titulo": "🚨 BOMBA! LEONARDO JARDIM NÃO FICA NO FLAMENGO EM 2027! 😱",
-     "canal": "JB FC Brasil",
-     "views": 1130,
-     "likes": 13,
-     "comentarios": 1,
-     "publicado": "2026-12-01T17:59:08Z",
-     "duracao_s": 17,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=MqdE3WojrYI"
-    },
-    {
-     "id": "yviHbeTyCiA",
-     "titulo": "Leonardo Jardim deixa o Flamengo após título; bancada aponta substitutos",
-     "canal": "Rádio Bandeirantes",
-     "views": 1028,
-     "likes": 3,
-     "comentarios": 0,
-     "publicado": "2026-12-01T23:30:53Z",
-     "duracao_s": 618,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=yviHbeTyCiA"
-    },
-    {
-     "id": "ce4SzAFMf44",
-     "titulo": "O plano secreto de Leonardo Jardim 🧠⚽ #flamengo #futebol #shorts",
-     "canal": "Capotão | O Viajante da Bola",
-     "views": 852,
-     "likes": 7,
-     "comentarios": 0,
-     "publicado": "2026-12-01T21:39:49Z",
-     "duracao_s": 103,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ce4SzAFMf44"
-    },
-    {
-     "id": "N3HLLWi5ku4",
-     "titulo": "🚨 JARDIM FICA OU NÃO NO FLAMENGO?",
-     "canal": "Setorista RN",
-     "views": 512,
-     "likes": 9,
-     "comentarios": 0,
-     "publicado": "2026-11-30T20:00:24Z",
-     "duracao_s": 34,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=N3HLLWi5ku4"
-    }
-   ],
-   "consulta": "Flamengo Leonardo Jardim conquista",
-   "n_videos": 8,
-   "mais_de": false,
-   "views": 41628,
-   "top": [
-    {
-     "titulo": "LEONARDO JARDIM FORA DO FLAMENGO? CORINTHIANS ESCAPOU DO REBAIXAMENTO? PALMEIRAS TETRA DA LIBERTA E+",
-     "canal": "UOL Esporte",
-     "views": 18614,
-     "url": "https://www.youtube.com/watch?v=_CAkDY7BKyk",
-     "publicado": "2026-11-30T22:02:38Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "SAMUEL LINO ABRE O JOGO E DIZ SE LEONARDO JARDIM JÁ SE DESPEDIU DO ELENCO DO FLAMENGO | COLETIVA",
-     "canal": "ESPN Brasil",
-     "views": 10897,
-     "url": "https://www.youtube.com/watch?v=-1HnWxTCPYg",
-     "publicado": "2026-12-01T23:29:06Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "LEONARDO JARDIM IRÁ CONTINUAR NO FLAMENGO EM 2026? ALEXANDRE ARAÚJO TRAZ INFORMAÇÕES",
-     "canal": "UOL Esporte",
-     "views": 7431,
-     "url": "https://www.youtube.com/watch?v=SFx69_zkP3Y",
-     "publicado": "2026-11-30T22:00:33Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "corinthians transfer pontos seis": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "xi1Ya2YimP4",
-     "titulo": "CORINTHIANS SOFRE MAIS 6 TRANSFER BANS E TEME SER REBAIXADO NO BRASILEIRÃO!",
-     "canal": "UOL Esporte",
-     "views": 143316,
-     "likes": 1549,
-     "comentarios": 364,
-     "publicado": "2026-12-01T18:38:00Z",
-     "duracao_s": 446,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=xi1Ya2YimP4"
-    },
-    {
-     "id": "F3mjJftsjpg",
-     "titulo": "CORINTHIANS DEVE PERDER PONTOS POR TRANSFER BANS? ESTÁ SE VALENDO DE DOPING FINANCEIRO, DISPARA JUCA",
-     "canal": "UOL Esporte",
-     "views": 37600,
-     "likes": 506,
-     "comentarios": 39,
-     "publicado": "2026-12-01T22:48:55Z",
-     "duracao_s": 727,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=F3mjJftsjpg"
-    },
-    {
-     "id": "TcpRJ1szs7A",
-     "titulo": "CORINTHIANS SOFRE 6 NOVOS TRANSFER BANS E PODE PERDER PONTOS | SEEDORF POUPA TITULARES",
-     "canal": "Meu Timão",
-     "views": 32765,
-     "likes": 940,
-     "comentarios": 3,
-     "publicado": "2026-12-02T01:05:53Z",
-     "duracao_s": 3669,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=TcpRJ1szs7A"
-    },
-    {
-     "id": "vWr_qbWMgFU",
-     "titulo": "CORINTHIANS RECEBE 6 TRANSFER BANS E CORRE RISCO DE PERDER 6 PONTOS NA TABELA!",
-     "canal": "Cortes REACT FC",
-     "views": 28784,
-     "likes": 846,
-     "comentarios": 236,
-     "publicado": "2026-12-01T20:12:39Z",
-     "duracao_s": 353,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=vWr_qbWMgFU"
-    },
-    {
-     "id": "i5erJyQysPQ",
-     "titulo": "Bomba! Corinthians sofre 6 Transfer bans e pode perder pontos!",
-     "canal": "Tapa na Orelha",
-     "views": 11734,
-     "likes": 551,
-     "comentarios": 9,
-     "publicado": "2026-12-01T20:25:27Z",
-     "duracao_s": 3607,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=i5erJyQysPQ"
-    },
-    {
-     "id": "kyPvlLtT1Eo",
-     "titulo": "Bomba! Corinthians sofre 6 Transfer bans e pode perder pontos! 📱",
-     "canal": "Tapa na Orelha",
-     "views": 10754,
-     "likes": 59,
-     "comentarios": 0,
-     "publicado": "2026-12-02T08:14:37Z",
-     "duracao_s": 3604,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=kyPvlLtT1Eo"
-    },
-    {
-     "id": "FADS1B-0DTg",
-     "titulo": "Chegou De Última Hora! Caiu Hoje 6 Transferban Novos! E Podemos Ser Rebaixados! Presente Revelado",
-     "canal": "Corinthianeiro2.0",
-     "views": 6419,
-     "likes": 282,
-     "comentarios": 34,
-     "publicado": "2026-12-01T20:05:28Z",
-     "duracao_s": 520,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=FADS1B-0DTg"
-    },
-    {
-     "id": "UuRVlGnT0NE",
-     "titulo": "Corinthians pode perder 6 pontos no Campeonato Brasileiro por dívidas | #SBTCidades",
-     "canal": "SBT Jornalismo",
-     "views": 4609,
-     "likes": 101,
-     "comentarios": 2,
-     "publicado": "2026-12-02T01:00:20Z",
-     "duracao_s": 122,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=UuRVlGnT0NE"
-    },
-    {
-     "id": "uvmF30ylTQo",
-     "titulo": "CORINTHIANS SOFRE MAIS SEIS TRANSFER BANS E CORRE O RISCO DE PERDER PONTOS NO BRASILEIRÃO!",
-     "canal": "André Muniz",
-     "views": 3249,
-     "likes": 165,
-     "comentarios": 1,
-     "publicado": "2026-12-02T01:01:03Z",
-     "duracao_s": 6415,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=uvmF30ylTQo"
-    },
-    {
-     "id": "yS_S1O6XLNg",
-     "titulo": "🚨 O CORINTHIANS PODE PERDER 6 PONTOS NO BRASILEIRÃO! #SHORTS",
-     "canal": "PAPO DE BOLEIRO",
-     "views": 2979,
-     "likes": 82,
-     "comentarios": 8,
-     "publicado": "2026-12-01T20:49:01Z",
-     "duracao_s": 81,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=yS_S1O6XLNg"
-    },
-    {
-     "id": "GsuQlQj6o2M",
-     "titulo": "PVC: Corinthians pode ser rebaixado no Brasileirão com perda de pontos por novos transfer bans",
-     "canal": "Rádio CBN",
-     "views": 2832,
-     "likes": 28,
-     "comentarios": 5,
-     "publicado": "2026-12-01T21:54:28Z",
-     "duracao_s": 273,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=GsuQlQj6o2M"
-    },
-    {
-     "id": "uafJ-OdAljU",
-     "titulo": "🚨🚨🚨 JÁ IMAGINOU?? CORINTHIANS LEVA 6 TRANSFER BANS DA FIFA E PODE PERDER PONTOS #shorts",
-     "canal": "Canal do Manel - Futebol Geral",
-     "views": 2301,
-     "likes": 76,
-     "comentarios": 3,
-     "publicado": "2026-12-01T21:06:09Z",
-     "duracao_s": 61,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uafJ-OdAljU"
-    },
-    {
-     "id": "5nNeEk0CEik",
-     "titulo": "Corinthians sofre 6 novos Transfer Bans e corre risco de perder pontos no Brasileirão #shorts #timao",
-     "canal": "Giroflex da Bola",
-     "views": 1689,
-     "likes": 48,
-     "comentarios": 4,
-     "publicado": "2026-12-01T20:06:35Z",
-     "duracao_s": 80,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=5nNeEk0CEik"
-    },
-    {
-     "id": "JPiyYx3Ugcc",
-     "titulo": "CORINTHIANS PODE PERDER 6 PONTOS E CAIR PARA A SÉRIE B!",
-     "canal": "Giro do Futebol",
-     "views": 1679,
-     "likes": 39,
-     "comentarios": 0,
-     "publicado": "2026-12-01T20:20:13Z",
-     "duracao_s": 79,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=JPiyYx3Ugcc"
-    },
-    {
-     "id": "YwL-qeCnbYQ",
-     "titulo": "🚨 O CORINTHIANS TOMA MAIS 6 TRANSFER BANS E ACUMULA 8 NO TOTAL E PODER PERDER PONTOS NO BRASILEIRÃO",
-     "canal": "Timão Atual",
-     "views": 1528,
-     "likes": 50,
-     "comentarios": 4,
-     "publicado": "2026-12-01T19:43:08Z",
-     "duracao_s": 112,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=YwL-qeCnbYQ"
-    },
-    {
-     "id": "M9ucRLTnda0",
-     "titulo": "CORINTHIANS SOFRE SEIS NOVOS TRANSFER BANS E CORRE RISCO DE PERDER PONTOS NO CAMPEONATO BRASILEIRO!",
-     "canal": "BertôdaFiel ",
-     "views": 1333,
-     "likes": 31,
-     "comentarios": 2,
-     "publicado": "2026-12-01T19:43:50Z",
-     "duracao_s": 108,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=M9ucRLTnda0"
-    },
-    {
-     "id": "GGNVHXEf8R4",
-     "titulo": "6 NOVOS TRANSFER BANS E RISCO DE PERDA DE PONTOS ⚽️✨ #brasileirao #futebol #corinthians",
-     "canal": "Dani Linhares",
-     "views": 1255,
-     "likes": 37,
-     "comentarios": 1,
-     "publicado": "2026-12-01T21:28:08Z",
-     "duracao_s": 54,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=GGNVHXEf8R4"
-    },
-    {
-     "id": "8ZNwHXe0Wpg",
-     "titulo": "O Corinthians levou mais 6 transfer bans e pode perder 6 pontos no Brasileirão. Ele paga? Comenta!",
-     "canal": "Samuel Rosin",
-     "views": 939,
-     "likes": 22,
-     "comentarios": 0,
-     "publicado": "2026-12-02T00:13:34Z",
-     "duracao_s": 82,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=8ZNwHXe0Wpg"
-    },
-    {
-     "id": "ipz82dTAap4",
-     "titulo": "Seis pontos podem sumir do Corinthians por dívida de R$ 6 milhões",
-     "canal": "ShortsTimão",
-     "views": 888,
-     "likes": 12,
-     "comentarios": 1,
-     "publicado": "2026-12-02T01:30:15Z",
-     "duracao_s": 48,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ipz82dTAap4"
-    },
-    {
-     "id": "QAkALFruw0Y",
-     "titulo": "🚨 CORINTHIANS LEVA MAIS 6 TRANSFER BANS! RISCO DE PERDER 6 PONTOS!",
-     "canal": "JB FC Brasil",
-     "views": 861,
-     "likes": 10,
-     "comentarios": 2,
-     "publicado": "2026-12-02T01:31:06Z",
-     "duracao_s": 31,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=QAkALFruw0Y"
-    },
-    {
-     "id": "TaKx1mh1mzk",
-     "titulo": "Corinthians sofre mais seis transfer bans da Fifa e pode perder pontos #futebol #br #corinthians",
-     "canal": "Fora90",
-     "views": 654,
-     "likes": 40,
-     "comentarios": 1,
-     "publicado": "2026-12-02T04:00:33Z",
-     "duracao_s": 63,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=TaKx1mh1mzk"
-    },
-    {
-     "id": "Dv_u0qwGnz4",
-     "titulo": "#Corinthians sofre mais 6 transferban, e se nao pagar em 30 dias pode perder 6 pontos no brasileirao",
-     "canal": "OIDEOTA",
-     "views": 363,
-     "likes": 20,
-     "comentarios": 1,
-     "publicado": "2026-12-01T21:12:38Z",
-     "duracao_s": 173,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Dv_u0qwGnz4"
-    },
-    {
-     "id": "t5W-2o2cv4E",
-     "titulo": "CORINTHIANS: TIMÃO SOFRE 6 TRANSFERBANS E PODE PERDER 6 PONTOS NO BRASILEIRÃO! ",
-     "canal": "Chico Garcia",
-     "views": 291,
-     "likes": 51,
-     "comentarios": 5,
-     "publicado": "2026-12-02T08:00:32Z",
-     "duracao_s": 458,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=t5W-2o2cv4E"
-    },
-    {
-     "id": "y1nAEdppyj4",
-     "titulo": "CORINTHIANS sofre mais 6 TRANSFER BANS da Fifa e chega a 8: o risco de perder 6 pontos",
-     "canal": "Nação Alvinegra 1910",
-     "views": 66,
-     "likes": 0,
-     "comentarios": 1,
-     "publicado": "2026-12-01T19:11:28Z",
-     "duracao_s": 321,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=y1nAEdppyj4"
-    },
-    {
-     "id": "sQK9dk_tcNI",
-     "titulo": "Corinthians pode perder 6 pontos? Entenda o alerta da FIFA #Shorts",
-     "canal": "Fut do Gui",
-     "views": 41,
-     "likes": 0,
-     "comentarios": 1,
-     "publicado": "2026-12-01T19:05:03Z",
-     "duracao_s": 45,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=sQK9dk_tcNI"
-    }
-   ],
-   "consulta": "Corinthians Transfer pontos seis",
-   "n_videos": 25,
-   "mais_de": true,
-   "views": 298929,
-   "top": [
-    {
-     "titulo": "CORINTHIANS SOFRE MAIS 6 TRANSFER BANS E TEME SER REBAIXADO NO BRASILEIRÃO!",
-     "canal": "UOL Esporte",
-     "views": 143316,
-     "url": "https://www.youtube.com/watch?v=xi1Ya2YimP4",
-     "publicado": "2026-12-01T18:38:00Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "CORINTHIANS DEVE PERDER PONTOS POR TRANSFER BANS? ESTÁ SE VALENDO DE DOPING FINANCEIRO, DISPARA JUCA",
-     "canal": "UOL Esporte",
-     "views": 37600,
-     "url": "https://www.youtube.com/watch?v=F3mjJftsjpg",
-     "publicado": "2026-12-01T22:48:55Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "CORINTHIANS SOFRE 6 NOVOS TRANSFER BANS E PODE PERDER PONTOS | SEEDORF POUPA TITULARES",
-     "canal": "Meu Timão",
-     "views": 32765,
-     "url": "https://www.youtube.com/watch?v=TcpRJ1szs7A",
-     "publicado": "2026-12-02T01:05:53Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo jorginho antidoping analisa": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "FjvPpxf17gc",
-     "titulo": "🚨 JORGINHO TESTA POSITIVO NO ANTIDOPING! POR QUE A NOTÍCIA SÓ SAIU AGORA?",
-     "canal": "Seu madruga do verdão",
-     "views": 205,
-     "likes": 2,
-     "comentarios": 0,
-     "publicado": "2026-12-01T23:45:24Z",
-     "duracao_s": 2780,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=FjvPpxf17gc"
-    },
-    {
-     "id": "SSCPkCMONY8",
-     "titulo": "BOMBA NO FLAMENGO! JORGINHO PEGO NO ANTIDOPING E LEONARDO JARDIM DE SAÍDA!",
-     "canal": "[CANAL DO JAMPA]",
-     "views": 9,
-     "likes": 1,
-     "comentarios": 2,
-     "publicado": "2026-12-02T02:30:12Z",
-     "duracao_s": 513,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=SSCPkCMONY8"
-    }
-   ],
-   "consulta": "Flamengo Jorginho antidoping analisa",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 214,
-   "top": [
-    {
-     "titulo": "🚨 JORGINHO TESTA POSITIVO NO ANTIDOPING! POR QUE A NOTÍCIA SÓ SAIU AGORA?",
-     "canal": "Seu madruga do verdão",
-     "views": 205,
-     "url": "https://www.youtube.com/watch?v=FjvPpxf17gc",
-     "publicado": "2026-12-01T23:45:24Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "BOMBA NO FLAMENGO! JORGINHO PEGO NO ANTIDOPING E LEONARDO JARDIM DE SAÍDA!",
-     "canal": "[CANAL DO JAMPA]",
-     "views": 9,
-     "url": "https://www.youtube.com/watch?v=SSCPkCMONY8",
-     "publicado": "2026-12-02T02:30:12Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo coritiba": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "8jRm8TEGgRY",
-     "titulo": "NEYMAR 500 GOLS, FLAMENGO JÁ CAMPEÃO, CORITIBA 2x2 FLAMENGO!⚽️🏆 BRASILEIRÃO",
-     "canal": "Bola Cabe Gol",
-     "views": 416389,
-     "likes": 11440,
-     "comentarios": 66,
-     "publicado": "2026-11-30T21:36:49Z",
-     "duracao_s": 61,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=8jRm8TEGgRY"
-    },
-    {
-     "id": "063EJri043I",
-     "titulo": "BILIONÁRIOS QUEREM INJETAR DINHEIRO no FLAMENGO! FESTA MARCADA no MARACANÃ! CORITIBA 2X2 FLAMENGO",
-     "canal": "MEU MENGÃO REACT",
-     "views": 88963,
-     "likes": 1634,
-     "comentarios": 41,
-     "publicado": "2026-11-30T08:24:25Z",
-     "duracao_s": 1441,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=063EJri043I"
-    },
-    {
-     "id": "fKLusQ9owUI",
-     "titulo": "CORITIBA X FLAMENGO | #brasileirão #seriea | 🛑 #AOVIVO (29.11)",
-     "canal": "Banda B",
-     "views": 81867,
-     "likes": 319,
-     "comentarios": 0,
-     "publicado": "2026-11-30T09:52:58Z",
-     "duracao_s": 11771,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=fKLusQ9owUI"
-    },
-    {
-     "id": "XiHxZhYk0fk",
-     "titulo": "Josué do Coritiba seria um bom reforço no Flamengo? #flamengo #mengao #futebol",
-     "canal": "PODFLA NT",
-     "views": 60429,
-     "likes": 1195,
-     "comentarios": 61,
-     "publicado": "2026-11-30T13:31:34Z",
-     "duracao_s": 15,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=XiHxZhYk0fk"
-    },
-    {
-     "id": "mPawez7OaSI",
-     "titulo": "REMONTADA HISTÓRICA do Mengão Malvadão sobre o Coritiba! 🔥 | #coritiba #flamengo #brasileirão",
-     "canal": "primos.ps7",
-     "views": 54756,
-     "likes": 1640,
-     "comentarios": 20,
-     "publicado": "2026-11-30T16:38:33Z",
-     "duracao_s": 66,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=mPawez7OaSI"
-    },
-    {
-     "id": "mx37QEUWtTQ",
-     "titulo": "RENATO REAGE: CORITIBA 2 X 2 FLAMENGO | MELHORES MOMENTOS | 37ª RODADA BRASILEIRÃO 2026",
-     "canal": "Cortes Do Renatin",
-     "views": 37611,
-     "likes": 1109,
-     "comentarios": 30,
-     "publicado": "2026-11-30T17:00:01Z",
-     "duracao_s": 667,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=mx37QEUWtTQ"
-    },
-    {
-     "id": "Rlre4tlyJzY",
-     "titulo": "ISSO AQUI É FLAMENGO | CORITIBA 2 X 2 FLAMENGO | BRASILEIRÃO (29/11/2026)",
-     "canal": "Flamengo TV",
-     "views": 26412,
-     "likes": 2038,
-     "comentarios": 32,
-     "publicado": "2026-11-30T23:00:06Z",
-     "duracao_s": 677,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Rlre4tlyJzY"
-    },
-    {
-     "id": "UjMDKo5wIAw",
-     "titulo": "CORITIBA X FLAMENGO GAMEPLAY EFOOTBALL PES21 SIMULAÇÃO GAME VIDEO",
-     "canal": "NS GAMER ",
-     "views": 22794,
-     "likes": 101,
-     "comentarios": 0,
-     "publicado": "2026-11-30T09:26:42Z",
-     "duracao_s": 7643,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=UjMDKo5wIAw"
-    },
-    {
-     "id": "4DBiCyUBYao",
-     "titulo": "CORITIBA X FLAMENGO - BRASILEIRÃO SÉRIE A - DOMINGO - 29-11-2026",
-     "canal": "Paiquerê 91,7",
-     "views": 19273,
-     "likes": 88,
-     "comentarios": 0,
-     "publicado": "2026-11-30T09:15:02Z",
-     "duracao_s": 9291,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=4DBiCyUBYao"
-    },
-    {
-     "id": "3aOI_tWMl2c",
-     "titulo": "Quem ganha o desafio? Flamengo vs Coritiba 🤔⚽",
-     "canal": "SV Futebol",
-     "views": 18228,
-     "likes": 60,
-     "comentarios": 0,
-     "publicado": "2026-11-30T12:43:47Z",
-     "duracao_s": 9,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=3aOI_tWMl2c"
-    },
-    {
-     "id": "hj3VGtSAph8",
-     "titulo": "A reação dos jogadores do Flamengo ao empate 2X2 contra o Coritiba:#flamengo #futebol #coritiba",
-     "canal": "Heitor ",
-     "views": 16990,
-     "likes": 1158,
-     "comentarios": 13,
-     "publicado": "2026-11-30T14:49:13Z",
-     "duracao_s": 75,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=hj3VGtSAph8"
-    },
-    {
-     "id": "3SfCz2Z_0Kc",
-     "titulo": "Josué do Coritiba é um verdadeiro camisa 10! #coritiba  #futebol #analisetatica",
-     "canal": "Sem Clubismo FC",
-     "views": 15842,
-     "likes": 664,
-     "comentarios": 46,
-     "publicado": "2026-11-30T13:31:48Z",
-     "duracao_s": 127,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=3SfCz2Z_0Kc"
-    },
-    {
-     "id": "Liu36kFxQpU",
-     "titulo": "Josué no Flamengo?👀🔥 #flamengo #futebol #coritiba #mengão",
-     "canal": "FAEL FUT",
-     "views": 15394,
-     "likes": 183,
-     "comentarios": 11,
-     "publicado": "2026-12-01T03:24:35Z",
-     "duracao_s": 17,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Liu36kFxQpU"
-    },
-    {
-     "id": "uF1UXFIvIds",
-     "titulo": "CORITIBA 2x2 FLAMENGO: OS TESTES DE JARDIM E AS RESPOSTAS PARA 2027",
-     "canal": "Falso Nove",
-     "views": 13867,
-     "likes": 990,
-     "comentarios": 36,
-     "publicado": "2026-11-30T14:15:07Z",
-     "duracao_s": 1133,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=uF1UXFIvIds"
-    },
-    {
-     "id": "uxY3UZYzkhQ",
-     "titulo": "#flamengo sempre ajudado agora contra o #coritiba",
-     "canal": "Minha Alma Colorada",
-     "views": 11677,
-     "likes": 234,
-     "comentarios": 65,
-     "publicado": "2026-12-01T00:16:44Z",
-     "duracao_s": 24,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uxY3UZYzkhQ"
-    },
-    {
-     "id": "vdp1QT1_7og",
-     "titulo": "LANCE POLÊMICO EM CORITIBA 2 X 2 FLAMENGO #flamengo #flamengonoticiashoje #flamengodanaçãobrasil",
-     "canal": "Flamengo da Nação Brasil",
-     "views": 11448,
-     "likes": 80,
-     "comentarios": 8,
-     "publicado": "2026-11-30T13:15:05Z",
-     "duracao_s": 12,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=vdp1QT1_7og"
-    },
-    {
-     "id": "MudP5e-p9oQ",
-     "titulo": "JOGAO DIGITAL CORITIBA X FLAMENGO AO VIVO NO PES21 VIDEOGAME SIMULAÇÃO",
-     "canal": "NILSON GAMER",
-     "views": 11059,
-     "likes": 45,
-     "comentarios": 0,
-     "publicado": "2026-11-30T09:22:30Z",
-     "duracao_s": 7371,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=MudP5e-p9oQ"
-    },
-    {
-     "id": "MPpBpkG4D_0",
-     "titulo": "#flamengo #coritiba #brasileirao",
-     "canal": "apontando bagres",
-     "views": 9857,
-     "likes": 116,
-     "comentarios": 5,
-     "publicado": "2026-11-30T16:13:30Z",
-     "duracao_s": 28,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=MPpBpkG4D_0"
-    },
-    {
-     "id": "4-POOiValW4",
-     "titulo": "CORITIBA X FLAMENGO AO VIVO COM IMAGENS",
-     "canal": "VGcomps",
-     "views": 8456,
-     "likes": 94,
-     "comentarios": 0,
-     "publicado": "2026-11-30T10:46:36Z",
-     "duracao_s": 7561,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=4-POOiValW4"
-    },
-    {
-     "id": "ZBLvlPgSAUQ",
-     "titulo": "🔴⚫ AO VIVO: CORITIBA x FLAMENGO - O DECACAMPEÃO EM CAMPO | ARENA FLA ⚽",
-     "canal": "ArenaFla",
-     "views": 7724,
-     "likes": 208,
-     "comentarios": 0,
-     "publicado": "2026-11-30T09:43:02Z",
-     "duracao_s": 11460,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=ZBLvlPgSAUQ"
-    },
-    {
-     "id": "8OSoy04m0jQ",
-     "titulo": "🔴AO VIVO: BATE PRONTO PARANÁ 30/11/2026 CORITIBA EMPATA COM O FLAMENGO; MIRASSOL BATE O ATHLETICO",
-     "canal": "Jovem Pan News Paraná",
-     "views": 7553,
-     "likes": 310,
-     "comentarios": 4,
-     "publicado": "2026-11-30T17:21:42Z",
-     "duracao_s": 7086,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=8OSoy04m0jQ"
-    },
-    {
-     "id": "b8TdDHU0Bow",
-     "titulo": "Campeonato Brasileiro 2026 | Coritiba 2x2 Flamengo | Vlog 184",
-     "canal": "Eric Barceleiro | Pelo Manto",
-     "views": 6121,
-     "likes": 192,
+     "views": 30149,
+     "likes": 495,
      "comentarios": 29,
-     "publicado": "2026-11-30T21:29:47Z",
-     "duracao_s": 2628,
+     "publicado": "2026-12-02T16:46:37Z",
+     "duracao_s": 1064,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=b8TdDHU0Bow"
-    }
-   ],
-   "consulta": "Flamengo Coritiba",
-   "n_videos": 22,
-   "mais_de": true,
-   "views": 962710,
-   "top": [
-    {
-     "titulo": "NEYMAR 500 GOLS, FLAMENGO JÁ CAMPEÃO, CORITIBA 2x2 FLAMENGO!⚽️🏆 BRASILEIRÃO",
-     "canal": "Bola Cabe Gol",
-     "views": 416389,
-     "url": "https://www.youtube.com/watch?v=8jRm8TEGgRY",
-     "publicado": "2026-11-30T21:36:49Z",
-     "do_canal": false
+     "url": "https://www.youtube.com/watch?v=XlmArGQg6xw"
     },
     {
-     "titulo": "BILIONÁRIOS QUEREM INJETAR DINHEIRO no FLAMENGO! FESTA MARCADA no MARACANÃ! CORITIBA 2X2 FLAMENGO",
-     "canal": "MEU MENGÃO REACT",
-     "views": 88963,
-     "url": "https://www.youtube.com/watch?v=063EJri043I",
-     "publicado": "2026-11-30T08:24:25Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "CORITIBA X FLAMENGO | #brasileirão #seriea | 🛑 #AOVIVO (29.11)",
-     "canal": "Banda B",
-     "views": 81867,
-     "url": "https://www.youtube.com/watch?v=fKLusQ9owUI",
-     "publicado": "2026-11-30T09:52:58Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo jorginho antidoping positivo": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "92Eqq9iYsKQ",
-     "titulo": "BOMBA! CONMEBOL CONFIRMA JOGADOR DO FLAMENGO USANDO SUBSTÂNCIA ILÍCITA FLAGRADO NA LIBERTADORES ",
-     "canal": "Nação Clubista",
-     "views": 97282,
-     "likes": 1811,
-     "comentarios": 184,
-     "publicado": "2026-12-02T00:04:07Z",
-     "duracao_s": 504,
+     "id": "lC9VvHBihm8",
+     "titulo": "✍🏼 FECHADO ✅ FLAMENGO TERÁ NOVA ESTRUTURA NO FUTEBOL!🚨 REUNIÃO PARA SAÍDA DE BOTO E JARDIM 😱",
+     "canal": "Resenha Rubro-Negra",
+     "views": 28508,
+     "likes": 3264,
+     "comentarios": 59,
+     "publicado": "2026-12-01T15:30:08Z",
+     "duracao_s": 1386,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=92Eqq9iYsKQ"
+     "url": "https://www.youtube.com/watch?v=lC9VvHBihm8"
     },
     {
-     "id": "_FM1XkIut50",
-     "titulo": "URGENTE! JORGINHO REALMENTE TESTOU POSITIVO NO ANTI-DOPING E PODE PEGAR ATÉ 2 ANOS DE PUNIÇÃO!",
-     "canal": "Paparazzo Rubro-Negro",
-     "views": 32964,
-     "likes": 1462,
-     "comentarios": 62,
-     "publicado": "2026-12-01T23:16:31Z",
-     "duracao_s": 1436,
+     "id": "VSs_0cxweb8",
+     "titulo": "🚨💣 REVIRAVOLTA NO FLAMENGO! SÉRGIO CONCEIÇÃO, JARDIM E RANKING INTERNACIONAL! 🔴⚫",
+     "canal": "Resenha Rubro-Negra",
+     "views": 22122,
+     "likes": 2735,
+     "comentarios": 63,
+     "publicado": "2026-12-02T15:30:11Z",
+     "duracao_s": 1910,
      "live": true,
-     "url": "https://www.youtube.com/watch?v=_FM1XkIut50"
+     "url": "https://www.youtube.com/watch?v=VSs_0cxweb8"
     },
     {
-     "id": "OWQKj18qKEg",
-     "titulo": "JORGINHO DO FLAMENGO FOI PEGO NO ANTIDOPING",
-     "canal": "Lance!",
-     "views": 2228,
-     "likes": 44,
-     "comentarios": 12,
-     "publicado": "2026-12-01T23:41:21Z",
-     "duracao_s": 56,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=OWQKj18qKEg"
-    },
-    {
-     "id": "UmTgANCbAdc",
-     "titulo": "🚨🚨JORGINHO CAIU NO DOPING!!",
-     "canal": "Felipe Bernardes - Futebol",
-     "views": 2201,
-     "likes": 64,
-     "comentarios": 3,
-     "publicado": "2026-12-01T22:17:02Z",
-     "duracao_s": 20,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=UmTgANCbAdc"
-    },
-    {
-     "id": "RZmlvx7EWfk",
-     "titulo": "BOMBA! CONMEBOL CONFIRMA JOGADOR DO FLAMENGO USANDO SUBSTÂNCIA ILÍCITA FLAGRADO NA LIBERTADORES",
-     "canal": "ARENA FUTEBOL ",
-     "views": 2065,
-     "likes": 36,
-     "comentarios": 3,
-     "publicado": "2026-12-02T01:36:13Z",
-     "duracao_s": 504,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=RZmlvx7EWfk"
-    },
-    {
-     "id": "vQ56Z90wwQE",
-     "titulo": "Jorginho do Flamengo testou positivo no doping e na contraprova",
-     "canal": "FLAMENGUISTA ORIGINAL ",
-     "views": 1942,
-     "likes": 27,
-     "comentarios": 5,
-     "publicado": "2026-12-02T01:58:34Z",
-     "duracao_s": 20,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=vQ56Z90wwQE"
-    },
-    {
-     "id": "WYa5FfHTw1k",
-     "titulo": "JORGINHO NO ANTIDOPING",
-     "canal": "FUTEBOLEMFOCOBRASIlL",
-     "views": 1515,
-     "likes": 34,
+     "id": "AbS9dMqOKmU",
+     "titulo": "JOSÉ BOTO FORA DO FLAMENGO | BAP BUSCA NOME IDEAL PARA O LUGAR DE LEONARDO JARDIM |",
+     "canal": "Luiz Antonio Rubro Negro",
+     "views": 21596,
+     "likes": 1238,
      "comentarios": 0,
-     "publicado": "2026-12-01T23:53:33Z",
-     "duracao_s": 25,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=WYa5FfHTw1k"
+     "publicado": "2026-12-01T18:37:44Z",
+     "duracao_s": 8859,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=AbS9dMqOKmU"
     },
     {
-     "id": "2JEpwpJmF9c",
-     "titulo": "Jorginho testou positivo no antidoping antes do jogo contra o Estudiantes #shorts #flamengo #pilhado",
-     "canal": "Giroflex da Bola",
-     "views": 1355,
-     "likes": 41,
+     "id": "i6CbIzNcCic",
+     "titulo": "URGENTE! JORGINHO DO FLAMENGO É FLAGRADO EM ANTIDOPING E CONMEBOL MARCA JULGAMENTO!",
+     "canal": "Fut React Oficial",
+     "views": 21206,
+     "likes": 626,
+     "comentarios": 48,
+     "publicado": "2026-12-02T02:20:59Z",
+     "duracao_s": 1387,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i6CbIzNcCic"
+    },
+    {
+     "id": "UjA1YWa3kms",
+     "titulo": "🚨🔥 BOMBA NO FLAMENGO! JOSÉ BOTO NA EUROPA, LINO ABRE O JOGO E NOVO TÉCNICO SURGE! 🔴⚫",
+     "canal": "Fla Nação VVP / Flamengo",
+     "views": 20454,
+     "likes": 2427,
+     "comentarios": 63,
+     "publicado": "2026-12-02T20:15:07Z",
+     "duracao_s": 1276,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=UjA1YWa3kms"
+    },
+    {
+     "id": "ENPOL4BDbYg",
+     "titulo": "Urgente! Leonardo Jardim e José Boto estão fora do Flamengo! Sérgio Conceição vem aí?",
+     "canal": "Bernardo Ramos",
+     "views": 19946,
+     "likes": 1377,
+     "comentarios": 92,
+     "publicado": "2026-12-01T16:26:16Z",
+     "duracao_s": 496,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ENPOL4BDbYg"
+    },
+    {
+     "id": "mO1jImv78XI",
+     "titulo": "ÚLTIMO TREINO DO FLAMENGO NO ANO DE 2026! LEONARDO JARDIM E JOSÉ BOTO DE SAÍDA! MENGÃO X CHAPE",
+     "canal": "Flazoeiro TV",
+     "views": 18142,
+     "likes": 814,
+     "comentarios": 3,
+     "publicado": "2026-12-01T22:36:18Z",
+     "duracao_s": 9437,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=mO1jImv78XI"
+    },
+    {
+     "id": "znrrgXgd0gc",
+     "titulo": "BOMBA! BAP REÚNE O ELENCO E MANDA RECADO: \"ESSE NOVO FLAMENGO DE 2027 VAI GANHAR TUDO\"",
+     "canal": "Portal do FLA OFC",
+     "views": 17907,
+     "likes": 214,
      "comentarios": 7,
-     "publicado": "2026-12-01T23:12:28Z",
-     "duracao_s": 48,
+     "publicado": "2026-12-01T23:11:36Z",
+     "duracao_s": 524,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=2JEpwpJmF9c"
+     "url": "https://www.youtube.com/watch?v=znrrgXgd0gc"
     },
     {
-     "id": "fckopN3eJNU",
-     "titulo": "Jorginho pode ficar 4 ANOS fora do futebol!",
-     "canal": "Giro do Futebol",
-     "views": 1331,
-     "likes": 48,
-     "comentarios": 1,
-     "publicado": "2026-12-02T00:15:15Z",
-     "duracao_s": 63,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=fckopN3eJNU"
-    },
-    {
-     "id": "66hKcv_lqd4",
-     "titulo": "JORGINHO CAI NO DOPING!🚨 #flamengo #futebol #shorts",
-     "canal": "UrubusantistaCRF",
-     "views": 1206,
-     "likes": null,
-     "comentarios": 4,
-     "publicado": "2026-12-02T03:45:44Z",
-     "duracao_s": 82,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=66hKcv_lqd4"
-    },
-    {
-     "id": "hRqwRXGOcOM",
-     "titulo": "🚨 Jorginho foi pego no antidoping #flamengo #jorginho #futebol",
-     "canal": "On News Futebol",
-     "views": 1186,
-     "likes": null,
-     "comentarios": 0,
-     "publicado": "2026-12-02T03:38:32Z",
-     "duracao_s": 58,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=hRqwRXGOcOM"
-    },
-    {
-     "id": "eU98eqg3t-w",
-     "titulo": "BOMBA NO FLAMENGO! JORGINHO É PEGO NO EXAME ANTIDOPING E SERÁ JULGADO! 😱🚨",
-     "canal": "FutPoint FC ",
-     "views": 1172,
-     "likes": 24,
-     "comentarios": 0,
-     "publicado": "2026-12-02T02:48:41Z",
-     "duracao_s": 35,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=eU98eqg3t-w"
-    },
-    {
-     "id": "gESl1F-EpeI",
-     "titulo": "o volante Jorginho, do Flamengo, testou positivo noexame antidoping. O resultado adverso foi reve 1",
-     "canal": "um torcedor do Palmeiras autista.",
-     "views": 1099,
-     "likes": 33,
-     "comentarios": 0,
-     "publicado": "2026-12-02T00:29:50Z",
-     "duracao_s": 72,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=gESl1F-EpeI"
-    },
-    {
-     "id": "wtcoJLAr8hw",
-     "titulo": "🚨 JORGINHO PODE FICAR FORA DO FLAMENGO POR CAUSA DE UM CASO DE DOPING?",
-     "canal": "Apita Essa!",
-     "views": 1096,
-     "likes": 18,
-     "comentarios": 2,
-     "publicado": "2026-12-01T23:43:57Z",
-     "duracao_s": 41,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=wtcoJLAr8hw"
-    },
-    {
-     "id": "L20yAWQ489w",
-     "titulo": "BOMBA NO FLAMENGO! JORGINHO PODE PEGAR ATÉ 4 ANOS DE SUSPENSÃO POR DOPING!",
-     "canal": "CRF-Raiz1895",
-     "views": 1091,
-     "likes": null,
-     "comentarios": 1,
-     "publicado": "2026-12-01T23:30:08Z",
-     "duracao_s": 58,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=L20yAWQ489w"
-    },
-    {
-     "id": "shJ16YRQQu0",
-     "titulo": "😱BOMBA! CONMEBOL CONFIRMA! \"FLAMENGUISTA É PEGO USANDO DROGA\" \"BANIDO DO FUTEBOL!\" - FLA NA LIBERTA",
-     "canal": "Manual dos Fatos",
-     "views": 1081,
-     "likes": 27,
-     "comentarios": 4,
-     "publicado": "2026-12-02T00:32:42Z",
-     "duracao_s": 497,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=shJ16YRQQu0"
-    },
-    {
-     "id": "d59QWhPjXks",
-     "titulo": "Jorginho cai no antidoping e pode pegar até 4 anos de gancho",
-     "canal": "OPINA MENGÂO",
-     "views": 1064,
-     "likes": 23,
-     "comentarios": 2,
-     "publicado": "2026-12-02T01:50:20Z",
-     "duracao_s": 68,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=d59QWhPjXks"
-    },
-    {
-     "id": "s9WO3nrOJPU",
-     "titulo": "🚨 Jorginho pode pegar 4 anos de suspensão do futebol",
-     "canal": "FlamenGOL",
-     "views": 995,
-     "likes": 19,
-     "comentarios": 0,
-     "publicado": "2026-12-01T22:41:47Z",
-     "duracao_s": 67,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=s9WO3nrOJPU"
-    },
-    {
-     "id": "uyzpSy0axck",
-     "titulo": "🚨 Urgente, Jorginho foi pego.",
-     "canal": "Peu Corneta",
-     "views": 993,
-     "likes": 29,
-     "comentarios": 0,
-     "publicado": "2026-12-02T00:00:32Z",
-     "duracao_s": 54,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uyzpSy0axck"
-    },
-    {
-     "id": "OzkO9KaOIe4",
-     "titulo": "Jorginho em apuros? Dizem que testou positivo no antidoping! Será o fim no Flamengo? Comenta, Nação!",
-     "canal": "alexsouza09 ",
-     "views": 876,
-     "likes": 25,
-     "comentarios": 1,
-     "publicado": "2026-12-01T23:51:23Z",
-     "duracao_s": 72,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=OzkO9KaOIe4"
-    },
-    {
-     "id": "84pNQ7gQKEw",
-     "titulo": "Flamengo: Jorginho testa positivo em antidoping, diz o ge #Shorts",
-     "canal": "Minuto Flamengo",
-     "views": 335,
-     "likes": 8,
-     "comentarios": 1,
-     "publicado": "2026-12-02T03:08:16Z",
-     "duracao_s": 59,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=84pNQ7gQKEw"
-    },
-    {
-     "id": "FjvPpxf17gc",
-     "titulo": "🚨 JORGINHO TESTA POSITIVO NO ANTIDOPING! POR QUE A NOTÍCIA SÓ SAIU AGORA?",
-     "canal": "Seu madruga do verdão",
-     "views": 205,
-     "likes": 2,
-     "comentarios": 0,
-     "publicado": "2026-12-01T23:45:24Z",
-     "duracao_s": 2780,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=FjvPpxf17gc"
-    },
-    {
-     "id": "RGJfyD7KaOQ",
-     "titulo": "🚨 BOMBA NO FLAMENGO! ADEUS JARDIM E BOTO? JORGINHO CAI NO ANTIDOPING E PODE PEGAR 2 ANOS!",
-     "canal": "MENGÃO FLA REACT NOTICIAS 24HORAS",
-     "views": 80,
-     "likes": 3,
-     "comentarios": 1,
-     "publicado": "2026-12-02T03:11:38Z",
-     "duracao_s": 1166,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=RGJfyD7KaOQ"
-    },
-    {
-     "id": "8iCbcA5Sf7g",
-     "titulo": "🚨 URGENTE! JORGINHO TESTA POSITIVO EM ANTIDOPING,FIM DA LINHA NO FLAMENGO,JARDIM E BOTO FORA.",
-     "canal": "MARCELO FLA ",
-     "views": 15,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-02T02:02:28Z",
+     "id": "_3wfP0WADHM",
+     "titulo": "CONFIRMADA A BOMBA! JARDIM E BOTO FORA DO FLA | JOGADORES FORAM COMUNICADOS!",
+     "canal": "Gustavo Henrique Dando Choque",
+     "views": 15667,
+     "likes": 1148,
+     "comentarios": 67,
+     "publicado": "2026-12-01T14:23:24Z",
      "duracao_s": 659,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=8iCbcA5Sf7g"
+     "url": "https://www.youtube.com/watch?v=_3wfP0WADHM"
     },
     {
-     "id": "SSCPkCMONY8",
-     "titulo": "BOMBA NO FLAMENGO! JORGINHO PEGO NO ANTIDOPING E LEONARDO JARDIM DE SAÍDA!",
-     "canal": "[CANAL DO JAMPA]",
-     "views": 9,
-     "likes": 1,
-     "comentarios": 2,
-     "publicado": "2026-12-02T02:30:12Z",
-     "duracao_s": 513,
+     "id": "39BNoIBvHok",
+     "titulo": "FLAMENGO JÁ CONTACTOU O NOVO TREINADOR! SAÍDA DE JARDIM E BOTO ANUNCIADA! DEPARTAMENTO DE FUTEBOL!",
+     "canal": "FLAZOEIRO",
+     "views": 14923,
+     "likes": 4081,
+     "comentarios": 174,
+     "publicado": "2026-12-03T10:54:31Z",
+     "duracao_s": 687,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=SSCPkCMONY8"
-    }
-   ],
-   "consulta": "Flamengo Jorginho antidoping positivo",
-   "n_videos": 25,
-   "mais_de": true,
-   "views": 155386,
-   "top": [
-    {
-     "titulo": "BOMBA! CONMEBOL CONFIRMA JOGADOR DO FLAMENGO USANDO SUBSTÂNCIA ILÍCITA FLAGRADO NA LIBERTADORES ",
-     "canal": "Nação Clubista",
-     "views": 97282,
-     "url": "https://www.youtube.com/watch?v=92Eqq9iYsKQ",
-     "publicado": "2026-12-02T00:04:07Z",
-     "do_canal": false
+     "url": "https://www.youtube.com/watch?v=39BNoIBvHok"
     },
     {
-     "titulo": "URGENTE! JORGINHO REALMENTE TESTOU POSITIVO NO ANTI-DOPING E PODE PEGAR ATÉ 2 ANOS DE PUNIÇÃO!",
-     "canal": "Paparazzo Rubro-Negro",
-     "views": 32964,
-     "url": "https://www.youtube.com/watch?v=_FM1XkIut50",
-     "publicado": "2026-12-01T23:16:31Z",
-     "do_canal": false
+     "id": "urAGnOulIfg",
+     "titulo": "FLAMENGO SEGUE + VALIOSO Q PALMEIRAS! JARDIM E BOTO FIM D ERA! JORGINHO VERDADE! BAP FALA COM ELENCO",
+     "canal": "Deixa o Palmeirense Falar",
+     "views": 13355,
+     "likes": 644,
+     "comentarios": 26,
+     "publicado": "2026-12-02T01:22:53Z",
+     "duracao_s": 1626,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=urAGnOulIfg"
     },
     {
-     "titulo": "JORGINHO DO FLAMENGO FOI PEGO NO ANTIDOPING",
-     "canal": "Lance!",
-     "views": 2228,
-     "url": "https://www.youtube.com/watch?v=OWQKj18qKEg",
-     "publicado": "2026-12-01T23:41:21Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "sao paulo escalacoes provaveis": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
+     "id": "a6t2StBfAzw",
+     "titulo": "OLHA O QUE BAP FALOU NO ADEUS DE LEONARDO JARDIM E JOSÉ BOTO",
+     "canal": "Marcos FLA React",
+     "views": 12202,
+     "likes": 2312,
+     "comentarios": 139,
+     "publicado": "2026-12-03T05:01:19Z",
+     "duracao_s": 910,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=a6t2StBfAzw"
+    },
     {
-     "id": "bC9ItMUszv0",
-     "titulo": "SÃO PAULO: PRÉ-JOGO, DESPEDIDAS E O FUTURO DO TRICOLOR!",
-     "canal": "Futebol é bom e eu gosto! FEBEG  - Jeff Nogueira",
-     "views": 2736,
-     "likes": 58,
-     "comentarios": 0,
-     "publicado": "2026-12-01T22:52:23Z",
-     "duracao_s": 5810,
+     "id": "Mwxdlnt2lLI",
+     "titulo": "🔴 AO VIVO: ÚLTIMA COLETIVA DE LEONARDO JARDIM E JOSÉ BOTO! CORITIBA X FLAMENGO | PÓS-JOGO COM IMAGEM",
+     "canal": "Mauro Sant Anna",
+     "views": 11623,
+     "likes": 847,
+     "comentarios": 9,
+     "publicado": "2026-12-03T03:41:19Z",
+     "duracao_s": 2046,
      "live": true,
-     "url": "https://www.youtube.com/watch?v=bC9ItMUszv0"
+     "url": "https://www.youtube.com/watch?v=Mwxdlnt2lLI"
+    },
+    {
+     "id": "MEgf19PeEVw",
+     "titulo": "MAIS UM SAINDO DO FLAMENGO! FESTA DE ARROMBA! BAP SE REUNE COM ELENCO E REVELA OS BASTIDORES! E+",
+     "canal": "Mister Mengão",
+     "views": 11331,
+     "likes": 803,
+     "comentarios": 53,
+     "publicado": "2026-12-01T19:00:17Z",
+     "duracao_s": 899,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=MEgf19PeEVw"
+    },
+    {
+     "id": "h9gzV5Tofk4",
+     "titulo": "COLETIVA de DESPEDIDA do TÉCNICO LEONARDO JARDIM e JOSÉ BOTO do FLAMENGO ! \"ESTOU SAINDO HOJE\"",
+     "canal": "MEU MENGÃO REACT",
+     "views": 9640,
+     "likes": 257,
+     "comentarios": 3,
+     "publicado": "2026-12-03T03:53:44Z",
+     "duracao_s": 625,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=h9gzV5Tofk4"
     }
    ],
-   "consulta": "São Paulo escalações prováveis",
-   "n_videos": 1,
-   "mais_de": false,
-   "views": 2736,
+   "consulta": "Flamengo Leonardo Jardim José",
+   "n_videos": 24,
+   "mais_de": true,
+   "views": 893318,
    "top": [
     {
-     "titulo": "SÃO PAULO: PRÉ-JOGO, DESPEDIDAS E O FUTURO DO TRICOLOR!",
-     "canal": "Futebol é bom e eu gosto! FEBEG  - Jeff Nogueira",
-     "views": 2736,
-     "url": "https://www.youtube.com/watch?v=bC9ItMUszv0",
-     "publicado": "2026-12-01T22:52:23Z",
+     "titulo": "ACABOU A NOVELA! BAP DECIDE PERFIL DE NOVO TÉCNICO DO FLAMENGO E LEONARDO JARDIM VAI EMBORA! REUNIÃO",
+     "canal": "FLAZOEIRO",
+     "views": 222672,
+     "url": "https://www.youtube.com/watch?v=OlDz6vaI9oY",
+     "publicado": "2026-12-01T19:58:26Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "UNITED QUER RICHARLISON! l DINIZ NO FLAMENGO? l VIVEROS POR R$ 163 MILHÕES!",
+     "canal": "Tode",
+     "views": 117235,
+     "url": "https://www.youtube.com/watch?v=lyjEDcUP0gw",
+     "publicado": "2026-12-01T15:00:20Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "LEONARDO JARDIM NÃO FICA NO FLAMENGO! E QUEM SERÁ O SUBSTITUTO?",
+     "canal": "Marcos FLA React",
+     "views": 63359,
+     "url": "https://www.youtube.com/watch?v=ABt8no6N3uM",
+     "publicado": "2026-12-01T22:41:54Z",
      "do_canal": false
     }
    ]
   }
  },
- "palmeiras pensando coritiba": {
-  "dia": "2026-12-02",
+ "palmeiras coritiba empate": {
+  "dia": "2026-12-03",
   "resultado": {
    "amostra": [
     {
-     "id": "5caYnbaMb5E",
-     "titulo": "Palmeiras: Palmeiras x Coritiba: veja onde assistir e as prováveis escalações Diário do…",
-     "canal": "Palmeiras ultimas noticias torcedor",
-     "views": 2617,
-     "likes": 56,
+     "id": "BRDhkvtuT9I",
+     "titulo": "Empate com Flamengo! Coxa evolui com Guila,  Josué na mira de 3 clubes, Mercado esquenta e mais!",
+     "canal": "PROGRAMA FORÇA COXA",
+     "views": 3137,
+     "likes": 173,
      "comentarios": 0,
-     "publicado": "2026-12-01T18:00:21Z",
-     "duracao_s": 42,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=5caYnbaMb5E"
-    }
-   ],
-   "consulta": "Palmeiras Pensando Coritiba",
-   "n_videos": 1,
-   "mais_de": false,
-   "views": 2617,
-   "top": [
-    {
-     "titulo": "Palmeiras: Palmeiras x Coritiba: veja onde assistir e as prováveis escalações Diário do…",
-     "canal": "Palmeiras ultimas noticias torcedor",
-     "views": 2617,
-     "url": "https://www.youtube.com/watch?v=5caYnbaMb5E",
-     "publicado": "2026-12-01T18:00:21Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo dyogo alves chapecoense": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "wPPLLxmOerg",
-     "titulo": "Dyogo Alves, SOBREVIVENTE do Ninho, vai jogar para ser campeão",
-     "canal": "Diário Rubro-Negro",
-     "views": 972,
-     "likes": 22,
-     "comentarios": 0,
-     "publicado": "2026-12-02T01:03:25Z",
-     "duracao_s": 44,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=wPPLLxmOerg"
+     "publicado": "2026-12-01T13:02:17Z",
+     "duracao_s": 5045,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=BRDhkvtuT9I"
     },
     {
-     "id": "zi3SVEWxNEY",
-     "titulo": "O Flamengo mapeia o mercado após o jogo contra a Chapecoense",
-     "canal": "PipiraShow",
-     "views": 903,
-     "likes": 24,
-     "comentarios": 2,
-     "publicado": "2026-12-01T20:49:47Z",
-     "duracao_s": 56,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=zi3SVEWxNEY"
-    },
-    {
-     "id": "RLUuDr2SY2I",
-     "titulo": "Apresentadora fala de chance do Diogo Alves contra a Chape #futebol #flamengo",
-     "canal": "Novelinha do Flamengo",
-     "views": 222,
-     "likes": 6,
+     "id": "AmM_FK8tjzk",
+     "titulo": "GOL DO PALMEIRAS! ANDREAS PEREIRA MARCA DE PÊNALTI E EMPATA A PARTIDA CONTRA O CORITIBA",
+     "canal": "UOL Esporte",
+     "views": 2768,
+     "likes": 16,
      "comentarios": 0,
-     "publicado": "2026-12-01T13:00:38Z",
-     "duracao_s": 24,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=RLUuDr2SY2I"
-    },
-    {
-     "id": "FDX3u6ct6N0",
-     "titulo": "Flamengo encaminha despedida de Dyogo Alves após decisão de Leonardo Jardim",
-     "canal": "Radar Flamengo",
-     "views": 130,
-     "likes": 3,
-     "comentarios": 0,
-     "publicado": "2026-12-01T17:50:36Z",
-     "duracao_s": 404,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=FDX3u6ct6N0"
-    },
-    {
-     "id": "a_Gbtu1h0Rk",
-     "titulo": "Jardim prevê dar oportunidade a Dyogo contra a Chapecoense | Netfla News",
-     "canal": "Netfla",
-     "views": 110,
-     "likes": 4,
-     "comentarios": 0,
-     "publicado": "2026-12-01T12:00:33Z",
-     "duracao_s": 53,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=a_Gbtu1h0Rk"
-    },
-    {
-     "id": "rSAsRcuaPPo",
-     "titulo": "Flamengo surpreende ao preparar oportunidade especial para Dyogo Alves contra a Chape.",
-     "canal": "Radar Flamengo",
-     "views": 85,
-     "likes": 1,
-     "comentarios": 1,
-     "publicado": "2026-12-01T17:06:27Z",
-     "duracao_s": 400,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=rSAsRcuaPPo"
-    },
-    {
-     "id": "wM6MeIbuLng",
-     "titulo": "Dyogo Alves vai jogar? O único do Flamengo que ainda não é campeão",
-     "canal": "Flamengo Explicado",
-     "views": 55,
-     "likes": 1,
-     "comentarios": 0,
-     "publicado": "2026-12-01T16:19:42Z",
-     "duracao_s": 580,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=wM6MeIbuLng"
-    },
-    {
-     "id": "aajLSzKYC_s",
-     "titulo": "O único do Flamengo que ainda não é campeão: Dyogo Alves vai jogar? #Shorts",
-     "canal": "Flamengo Explicado",
-     "views": 33,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-01T16:24:20Z",
-     "duracao_s": 42,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=aajLSzKYC_s"
-    },
-    {
-     "id": "c69mCK28tgA",
-     "titulo": "Flamengo x Chapecoense: provável escalação e transmissão | Flamengo 247",
-     "canal": "Flamengo 247 - Notícias sobre o Mengão",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-02T06:04:40Z",
-     "duracao_s": 83,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=c69mCK28tgA"
-    }
-   ],
-   "consulta": "Flamengo Dyogo Alves Chapecoense",
-   "n_videos": 9,
-   "mais_de": false,
-   "views": 2510,
-   "top": [
-    {
-     "titulo": "Dyogo Alves, SOBREVIVENTE do Ninho, vai jogar para ser campeão",
-     "canal": "Diário Rubro-Negro",
-     "views": 972,
-     "url": "https://www.youtube.com/watch?v=wPPLLxmOerg",
-     "publicado": "2026-12-02T01:03:25Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "O Flamengo mapeia o mercado após o jogo contra a Chapecoense",
-     "canal": "PipiraShow",
-     "views": 903,
-     "url": "https://www.youtube.com/watch?v=zi3SVEWxNEY",
-     "publicado": "2026-12-01T20:49:47Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Apresentadora fala de chance do Diogo Alves contra a Chape #futebol #flamengo",
-     "canal": "Novelinha do Flamengo",
-     "views": 222,
-     "url": "https://www.youtube.com/watch?v=RLUuDr2SY2I",
-     "publicado": "2026-12-01T13:00:38Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "sao paulo lucas ultimo relaciona": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "SpNIPiSXRto",
-     "titulo": "Filho de MIRANDA é relacionado pela 1ª vez no profissional do SPFC",
-     "canal": "Diário do Tricolor - São Paulo",
-     "views": 5,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-01T23:05:44Z",
-     "duracao_s": 46,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=SpNIPiSXRto"
-    }
-   ],
-   "consulta": "São Paulo Lucas último relaciona",
-   "n_videos": 1,
-   "mais_de": false,
-   "views": 5,
-   "top": [
-    {
-     "titulo": "Filho de MIRANDA é relacionado pela 1ª vez no profissional do SPFC",
-     "canal": "Diário do Tricolor - São Paulo",
-     "views": 5,
-     "url": "https://www.youtube.com/watch?v=SpNIPiSXRto",
-     "publicado": "2026-12-01T23:05:44Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "sao paulo enfrentar titulares": {
-  "dia": "2026-12-02",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "uN1lvtE8dBg",
-     "titulo": "Lucas Moura fora; São Paulo poupa seis titulares na última | São Paulo 247",
-     "canal": "São Paulo 247 - Noticias sobre o 6-3-3 Tricolor",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-01T21:48:02Z",
-     "duracao_s": 84,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uN1lvtE8dBg"
-    },
-    {
-     "id": "5SoB6o2W35o",
-     "titulo": "São Paulo viaja SEM SEIS titulares para encarar o Athletico",
-     "canal": "Diário do Tricolor - São Paulo",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-01T20:47:03Z",
+     "publicado": "2026-12-03T03:26:46Z",
      "duracao_s": 52,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=5SoB6o2W35o"
+     "url": "https://www.youtube.com/watch?v=AmM_FK8tjzk"
+    },
+    {
+     "id": "HBgxOpgIfKM",
+     "titulo": "Palmeiras sofre lei do ex mas empata no final contra o Coritiba",
+     "canal": "JOGOS DE HOJE NA TV ",
+     "views": 1757,
+     "likes": 15,
+     "comentarios": 0,
+     "publicado": "2026-12-03T10:29:38Z",
+     "duracao_s": 10,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HBgxOpgIfKM"
+    },
+    {
+     "id": "P5yjBqAVFTw",
+     "titulo": "Gol Andreas Pereira Palmeiras 1 Coritiba 1 #palmeiras",
+     "canal": "RAÇA VERDÃO",
+     "views": 1184,
+     "likes": 60,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:20:27Z",
+     "duracao_s": 38,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=P5yjBqAVFTw"
+    },
+    {
+     "id": "wY9pjULtGq8",
+     "titulo": "Pós-jogo: Palmeiras 1x1 Coritiba",
+     "canal": "Cristian Toledo",
+     "views": 1007,
+     "likes": 175,
+     "comentarios": 11,
+     "publicado": "2026-12-03T04:30:30Z",
+     "duracao_s": 240,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=wY9pjULtGq8"
+    },
+    {
+     "id": "tQXb7FQt1zo",
+     "titulo": "Pós-Jogo: Palmeiras 1x1 Coritiba | Verdão reserva empata e Coxa vai pra Sul-Americana! ⚽ #Shorts",
+     "canal": "Dimensão Esportiva",
+     "views": 359,
+     "likes": 7,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:12:13Z",
+     "duracao_s": 169,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=tQXb7FQt1zo"
+    },
+    {
+     "id": "oLVHzPI-ysk",
+     "titulo": "EMPATE NO ÚLTIMO LANCE! VERDÃO VICE COM 75 PONTOS E SEMANA DE FINAIS! | Notícias do Palmeiras",
+     "canal": "Mundo em Vídeo",
+     "views": 350,
+     "likes": 7,
+     "comentarios": 0,
+     "publicado": "2026-12-03T08:20:50Z",
+     "duracao_s": 61,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=oLVHzPI-ysk"
+    },
+    {
+     "id": "0FjjyLO-vGY",
+     "titulo": "😱 ÚLTIMA RODADA: PALMEIRAS 1x1 CORITIBA! QUEM CAIU? OS 4 REBAIXADOS!",
+     "canal": "Loira Palestrina",
+     "views": 333,
+     "likes": 94,
+     "comentarios": 5,
+     "publicado": "2026-12-03T07:25:24Z",
+     "duracao_s": 1366,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=0FjjyLO-vGY"
+    },
+    {
+     "id": "O7MEjqbrtEk",
+     "titulo": "PALMEIRAS FECHA BRASILEIRÃO COM EMPATE E MUDA FOCO PARA COPA DO BRASIL E INTERCONTINENTAL",
+     "canal": "BandNews FM Esportes",
+     "views": 203,
+     "likes": 14,
+     "comentarios": 0,
+     "publicado": "2026-12-03T09:25:39Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=O7MEjqbrtEk"
+    },
+    {
+     "id": "XklvvadHV0o",
+     "titulo": "TUDO IGUAL EM SP! 🔥 Confira os gols do empate entre Palmeiras e Coritiba pelo Brasileirão 🟢⚪⚽",
+     "canal": "Lance!",
+     "views": 197,
+     "likes": 9,
+     "comentarios": 0,
+     "publicado": "2026-12-03T05:56:28Z",
+     "duracao_s": 35,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=XklvvadHV0o"
+    },
+    {
+     "id": "BVAmmNXmEuw",
+     "titulo": "#VLOG - PALMEIRAS 1x1 CORITIBA - EMPATE PRA COMEMORAR O TETRA!!!",
+     "canal": "Turma dos Passa Pano ",
+     "views": 82,
+     "likes": 3,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:01:29Z",
+     "duracao_s": 715,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=BVAmmNXmEuw"
+    },
+    {
+     "id": "auaGKIuuCFQ",
+     "titulo": "PALMEIRAS BUSCA O EMPATE NOS ACRÉSCIMOS CONTRA O CORITIBA NO ENCERRAMENTO DO BRASILEIRÃO!",
+     "canal": "Voz do Esporte",
+     "views": 78,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:49:46Z",
+     "duracao_s": 100,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=auaGKIuuCFQ"
+    },
+    {
+     "id": "0Yn9QOnpPn0",
+     "titulo": "Empate no fim! Palmeiras vai comprar o Fabiano e a final contra o Grêmio vem aí",
+     "canal": "porcocorreio",
+     "views": 68,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-03T11:11:05Z",
+     "duracao_s": 58,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=0Yn9QOnpPn0"
+    },
+    {
+     "id": "3_145ug0GyE",
+     "titulo": "🏆 PALMEIRAS 1x1 CORITIBA | MELHORES MOMENTOS | 38ª RODADA DO BRASILEIRÃO 2026",
+     "canal": "KE TV Sports Oficial ",
+     "views": 19,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-03T07:14:39Z",
+     "duracao_s": 242,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=3_145ug0GyE"
+    },
+    {
+     "id": "H6sIWfNLf70",
+     "titulo": "CORITIBA CEDE EMPATE AO PALMEIRAS NOS ACRÉSCIMOS. MAS ESTÁ GARANTIDO NA SUL-AMERICANA 2027.",
+     "canal": "Rádio Cultura de Curitiba",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-03T10:22:17Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=H6sIWfNLf70"
     }
    ],
-   "consulta": "São Paulo enfrentar titulares",
-   "n_videos": 2,
+   "consulta": "Palmeiras Coritiba empate",
+   "n_videos": 15,
    "mais_de": false,
-   "views": 0,
+   "views": 11542,
    "top": [
     {
-     "titulo": "Lucas Moura fora; São Paulo poupa seis titulares na última | São Paulo 247",
-     "canal": "São Paulo 247 - Noticias sobre o 6-3-3 Tricolor",
-     "views": 0,
-     "url": "https://www.youtube.com/watch?v=uN1lvtE8dBg",
-     "publicado": "2026-12-01T21:48:02Z",
+     "titulo": "Empate com Flamengo! Coxa evolui com Guila,  Josué na mira de 3 clubes, Mercado esquenta e mais!",
+     "canal": "PROGRAMA FORÇA COXA",
+     "views": 3137,
+     "url": "https://www.youtube.com/watch?v=BRDhkvtuT9I",
+     "publicado": "2026-12-01T13:02:17Z",
      "do_canal": false
     },
     {
-     "titulo": "São Paulo viaja SEM SEIS titulares para encarar o Athletico",
-     "canal": "Diário do Tricolor - São Paulo",
-     "views": 0,
-     "url": "https://www.youtube.com/watch?v=5SoB6o2W35o",
-     "publicado": "2026-12-01T20:47:03Z",
+     "titulo": "GOL DO PALMEIRAS! ANDREAS PEREIRA MARCA DE PÊNALTI E EMPATA A PARTIDA CONTRA O CORITIBA",
+     "canal": "UOL Esporte",
+     "views": 2768,
+     "url": "https://www.youtube.com/watch?v=AmM_FK8tjzk",
+     "publicado": "2026-12-03T03:26:46Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Palmeiras sofre lei do ex mas empata no final contra o Coritiba",
+     "canal": "JOGOS DE HOJE NA TV ",
+     "views": 1757,
+     "url": "https://www.youtube.com/watch?v=HBgxOpgIfKM",
+     "publicado": "2026-12-03T10:29:38Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras coritiba titulares empata": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [],
+   "consulta": "Palmeiras Coritiba titulares empata",
+   "n_videos": 0,
+   "mais_de": false,
+   "views": 0,
+   "top": []
+  }
+ },
+ "flamengo chapecoense  ultima escalado": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "5m8ix3JDrRU",
+     "titulo": "FLAMENGO ESTÁ ESCALADO! JORGINHO PODE SER PUNIDO ! SAÍDA de LEONARDO JARDIM! FLAMENGO X CHAPECOENSE",
+     "canal": "MEU MENGÃO REACT",
+     "views": 38463,
+     "likes": 906,
+     "comentarios": 25,
+     "publicado": "2026-12-02T08:24:30Z",
+     "duracao_s": 1815,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5m8ix3JDrRU"
+    },
+    {
+     "id": "w8E_B7nAbso",
+     "titulo": "Flamengo escalado com os titulares para o jogo contra a Chapecoense #flamengo #chapecoense #vamosfla",
+     "canal": "DIÁRIO DO FLAMENGO",
+     "views": 12928,
+     "likes": 116,
+     "comentarios": 5,
+     "publicado": "2026-12-02T16:00:10Z",
+     "duracao_s": 29,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=w8E_B7nAbso"
+    },
+    {
+     "id": "JoupY17HRT8",
+     "titulo": "🚨⚫️🔴 MENGÃO escalado para atropelar a Chape!!! 😱 chapecoense x flamengo #flamengo #chapecoense",
+     "canal": "O Reacter Rubro Negro",
+     "views": 1455,
+     "likes": 29,
+     "comentarios": 0,
+     "publicado": "2026-12-02T22:10:04Z",
+     "duracao_s": 50,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=JoupY17HRT8"
+    },
+    {
+     "id": "30YXGMs3GP0",
+     "titulo": "Flamengo escalado contra a Chapecoense na noite da taça",
+     "canal": "Totalmente Mengão",
+     "views": 1157,
+     "likes": 15,
+     "comentarios": 0,
+     "publicado": "2026-12-03T00:03:14Z",
+     "duracao_s": 22,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=30YXGMs3GP0"
+    }
+   ],
+   "consulta": "Flamengo Chapecoense.⁣ ÚLTIMA ESCALADO",
+   "n_videos": 4,
+   "mais_de": false,
+   "views": 54003,
+   "top": [
+    {
+     "titulo": "FLAMENGO ESTÁ ESCALADO! JORGINHO PODE SER PUNIDO ! SAÍDA de LEONARDO JARDIM! FLAMENGO X CHAPECOENSE",
+     "canal": "MEU MENGÃO REACT",
+     "views": 38463,
+     "url": "https://www.youtube.com/watch?v=5m8ix3JDrRU",
+     "publicado": "2026-12-02T08:24:30Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Flamengo escalado com os titulares para o jogo contra a Chapecoense #flamengo #chapecoense #vamosfla",
+     "canal": "DIÁRIO DO FLAMENGO",
+     "views": 12928,
+     "url": "https://www.youtube.com/watch?v=w8E_B7nAbso",
+     "publicado": "2026-12-02T16:00:10Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🚨⚫️🔴 MENGÃO escalado para atropelar a Chape!!! 😱 chapecoense x flamengo #flamengo #chapecoense",
+     "canal": "O Reacter Rubro Negro",
+     "views": 1455,
+     "url": "https://www.youtube.com/watch?v=JoupY17HRT8",
+     "publicado": "2026-12-02T22:10:04Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "sao paulo melhores momentos": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "npt2aIDRC28",
+     "titulo": "🥅 TODOS OS GOLS DESTA QUARTA 02/12/2026 | GOLS DO BRASILEIRÃO, GOLS DE HOJE, GOLS DA RODADA COMPLETA",
+     "canal": "GOLS DO DIA",
+     "views": 105117,
+     "likes": 2399,
+     "comentarios": 45,
+     "publicado": "2026-12-03T02:52:23Z",
+     "duracao_s": 883,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=npt2aIDRC28"
+    },
+    {
+     "id": "V7IL0ZlxIk8",
+     "titulo": "🥅 TODOS OS GOLS DESTA QUARTA 02/12/2026 | GOLS DO BRASILEIRÃO, GOLS DE HOJE, GOLS DA RODADA COMPLETA",
+     "canal": "Futebol Planet",
+     "views": 89980,
+     "likes": 4463,
+     "comentarios": 40,
+     "publicado": "2026-12-03T03:21:13Z",
+     "duracao_s": 887,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=V7IL0ZlxIk8"
+    },
+    {
+     "id": "PpO82fK0axg",
+     "titulo": "LIVE PÓS-ATHLETICO-PR X SÃO PAULO",
+     "canal": "Arnaldo e Tironi",
+     "views": 75143,
+     "likes": 5119,
+     "comentarios": 176,
+     "publicado": "2026-12-03T04:35:24Z",
+     "duracao_s": 6572,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=PpO82fK0axg"
+    },
+    {
+     "id": "GkxyTb9GWPs",
+     "titulo": "MELHORES MOMENTOS: ATHLETICO-PR 1 X 1 SÃO PAULO | BRASILEIRÃO 2026 | 38ª RODADA",
+     "canal": "CazéTV",
+     "views": 46782,
+     "likes": 1264,
+     "comentarios": 50,
+     "publicado": "2026-12-03T03:02:54Z",
+     "duracao_s": 351,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=GkxyTb9GWPs"
+    },
+    {
+     "id": "x4p2C47Qmy8",
+     "titulo": "ATHLETICO-PR 1 X 1 SÃO PAULO | MELHORES MOMENTOS | 38ª RODADA | BRASILEIRÃO 2026 | ge.globo",
+     "canal": "ge tv",
+     "views": 16237,
+     "likes": 669,
+     "comentarios": 38,
+     "publicado": "2026-12-03T04:21:01Z",
+     "duracao_s": 324,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=x4p2C47Qmy8"
+    },
+    {
+     "id": "k_bxQc3Hs_4",
+     "titulo": "ATHLETICO-PR 1 X 1 SÃO PAULO | MELHORES MOMENTOS | BRASILEIRÃO 2026",
+     "canal": "UOL Esporte",
+     "views": 12025,
+     "likes": 95,
+     "comentarios": 6,
+     "publicado": "2026-12-03T02:53:37Z",
+     "duracao_s": 170,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=k_bxQc3Hs_4"
+    },
+    {
+     "id": "zmio4U5X9-w",
+     "titulo": "ATHLETICO-PR X SÃO PAULO AO VIVO COM IMAGEM - CAMPEONATO BRASILEIRO 2026 - ASSISTA AGORA!",
+     "canal": "Rodrigo Gamer 18",
+     "views": 8863,
+     "likes": 46,
+     "comentarios": 0,
+     "publicado": "2026-12-01T17:30:08Z",
+     "duracao_s": 575,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=zmio4U5X9-w"
+    },
+    {
+     "id": "TEJV6Y3q4U8",
+     "titulo": "ATHLETICO-PR 1 X 1 SÃO PAULO | MELHORES MOMENTOS DA 38ª RODADA DO BRASILEIRÃO",
+     "canal": "R7 ESPORTES",
+     "views": 6038,
+     "likes": 193,
+     "comentarios": null,
+     "publicado": "2026-12-03T05:12:23Z",
+     "duracao_s": 416,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=TEJV6Y3q4U8"
+    },
+    {
+     "id": "0pDJlK_Weqo",
+     "titulo": "FLAMENGO X SÃO PAULO |2ª RD|MELHORES MOMENTOS |BRASILEIRÃO 2024🔥 #flamengo",
+     "canal": "FlamengoOfc",
+     "views": 5864,
+     "likes": 200,
+     "comentarios": 2,
+     "publicado": "2026-12-02T22:00:07Z",
+     "duracao_s": 69,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=0pDJlK_Weqo"
+    },
+    {
+     "id": "w2Fhox7Z2J4",
+     "titulo": "ATHLETICO-PR X SÃO PAULO AO VIVO COM IMAGENS - CAMPEONATO BRASILEIRO 2026 - ASSISTA AGORA!",
+     "canal": "Rodrigo Gamer 18",
+     "views": 5688,
+     "likes": 25,
+     "comentarios": 0,
+     "publicado": "2026-12-02T18:00:09Z",
+     "duracao_s": 602,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=w2Fhox7Z2J4"
+    },
+    {
+     "id": "J8R3L-cUOQA",
+     "titulo": "MELHORES MOMENTOS #16 - SÃO PAULO",
+     "canal": "Clube dos Canalhas",
+     "views": 4717,
+     "likes": 127,
+     "comentarios": 2,
+     "publicado": "2026-12-02T22:00:07Z",
+     "duracao_s": 1084,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=J8R3L-cUOQA"
+    },
+    {
+     "id": "i_rpoHbBVQY",
+     "titulo": "CORINTHIANS 1 X 1 RED BULL BRAGANTINO | MELHORES MOMENTOS | 3ª RODADA | COPINHA F PETROBRAS 2026",
+     "canal": "Paulistão",
+     "views": 3486,
+     "likes": 106,
+     "comentarios": 1,
+     "publicado": "2026-12-01T20:45:02Z",
+     "duracao_s": 355,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i_rpoHbBVQY"
+    },
+    {
+     "id": "gS5_fTMSFuI",
+     "titulo": "Davy Jones não aguenta o TRÂNSITO nem no GTA 6 😤",
+     "canal": "GTA 6 Brasil Hub",
+     "views": 1189,
+     "likes": 35,
+     "comentarios": 0,
+     "publicado": "2026-12-01T19:00:33Z",
+     "duracao_s": 26,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=gS5_fTMSFuI"
+    },
+    {
+     "id": "r1mjMtwb21g",
+     "titulo": "ATHLETICO-PR X SÃO PAULO | BRASILEIRÃO 2026 | GAMEPLAY DO PES 2021",
+     "canal": "LX Football",
+     "views": 885,
+     "likes": 3,
+     "comentarios": 0,
+     "publicado": "2026-12-01T17:00:07Z",
+     "duracao_s": 758,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=r1mjMtwb21g"
+    },
+    {
+     "id": "--4bz-ahgVg",
+     "titulo": "ATHLETICO 1 X 1 SÃO PAULO | MELHORES MOMENTOS | BRASILEIRÃO 2026",
+     "canal": "Athletico Paranaense",
+     "views": 749,
+     "likes": 24,
+     "comentarios": 7,
+     "publicado": "2026-12-03T03:35:51Z",
+     "duracao_s": 182,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=--4bz-ahgVg"
+    },
+    {
+     "id": "5kHm2L8YSF8",
+     "titulo": "Simaria - Painel do SIM São Paulo 2026 (Melhores Momentos)",
+     "canal": "Portal Filipe Mello | Oficial",
+     "views": 717,
+     "likes": 24,
+     "comentarios": 4,
+     "publicado": "2026-12-01T22:01:33Z",
+     "duracao_s": 1489,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=5kHm2L8YSF8"
+    },
+    {
+     "id": "pzn6ASAaQwU",
+     "titulo": "Athletico-PR x São Paulo MELHORES MOMENTOS 02/12/2026 | BRASILEIRÃO 2026 (eFootball)",
+     "canal": "jullMS",
+     "views": 370,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-12-03T00:30:08Z",
+     "duracao_s": 748,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=pzn6ASAaQwU"
+    }
+   ],
+   "consulta": "São Paulo Melhores momentos",
+   "n_videos": 17,
+   "mais_de": true,
+   "views": 383850,
+   "top": [
+    {
+     "titulo": "🥅 TODOS OS GOLS DESTA QUARTA 02/12/2026 | GOLS DO BRASILEIRÃO, GOLS DE HOJE, GOLS DA RODADA COMPLETA",
+     "canal": "GOLS DO DIA",
+     "views": 105117,
+     "url": "https://www.youtube.com/watch?v=npt2aIDRC28",
+     "publicado": "2026-12-03T02:52:23Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🥅 TODOS OS GOLS DESTA QUARTA 02/12/2026 | GOLS DO BRASILEIRÃO, GOLS DE HOJE, GOLS DA RODADA COMPLETA",
+     "canal": "Futebol Planet",
+     "views": 89980,
+     "url": "https://www.youtube.com/watch?v=V7IL0ZlxIk8",
+     "publicado": "2026-12-03T03:21:13Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "LIVE PÓS-ATHLETICO-PR X SÃO PAULO",
+     "canal": "Arnaldo e Tironi",
+     "views": 75143,
+     "url": "https://www.youtube.com/watch?v=PpO82fK0axg",
+     "publicado": "2026-12-03T04:35:24Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras coritiba": {
+  "dia": "2026-12-03",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "2MRAtnMgmEc",
+     "titulo": "AO VIVO | PALMEIRAS X CORITIBA | PRÉ-JOGO E NARRAÇÃO",
+     "canal": "TV Palmeiras",
+     "views": 621480,
+     "likes": 6872,
+     "comentarios": 2,
+     "publicado": "2026-12-03T02:47:14Z",
+     "duracao_s": 13866,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=2MRAtnMgmEc"
+    },
+    {
+     "id": "w6byk1SoyqY",
+     "titulo": "RÁDIO ENERGIA 97FM APRESENTA: PALMEIRAS X CORITIBA - 02/12/2026 - BRASILEIRÃO - AO VIVO",
+     "canal": "Energia 97 FM",
+     "views": 487376,
+     "likes": 8134,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:33:47Z",
+     "duracao_s": 14201,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=w6byk1SoyqY"
+    },
+    {
+     "id": "arZ1GeJBt-8",
+     "titulo": "PALMEIRAS 1 X 1 CORITIBA  | BRASILEIRÃO 2026 | DIRETO DO NUBANK PARQUE | NARRAÇÃO",
+     "canal": "BFE | BATE FUNDO ESPORTIVO",
+     "views": 244450,
+     "likes": 638,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:25:44Z",
+     "duracao_s": 11872,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=arZ1GeJBt-8"
+    },
+    {
+     "id": "8_COBg6DmgM",
+     "titulo": "🔴#AOVIVO: Palmeiras x Coritiba | JOVEM PAN NEWS CURITIBA | 02/12/2026 | #BRASILEIRÃO #SÉRIEA",
+     "canal": "Jovem Pan News Paraná",
+     "views": 199190,
+     "likes": 1419,
+     "comentarios": 1,
+     "publicado": "2026-12-03T04:14:34Z",
+     "duracao_s": 16850,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=8_COBg6DmgM"
+    },
+    {
+     "id": "weqBAtPkMVk",
+     "titulo": "AO VIVO PALMEIRAS X CORITIBA | BRASILEIRÃO | TRANSMISSÃO MEU CORITIBA",
+     "canal": "Meu Coritiba",
+     "views": 145998,
+     "likes": 1776,
+     "comentarios": 2,
+     "publicado": "2026-12-03T04:08:57Z",
+     "duracao_s": 17957,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=weqBAtPkMVk"
+    },
+    {
+     "id": "OHSb4G0DTQA",
+     "titulo": "PALMEIRAS 1 X 1 CORITIBA | MELHORES MOMENTOS | 38ª RODADA | BRASILEIRÃO 2026 | ge.globo",
+     "canal": "ge tv",
+     "views": 139714,
+     "likes": 4312,
+     "comentarios": 255,
+     "publicado": "2026-12-03T02:48:21Z",
+     "duracao_s": 223,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=OHSb4G0DTQA"
+    },
+    {
+     "id": "gZDOf8T79iA",
+     "titulo": "PALMEIRAS X CORITIBA - AO VIVO | CAMPEONATO BRASILEIRO – 02/12/2026",
+     "canal": "Voz do Esporte",
+     "views": 133678,
+     "likes": 320,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:26:51Z",
+     "duracao_s": 14093,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=gZDOf8T79iA"
+    },
+    {
+     "id": "kJVYXDDkhm4",
+     "titulo": "🔴 PALMEIRAS X CORITIBA AO VIVO | BRASILEIRÃO - 38ª RODADA | WEB RÁDIO VERDÃO",
+     "canal": "Web Rádio Verdão",
+     "views": 94987,
+     "likes": 1090,
+     "comentarios": 1,
+     "publicado": "2026-12-03T02:51:01Z",
+     "duracao_s": 9201,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=kJVYXDDkhm4"
+    },
+    {
+     "id": "1M-EPr7Vv7Q",
+     "titulo": "PÓS-JOGO | PALMEIRAS 1X1 CORITIBA | BOTAFOGO REBAIXADO | GRÊMIO ESCAPOU DA SÉRIE B | BRASILEIRÃO",
+     "canal": "Turma do Amendoim",
+     "views": 73446,
+     "likes": 2249,
+     "comentarios": 49,
+     "publicado": "2026-12-03T04:10:52Z",
+     "duracao_s": 5897,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=1M-EPr7Vv7Q"
+    },
+    {
+     "id": "9bRTOajv5jQ",
+     "titulo": "PALMEIRAS X CORITIBA- AO VIVO - DIRETO DO NUBANK PARQUE | VOLTA OLÍMPICA 02/12/2026",
+     "canal": "LINK ALVIVERDE",
+     "views": 68581,
+     "likes": 670,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:04:09Z",
+     "duracao_s": 11658,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=9bRTOajv5jQ"
+    },
+    {
+     "id": "fYM9KphUC4Q",
+     "titulo": "📻 [AO VIVO] PALMEIRAS x CORITIBA | Brasileirão 2026",
+     "canal": "TV Coxa | Coritiba",
+     "views": 64604,
+     "likes": 548,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:15:44Z",
+     "duracao_s": 12474,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=fYM9KphUC4Q"
+    },
+    {
+     "id": "THKp3Y-rieI",
+     "titulo": "(PR) JOGO COMPLETO: PALMEIRAS 1 x 1 CORITIBA | REPORTAGEM DO NUBANK PARQUE | 38ª RODADA | 02/12/2026",
+     "canal": "TMC Esporte",
+     "views": 63231,
+     "likes": 667,
+     "comentarios": 0,
+     "publicado": "2026-12-03T04:08:06Z",
+     "duracao_s": 17796,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=THKp3Y-rieI"
+    },
+    {
+     "id": "QQe34bhJikc",
+     "titulo": "PALMEIRAS X CORITIBA AO VIVO - BRASILEIRÃO 2O26 - ONDE ASSISTIR - 38ª RODADA ",
+     "canal": "JOGOS DO PALMEIRAS",
+     "views": 48702,
+     "likes": 364,
+     "comentarios": 10,
+     "publicado": "2026-12-01T19:00:32Z",
+     "duracao_s": 76,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QQe34bhJikc"
+    },
+    {
+     "id": "ke0t5T0b8TY",
+     "titulo": "Hoje tem Palmeiras e Coritiba no Brasileirão!",
+     "canal": "Cemazzetto ",
+     "views": 48292,
+     "likes": 1572,
+     "comentarios": 39,
+     "publicado": "2026-12-02T11:09:07Z",
+     "duracao_s": 62,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ke0t5T0b8TY"
+    },
+    {
+     "id": "2CiT_8_eUus",
+     "titulo": "PALMEIRAS X CORITIBA AO VIVO | ONDE ASSISTIR O JOGO DO PALMEIRAS HOJE | GE TV AO VIVO | BRASILEIRÃO",
+     "canal": "Litoral News",
+     "views": 44665,
+     "likes": 153,
+     "comentarios": 11,
+     "publicado": "2026-12-02T19:34:18Z",
+     "duracao_s": 796,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=2CiT_8_eUus"
+    },
+    {
+     "id": "x2shkTi852c",
+     "titulo": "AO VIVO | PALMEIRAS X CORITIBA | FLAMENGO X CHAPECOENSE | BRASILEIRÃO 2026 | PRÉ-JOGO",
+     "canal": "Turma do Amendoim",
+     "views": 42679,
+     "likes": 1223,
+     "comentarios": 6,
+     "publicado": "2026-12-03T00:32:15Z",
+     "duracao_s": 5090,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=x2shkTi852c"
+    },
+    {
+     "id": "rZmppZQnRRk",
+     "titulo": "😭EMOCIONANTE! OLHA OQUE LUCAS EVANGELISTA FALOU... PASCOAL E ZINHO SE RENDERAM \"VAMOS BUSCAR MUNDIAL",
+     "canal": "PrimerReact",
+     "views": 38469,
+     "likes": 553,
+     "comentarios": 9,
+     "publicado": "2026-12-01T23:08:45Z",
+     "duracao_s": 1267,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=rZmppZQnRRk"
+    },
+    {
+     "id": "DRT4Rp_6XAc",
+     "titulo": "PALMEIRAS X CORITIBA AO VIVO COM IMAGENS - CAMPEONATO BRASILEIRO 2026 - ASSISTA AGORA!",
+     "canal": "Rodrigo Gamer 18",
+     "views": 35576,
+     "likes": 96,
+     "comentarios": 1,
+     "publicado": "2026-12-02T19:30:07Z",
+     "duracao_s": 481,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=DRT4Rp_6XAc"
+    },
+    {
+     "id": "VOaS3dSILNw",
+     "titulo": "🔴AO VIVO: PALMEIRAS X CORITIBA DIRETO DO NUBANK PARQUE  | BRASILEIRÃO 2026!",
+     "canal": "Canal Tempo de Bola",
+     "views": 28298,
+     "likes": 93,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:27:51Z",
+     "duracao_s": 9904,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=VOaS3dSILNw"
+    },
+    {
+     "id": "-6o-Sg35YOk",
+     "titulo": "🔴AO VIVO | PALMEIRAS X CORITIBA | 38ª RODADA DO BRASILEIRÃO 2026 |🎥⚽|",
+     "canal": "Rede Verdão Palestra",
+     "views": 23916,
+     "likes": 145,
+     "comentarios": 1,
+     "publicado": "2026-12-03T02:58:42Z",
+     "duracao_s": 9252,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=-6o-Sg35YOk"
+    },
+    {
+     "id": "l2iJ2S6Xizo",
+     "titulo": "MOSAICO DA MANCHA VERDE TETRACAMPEÃO DA LIBERTADORES - PALMEIRAS X CORITIBA #palmeiras #sep",
+     "canal": "Sempre Palestra",
+     "views": 23760,
+     "likes": 1022,
+     "comentarios": 39,
+     "publicado": "2026-12-03T01:37:32Z",
+     "duracao_s": 16,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=l2iJ2S6Xizo"
+    },
+    {
+     "id": "bF-pV9eH6fE",
+     "titulo": "Palmeiras 1x1 Coritiba melhores momentos!",
+     "canal": "Cemazzetto ",
+     "views": 23583,
+     "likes": 1832,
+     "comentarios": 24,
+     "publicado": "2026-12-03T03:03:26Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=bF-pV9eH6fE"
+    },
+    {
+     "id": "cgb9F2bAOIY",
+     "titulo": "PALMEIRAS X CORITIBA AO VIVO DIRETO DO NUBANK PARQUE - BRASILEIRÃO SÉRIE A",
+     "canal": "A Voz do Jogo",
+     "views": 19666,
+     "likes": 65,
+     "comentarios": 0,
+     "publicado": "2026-12-03T03:06:45Z",
+     "duracao_s": 10545,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=cgb9F2bAOIY"
+    },
+    {
+     "id": "PmQL4XhnwKc",
+     "titulo": "🔴 VELLOSO AO VIVO 🔴 PALMEIRAS X CORITIBA - BRASILEIRÃO",
+     "canal": "Fala, Velloso!",
+     "views": 19472,
+     "likes": 965,
+     "comentarios": 13,
+     "publicado": "2026-12-03T04:15:33Z",
+     "duracao_s": 4399,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=PmQL4XhnwKc"
+    },
+    {
+     "id": "TeLH6HFVM48",
+     "titulo": "PALMEIRAS X CORITIBA (BRASILEIRÃO 38ª RODADA) PRÉ-JOGO E TEMPO REAL",
+     "canal": "Basílio Neto",
+     "views": 17202,
+     "likes": 63,
+     "comentarios": 3,
+     "publicado": "2026-12-02T14:51:13Z",
+     "duracao_s": 500,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=TeLH6HFVM48"
+    }
+   ],
+   "consulta": "Palmeiras Coritiba",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 2751015,
+   "top": [
+    {
+     "titulo": "AO VIVO | PALMEIRAS X CORITIBA | PRÉ-JOGO E NARRAÇÃO",
+     "canal": "TV Palmeiras",
+     "views": 621480,
+     "url": "https://www.youtube.com/watch?v=2MRAtnMgmEc",
+     "publicado": "2026-12-03T02:47:14Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "RÁDIO ENERGIA 97FM APRESENTA: PALMEIRAS X CORITIBA - 02/12/2026 - BRASILEIRÃO - AO VIVO",
+     "canal": "Energia 97 FM",
+     "views": 487376,
+     "url": "https://www.youtube.com/watch?v=w6byk1SoyqY",
+     "publicado": "2026-12-03T03:33:47Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "PALMEIRAS 1 X 1 CORITIBA  | BRASILEIRÃO 2026 | DIRETO DO NUBANK PARQUE | NARRAÇÃO",
+     "canal": "BFE | BATE FUNDO ESPORTIVO",
+     "views": 244450,
+     "url": "https://www.youtube.com/watch?v=arZ1GeJBt-8",
+     "publicado": "2026-12-03T03:25:44Z",
      "do_canal": false
     }
    ]
