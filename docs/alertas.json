@@ -1,34 +1,42 @@
 {
- "atualizado_em": "2026-12-01T16:17:21.652519+00:00",
+ "atualizado_em": "2026-12-04T13:33:53.964450+00:00",
  "alertas": [
   {
-   "id": "ntcsj5KMctw",
-   "tema": "O Flamengo também não tinha Mundial #futebol #loucosporfutebol#flamengo",
+   "id": "44qFoy1K8Gg",
+   "tema": "Dublagem de Renato Gaúcho salvando o Grêmio! #dublagem #brasileirão #grêmio #renatogaucho #futebol",
    "clubes": [
-    "Flamengo"
+    "Grêmio"
    ],
    "origem": "Em alta no YouTube (Esportes)",
    "formato_em_alta": "Shorts",
    "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
    "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 1,
-   "views": 1008938,
-   "velocidade": 248.0,
-   "engajamento": 1.2,
-   "engajamento_pct": 3.2,
+   "n_videos": 2,
+   "views": 1751455,
+   "velocidade": 186.5,
+   "engajamento": 1.4,
+   "engajamento_pct": 3.7,
    "ganho_hora": null,
    "exemplos": [
     {
-     "titulo": "O Flamengo também não tinha Mundial #futebol #loucosporfutebol#flamengo",
-     "canal": "FuteStick",
-     "views": 1008938,
-     "url": "https://www.youtube.com/watch?v=ntcsj5KMctw",
+     "titulo": "Dublagem de Renato Gaúcho salvando o Grêmio! #dublagem #brasileirão #grêmio #renatogaucho #futebol",
+     "canal": "Gustavo Machado",
+     "views": 1082900,
+     "url": "https://www.youtube.com/watch?v=44qFoy1K8Gg",
      "formato": "Shorts",
-     "views_hora": 52232
+     "views_hora": 43695
+    },
+    {
+     "titulo": "Estratégia do Renato Gaúcho #grêmio #mirassol #internacional #botafogo #futebol",
+     "canal": "Klistube",
+     "views": 668555,
+     "url": "https://www.youtube.com/watch?v=cHiHuVg8d4E",
+     "formato": "Shorts",
+     "views_hora": 27983
     }
    ],
-   "gancho": "O Flamengo também não tinha Mundial #futebol #loucosporfutebol#flamengo. E agora: o que muda para o Flamengo?",
-   "avisado_em": "2026-12-01T16:17:21.652519+00:00",
+   "gancho": "Dublagem de Renato Gaúcho salvando o Grêmio! #dublagem #brasileirão #grêmio #renatogaucho #futebol. A pergunta que ninguém está fazendo: quem sai ganhando com isso?",
+   "avisado_em": "2026-12-04T13:33:53.964450+00:00",
    "pelo_vigia": true
   }
  ]
