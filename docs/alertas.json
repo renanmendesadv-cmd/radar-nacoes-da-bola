@@ -1,88 +1,35 @@
 {
- "atualizado_em": "2026-12-06T01:47:38.815162+00:00",
+ "atualizado_em": "2026-12-08T00:37:09.773561+00:00",
  "alertas": [
   {
-   "id": "pkU5Z8RvAIg",
-   "tema": "Andreas Pereira negocia renovação antes da final pelo Palmeiras",
+   "id": "RnGfcGbmTiE",
+   "tema": "Palmeiras rumo ao Bi mundial!#mascotesdosclubes #palmeiras #MundialDeClubes #gremio #CopaDoBrasil",
    "clubes": [
-    "Palmeiras"
+    "Palmeiras",
+    "Grêmio"
    ],
-   "origem": "Pauta do radar",
-   "formato_em_alta": "Lives",
-   "sugestao": "Live de debate ou react ao vivo, com o assunto no título",
-   "dica_do_canal": "No seu canal, Transmissão de jogo rende 2,9x a média: puxe o assunto também na próxima live.",
-   "n_videos": 2,
-   "views": 70804,
-   "velocidade": 30.5,
-   "engajamento": 1.5,
-   "engajamento_pct": 4.0,
-   "ganho_hora": null,
-   "exemplos": [
-    {
-     "titulo": "BOMBA! PALMEIRAS DEFINE FUTURO DE ANDREAS, YURI ALBERTO SURPREENDE E VERDÃO ANUNCIA MUDANÇA",
-     "canal": "Mil Grau",
-     "views": 70690,
-     "url": "https://www.youtube.com/watch?v=pkU5Z8RvAIg",
-     "formato": "Lives",
-     "views_hora": 7153
-    },
-    {
-     "titulo": "Grêmio x Palmeiras é AMANHÃ | Andreas negocia renovação até 2030 antes da FINAL",
-     "canal": "Diário do Verdão",
-     "views": 114,
-     "url": "https://www.youtube.com/watch?v=WE0NfkHp1rc",
-     "formato": "Shorts",
-     "views_hora": 11
-    }
-   ],
-   "gancho": "Eu aposto: esse negócio [SAI / NÃO SAI] até o fim do mês. Se eu errar, pode me cobrar nos comentários.",
-   "avisado_em": "2026-12-06T01:47:38.815162+00:00",
-   "pelo_vigia": true
-  },
-  {
-   "id": "8mLYh3YQII4",
-   "tema": "Paulo Vinicius Coelho (PVC): André Jardine negocia detalhes de contrato e será técnico do Flamengo",
-   "clubes": [
-    "Flamengo"
-   ],
-   "origem": "Pauta do radar",
+   "origem": "Em alta no YouTube (Esportes)",
    "formato_em_alta": "Shorts",
    "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
    "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 20,
-   "views": 139513,
-   "velocidade": 14.8,
-   "engajamento": 1.5,
-   "engajamento_pct": 3.9,
+   "n_videos": 1,
+   "views": 441175,
+   "velocidade": 81.9,
+   "engajamento": 1.0,
+   "engajamento_pct": 2.8,
    "ganho_hora": null,
    "exemplos": [
     {
-     "titulo": "🚨 ACERTOU! ANDRÉ JARDINE E FLAMENGO FECHAM ACORDO! TREINADOR SERÁ O NOVO COMANDANTE DO MENGÃO",
-     "canal": "DIÁRIO DO FLAMENGO",
-     "views": 34905,
-     "url": "https://www.youtube.com/watch?v=8mLYh3YQII4",
+     "titulo": "Palmeiras rumo ao Bi mundial!#mascotesdosclubes #palmeiras #MundialDeClubes #gremio #CopaDoBrasil",
+     "canal": "Tiktacos",
+     "views": 441175,
+     "url": "https://www.youtube.com/watch?v=RnGfcGbmTiE",
      "formato": "Shorts",
-     "views_hora": 3478
-    },
-    {
-     "titulo": "🚨 JARDINE NO FLAMENGO! DATA DO CONTRATO E O ALERTA MILIONÁRIO COM O FIM DAS BETS!",
-     "canal": "Devoção Rubro Negra",
-     "views": 21444,
-     "url": "https://www.youtube.com/watch?v=hwWnFzYf5WE",
-     "formato": "Lives",
-     "views_hora": 2752
-    },
-    {
-     "titulo": "ANDRÉ JARDINE DEVE SER O NOVO TÉCNICO DO FLAMENGO, DIZ MATTOS",
-     "canal": "UOL Esporte",
-     "views": 34610,
-     "url": "https://www.youtube.com/watch?v=nEUZC-T3iFc",
-     "formato": "Shorts",
-     "views_hora": 1252
+     "views_hora": 20069
     }
    ],
-   "gancho": "Paulo Vinicius Coelho (PVC): André Jardine negocia detalhes de contrato e será técnico do Flamengo. Se isso sair, quem perde espaço no elenco?",
-   "avisado_em": "2026-12-06T01:47:38.815162+00:00",
+   "gancho": "Palmeiras rumo ao Bi mundial!#mascotesdosclubes #palmeiras #MundialDeClubes #gremio #CopaDoBrasil. Isso é bom ou ruim para o Palmeiras? Responde antes de ver a minha análise.",
+   "avisado_em": "2026-12-08T00:37:09.773561+00:00",
    "pelo_vigia": true
   }
  ]
