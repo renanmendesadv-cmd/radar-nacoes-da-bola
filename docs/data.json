@@ -1,18 +1,23 @@
 {
- "gerado_em": "2026-12-08T00:03:43.956781+00:00",
- "data_br": "07/12/2026 21:03",
+ "gerado_em": "2026-12-08T04:16:17.308121+00:00",
+ "data_br": "08/12/2026 01:16",
  "status": {
   "Google Trends": 10,
-  "Google News": 1028,
+  "Google News": 1043,
   "Vídeos do canal": 15,
   "Buscas do torcedor": 18,
-  "YouTube (48 h)": 12,
-  "Alertas de tendência": 2,
+  "YouTube (48 h)": 11,
+  "Alertas de tendência": "nenhum hoje",
   "Agenda (ESPN)": 202,
   "Agenda (buscas Google)": 1
  },
  "canal_id": "UC7OnJqzY_AFkpMR0pmtR0OQ",
  "videos_recentes": [
+  {
+   "titulo": "BARCELONA  X   MANCHESTER CITY  - RODADA 6",
+   "url": "https://www.youtube.com/watch?v=RvbY-ZEQAVo",
+   "publicado": "2026-12-08T00:33:33+00:00"
+  },
   {
    "titulo": "SAI PRO JOGO    #223",
    "url": "https://www.youtube.com/watch?v=6s02OiZ6vkc",
@@ -57,19 +62,10 @@
    "titulo": "AINDA  SOBRE A CONQUISTA DO MENGÃO/PEIXE REBOLOU?/AS \"BRIGAS\":FLU  E RAPOSA. QUEM CAI ? VC APOSTA?",
    "url": "https://www.youtube.com/watch?v=5-9yjwQ_uk4",
    "publicado": "2026-11-25T12:52:21+00:00"
-  },
-  {
-   "titulo": "SANTOS  X  GRÊMIO  -  RODADA 36",
-   "url": "https://www.youtube.com/watch?v=g3KESb4RqJY",
-   "publicado": "2026-11-24T03:10:10+00:00"
   }
  ],
  "termos_futebol": [
-  "ricardinho",
-  "timao",
-  "cafu",
-  "sport club internacional (futebol feminino)",
-  "vanderlei luxemburgo"
+  "cartão vermelho"
  ],
  "pesos": {
   "busca": 0.24,
@@ -112,7 +108,7 @@
    {
     "jogo": "Flamengo x Palmeiras",
     "clube": "Flamengo",
-    "manchetes": 4,
+    "manchetes": 3,
     "exemplo": "Flamengo x Palmeiras na Supercopa do Brasil de 2027: data, local, horário e o que já se sabe"
    },
    {
@@ -122,10 +118,10 @@
     "exemplo": "PÓS-JOGO - ATHLETICO X SÃO PAULO | Brasileirão 2026 | Narração Marco de Vargas"
    },
    {
-    "jogo": "Athletico-Pr x Sao Paulo",
+    "jogo": "Pre-Jogo - Athletico x Sao Paulo",
     "clube": "São Paulo",
     "manchetes": 2,
-    "exemplo": "Athletico-PR x São Paulo pelo Brasileirão: onde assistir ao vivo, horário e escalação"
+    "exemplo": "PRÉ-JOGO - ATHLETICO X SÃO PAULO | Brasileirão 2026 | Narração Marco de Vargas"
    }
   ],
   "nas_buscas": [
@@ -144,9 +140,9 @@
      "palmeiras x toluca",
      "palmeiras x toluca"
     ],
-    "gancho": "Palmeiras x Toluca parece um jogo com dono. É exatamente aí que mora o perigo.",
-    "titulo_thumb": "ZEBRA À VISTA?",
-    "tecnica": "Contradição",
+    "gancho": "Se você fosse o técnico em Palmeiras x Toluca, quem escalaria?",
+    "titulo_thumb": "SUA ESCALAÇÃO",
+    "tecnica": "Pergunta aberta",
     "formato": "Live de pré-jogo ou vídeo de escalação ideal (3 a 5 min)"
    }
   ]
@@ -163,15 +159,16 @@
    "corinthians x são paulo"
   ],
   "são paulo fc": [
-   "são paulo fc tem quantos anos"
+   "são paulo fc tem quantos anos",
+   "sao paulo fc é de direita ou esquerda"
   ],
   "palmeiras": [
    "palmeiras e grêmio",
    "palmeiras x grêmio",
-   "palmeiras campeão da copa do brasil",
-   "palmeiras tem quantas copa do brasil",
    "palmeiras tem mundial",
-   "palmeiras x toluca"
+   "palmeiras campeão da copa do brasil",
+   "palmeiras x toluca",
+   "palmeiras x ldu quito"
   ],
   "seleção brasileira": [
    "seleção brasileira de futebol sub-17",
@@ -190,1253 +187,9 @@
    "brasileirão 2027"
   ]
  },
- "alertas": [
-  {
-   "id": "Rg0MjOOu-Vk",
-   "tema": "Atitude de Leila Pereira com dinheiro das premiações do Palmeiras #copadobrasil #palmeiras",
-   "clubes": [
-    "Palmeiras"
-   ],
-   "origem": "Em alta no YouTube (Esportes)",
-   "formato_em_alta": "Shorts",
-   "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
-   "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 1,
-   "views": 1584188,
-   "velocidade": 260.8,
-   "engajamento": 1.0,
-   "engajamento_pct": 2.7,
-   "ganho_hora": null,
-   "exemplos": [
-    {
-     "titulo": "Atitude de Leila Pereira com dinheiro das premiações do Palmeiras #copadobrasil #palmeiras",
-     "canal": "MS Fut",
-     "views": 1584188,
-     "url": "https://www.youtube.com/watch?v=Rg0MjOOu-Vk",
-     "formato": "Shorts",
-     "views_hora": 63877
-    }
-   ],
-   "gancho": "Atitude de Leila Pereira com dinheiro das premiações do Palmeiras #copadobrasil #palmeiras. Foi certo ou errado? Comenta antes de ver o vídeo inteiro."
-  },
-  {
-   "id": "U8LrdKg4q_Y",
-   "tema": "MELHORES MOMENTOS DO RONY RÚSTICO #futebol #futebolbrasileiro #ronyrustico #palmeiras #santos",
-   "clubes": [
-    "Palmeiras",
-    "Santos"
-   ],
-   "origem": "Em alta no YouTube (Esportes)",
-   "formato_em_alta": "Shorts",
-   "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
-   "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 1,
-   "views": 1006019,
-   "velocidade": 70.6,
-   "engajamento": 2.1,
-   "engajamento_pct": 5.6,
-   "ganho_hora": null,
-   "exemplos": [
-    {
-     "titulo": "MELHORES MOMENTOS DO RONY RÚSTICO #futebol #futebolbrasileiro #ronyrustico #palmeiras #santos",
-     "canal": "Top Lances BR",
-     "views": 1006019,
-     "url": "https://www.youtube.com/watch?v=U8LrdKg4q_Y",
-     "formato": "Shorts",
-     "views_hora": 17298
-    }
-   ],
-   "gancho": "MELHORES MOMENTOS DO RONY RÚSTICO #futebol #futebolbrasileiro #ronyrustico #palmeiras #santos. Foi certo ou errado? Comenta antes de ver o vídeo inteiro."
-  }
- ],
+ "alertas": [],
  "aviso_requisitos": null,
  "temas": [
-  {
-   "tema": "Palmeiras: Flaco López quase perde voo, mas consegue embarcar rumo ao Catar",
-   "categoria": "Jogo e resultado",
-   "clubes": [
-    "Palmeiras"
-   ],
-   "foco": true,
-   "nota": 91.0,
-   "sinais": {
-    "busca": 75,
-    "aceleracao": 66,
-    "midia": 87,
-    "aderencia": 100,
-    "youtube": 77
-   },
-   "fator_categoria": 1.149,
-   "trafego_google": 0,
-   "busca_torcedor": "flaco lópez",
-   "termos_trends": [],
-   "n_fontes": 7,
-   "n_manchetes": 8,
-   "assinatura": "palme|flaco|onibu|perde",
-   "ja_coberto": null,
-   "sugestao": {
-    "formato": "Corte da live com a reação (30 a 90 s)",
-    "gancho": "Flaco López quase perde voo, mas consegue embarcar rumo ao Catar. Foi mérito de quem venceu ou erro de quem perdeu?",
-    "titulo_thumb": "E AGORA, PALMEIRAS?",
-    "pergunta_enquete": "Qual sua opinião: Palmeiras: Flaco López quase perde voo, mas consegue embarcar rumo ao Catar?",
-    "tecnica": "Pergunta aberta",
-    "ganchos": [
-     {
-      "tecnica": "Pergunta aberta",
-      "texto": "Flaco López quase perde voo, mas consegue embarcar rumo ao Catar. Foi mérito de quem venceu ou erro de quem perdeu?",
-      "thumb": "E AGORA, PALMEIRAS?"
-     },
-     {
-      "tecnica": "Aposta",
-      "texto": "Flaco López quase perde voo, mas consegue embarcar rumo ao Catar. Eu aposto que esse resultado vai pesar lá na frente. Você concorda?",
-      "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Dado",
-      "texto": "87 mil visualizações em 48 horas. Todo mundo falou disso; quase ninguém explicou o principal.",
-      "thumb": "TODO MUNDO VIU"
-     },
-     {
-      "tecnica": "Conflito",
-      "texto": "Flaco López quase perde voo, mas consegue embarcar rumo ao Catar. Dentro de campo acabou. Fora dele, a discussão está só começando.",
-      "thumb": "QUEM TEM RAZÃO?"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Flaco López quase perde voo, mas consegue embarcar rumo ao Catar. Todo mundo vai olhar o resultado; eu vou mostrar o que ele esconde.",
-      "thumb": "NÃO É BEM ASSIM"
-     }
-    ]
-   },
-   "manchetes": [
-    {
-     "titulo": "Flaco López vive imprevisto antes de embarque do Palmeiras para o Catar",
-     "fonte": "CartaCapital",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3I2d19MN19qLWFYTzhIUHdsNS01NTV5c2ViZ0V0UElVNzJsTFhKbGFBRl9aM3k3UXVYc0kwLWYyNFAwaTZFSHZjX084RkpKZDhSZmZKd0JNV0kzeXZRRGFqZDNlOXVEeklqdjNwQWhLYXQxWnpTN255V0J5REhkbXNrSG5fSk1TMW9NT3haSkcwcUZOc181NjZ5QnJCdDZiOGx5T21xRHgxa0xmWmc2U1RR?oc=5"
-    },
-    {
-     "titulo": "Intercontinental: Palmeiras tem Flaco 'perdido', novidade na lista e logística de Leila",
-     "fonte": "LANCE!",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmFURmdlTzd5TERLSHRkZmpOOTd0R1FSM0Z2VWl5T29UUHk2Nm1JN2FWeWN2MUpHTklLczJqR1IwZG1GbnRueV96Z3RTaHR4cFduTjhXSWwtcERnSkkzWFQ5aDFIR1dNa1BGV0QyWkhWcFFneHE1XzZtNUlDR2VvOXhlSjVja2MtN1JFRnMzRzNUUDFnaFd5ekNxcGVDQmlfM1ZnYjVTZGg?oc=5"
-    },
-    {
-     "titulo": "Palmeiras: Flaco López quase perde voo, mas consegue embarcar rumo ao Catar",
-     "fonte": "CNN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblVCdmtWYXhyY1RFYkdiN3BBOWhMTkZXSUFabDM0WkYzSmgwUHV4V1hvVDZaNzVqZVp3M24yR3YxbW55VFNCclFwZlZ5OWRnNGFqTk9LclhYWTlXaG9fdnpQc1dEdVJBcldaVlJBVnFvYVhwV202aG1RTFh1MllvdjBsTTV5MDdzVmRNUENIUWxORjN0UFNZTHFxTUpaR3JXMzNHZllvbWxkVWJRM2NFLTJWajVudWZ2ZFhUTHhRM3VSVmltV2lxVVh3?oc=5"
-    },
-    {
-     "titulo": "Flaco perde ônibus do Palmeiras, mas pega van e embarca rumo ao Qatar",
-     "fonte": "UOL",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUNXWEZIRS0tTDdjeFFVazFhSHRyOExLYVM0T19zQzJMRVQ0M2VaVkU0cEhGTnJVTHdjTlJGcFJqQVh3ZHdzX0gycWczUkVvckxlUExGOUxWWXdBTHdzUXdkbk1jeHQ3aEk5NnBMZHpGX21GOHlobzRyUWFTRU9NVlBaM2s3eGdfaU1JNG9TTnlfbEszankwbUdZRUVRMnBDTXN6WXN1bw?oc=5"
-    },
-    {
-     "titulo": "Flaco perde ônibus do Palmeiras ao Aeroporto de Brasília e ‘corre’ para chegar a voo rumo ao Catar",
-     "fonte": "Estadão",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbTh2aHZiM0oyQlhhc0xfVEJXTFFUWGR3cnlQTWY0cmM4Z3YyUk5saGxIRi11ZEhhMV80U01WZUd1X1pRakVGVGdueS1TcnNZaGxBXy1JOHUyQUFpZ3ZMTWx2SXRHUHBIYzN4WnVUaTFseFhDc0x4TU5iRnowTTB1ZzlETTZwaUxnTkxNMjFKVi1yQmJGUVR4cm9BOHhNVUFLaEt2d3Z3QVBtTDFPRU9qYzIyRkYxQ08yTDBPQg?oc=5"
-    }
-   ],
-   "youtube": {
-    "amostra": [
-     {
-      "id": "6KH35cW9qYw",
-      "titulo": "CONFIRA A SAÍDA DO PALMEIRAS RUMO AO AEROPORTO",
-      "canal": "Jogo Aberto",
-      "views": 73442,
-      "likes": 935,
-      "comentarios": 30,
-      "publicado": "2026-12-07T15:27:29Z",
-      "duracao_s": 391,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=6KH35cW9qYw"
-     },
-     {
-      "id": "AMWx1M7Oc30",
-      "titulo": "PALMEIRAS EMBARCA RUMO AO CATAR PARA O MUNDIAL! ESQUECERAM O FLACO LÓPEZ 😂",
-      "canal": "Mídia do Palestra",
-      "views": 7246,
-      "likes": 130,
-      "comentarios": 13,
-      "publicado": "2026-12-07T15:59:40Z",
-      "duracao_s": 389,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=AMWx1M7Oc30"
-     },
-     {
-      "id": "XRj9xeXjn6o",
-      "titulo": "💚AEROPORCO EM BRASÍLIA! TORCIDA DO PALMEIRAS FAZ LINDA FESTA ANTES DO EMBARQUE PARA O CATAR!",
-      "canal": "CORINGA DA RODADA",
-      "views": 3352,
-      "likes": 41,
-      "comentarios": 0,
-      "publicado": "2026-12-07T15:15:31Z",
-      "duracao_s": 548,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=XRj9xeXjn6o"
-     },
-     {
-      "id": "MIj1G4BPDsI",
-      "titulo": "PALMEIRAS É PENTA DA COPA DO BRASIL! FESTA DO VERDÃO E EMBARQUE PRO CATAR RUMO AO MUNDIAL! | AO VIVO",
-      "canal": "PVA-PORTAL DA VOZ ALVIVERDE",
-      "views": 1750,
-      "likes": 110,
-      "comentarios": 0,
-      "publicado": "2026-12-07T11:35:31Z",
-      "duracao_s": 5906,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=MIj1G4BPDsI"
-     },
-     {
-      "id": "HskVddlVHaw",
-      "titulo": "ESQUECERAM O FLACO LÓPEZ NO HOTEL! O EMBARQUE DO PALMEIRAS PARA O MUNDIAL",
-      "canal": " CANAL  GAUCHO DA MITADA",
-      "views": 438,
-      "likes": 11,
-      "comentarios": 2,
-      "publicado": "2026-12-07T15:30:53Z",
-      "duracao_s": 832,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=HskVddlVHaw"
-     },
-     {
-      "id": "xvdAm1LMMUI",
-      "titulo": "💚PALMEIRAS DEIXA O HOTEL RUMO AO CATAR PARA A DISPUTA DO MUNDIAL INTERCLUBES 2026!",
-      "canal": "RESENHA TOTAL",
-      "views": 283,
-      "likes": 9,
-      "comentarios": 2,
-      "publicado": "2026-12-07T15:24:08Z",
-      "duracao_s": 643,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=xvdAm1LMMUI"
-     }
-    ],
-    "consulta": "Palmeiras Flaco Catar embarcar",
-    "n_videos": 6,
-    "mais_de": false,
-    "views": 86511,
-    "top": [
-     {
-      "titulo": "CONFIRA A SAÍDA DO PALMEIRAS RUMO AO AEROPORTO",
-      "canal": "Jogo Aberto",
-      "views": 73442,
-      "url": "https://www.youtube.com/watch?v=6KH35cW9qYw",
-      "publicado": "2026-12-07T15:27:29Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "PALMEIRAS EMBARCA RUMO AO CATAR PARA O MUNDIAL! ESQUECERAM O FLACO LÓPEZ 😂",
-      "canal": "Mídia do Palestra",
-      "views": 7246,
-      "url": "https://www.youtube.com/watch?v=AMWx1M7Oc30",
-      "publicado": "2026-12-07T15:59:40Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "💚AEROPORCO EM BRASÍLIA! TORCIDA DO PALMEIRAS FAZ LINDA FESTA ANTES DO EMBARQUE PARA O CATAR!",
-      "canal": "CORINGA DA RODADA",
-      "views": 3352,
-      "url": "https://www.youtube.com/watch?v=XRj9xeXjn6o",
-      "publicado": "2026-12-07T15:15:31Z",
-      "do_canal": false
-     }
-    ]
-   }
-  },
-  {
-   "tema": "Corinthians contrata Ricardinho para ser o novo executivo de futebol",
-   "categoria": "Mercado da bola",
-   "clubes": [
-    "Corinthians"
-   ],
-   "foco": true,
-   "nota": 83.7,
-   "sinais": {
-    "busca": 62,
-    "aceleracao": 100,
-    "midia": 100,
-    "aderencia": 100,
-    "youtube": 64
-   },
-   "fator_categoria": 1.0,
-   "trafego_google": 5000,
-   "busca_torcedor": "ricardinho corinthians",
-   "termos_trends": [
-    "ricardinho"
-   ],
-   "n_fontes": 12,
-   "n_manchetes": 13,
-   "assinatura": "corin|execu|ricar|futeb",
-   "ja_coberto": null,
-   "sugestao": {
-    "formato": "React rápido (1 a 3 min)",
-    "gancho": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Eu aposto que essa história ainda ganha capítulo novo esta semana. Guarda esse vídeo.",
-    "titulo_thumb": "MEU PALPITE",
-    "pergunta_enquete": "Qual sua opinião: Corinthians contrata Ricardinho para ser o novo executivo de futebol?",
-    "tecnica": "Aposta",
-    "ganchos": [
-     {
-      "tecnica": "Aposta",
-      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Eu aposto que essa história ainda ganha capítulo novo esta semana. Guarda esse vídeo.",
-      "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Dado",
-      "texto": "O torcedor está digitando “ricardinho corinthians” no Google agora. A resposta não é tão simples.",
-      "thumb": "VOCÊ PESQUISOU"
-     },
-     {
-      "tecnica": "Conflito",
-      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Por trás disso, tem dois lados que não querem a mesma coisa.",
-      "thumb": "QUEM TEM RAZÃO?"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Todo mundo vai falar do óbvio; eu vou falar do que ninguém percebeu.",
-      "thumb": "NÃO É BEM ASSIM"
-     },
-     {
-      "tecnica": "Pergunta aberta",
-      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. E agora: o que muda para o Corinthians?",
-      "thumb": "E AGORA, CORINTHIANS?"
-     }
-    ]
-   },
-   "manchetes": [
-    {
-     "titulo": "Corinthians fecha com ex-meia Ricardinho para ser novo executivo de futebol",
-     "fonte": "ESPN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT3Rsd2dEYzZTeVdPTGFCa2FnZDZtcVlkVnQyU1QwcW1FQlBucVB1WFVYYkI0NVJiZy03UkJWUlFKNGluczNmRDBUenhTUWRpRHRPQ0RfMW9EMVpGN2tXSXdPUlhtbGhIckR5VDFxc3JWNDY1VDhsX0tBUm1yQTExMm5JVWxwdUZiOHhpams3Y3ZfYTVKcnFvSnhFWHhLN1J2OUFDOWF1d2FZa2xNSjF5U3N3YW1xYU5aaVFySVVER21fXzdtczNyc2dELUtJcU11NWpfY1h2WQ?oc=5"
-    },
-    {
-     "titulo": "Corinthians contrata Ricardinho para ser executivo a partir de 2027",
-     "fonte": "Portal ABC do ABC",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWS1JOVdlNXVPQ2J1QUxyZ3h6SEprRjV0dXIwWlVKWHpBVl9jQVVxNFQ2bUlpOXlKSTdjT0xTWkFpbTl1Q3p5cmpNUk1tTGxhWnBPWG9yWmlNVVdGT1huSmY5S0FUaVBkT3pMQmJybTRvYnZuQ0dsZUJ3Z183ZU5oazlR?oc=5"
-    },
-    {
-     "titulo": "Corinthians contrata Ricardinho como executivo de futebol",
-     "fonte": "O Tempo",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMVRhcFJDR0NTZWhtTTFpWTJoa01obzJnVEtEMExzakpzc1Z3a3dTNlNQUDVWSEg1c0JMb05RTEhyQ2tQYlhwampnRjhyaTBIMUpUNHRHZmxvSk84OHJGdDNET1AzVDEta2tNUEh3Nm5TM09mc1pfX0xUZ0JkX2xXVDA2TUhhXy03c2Z2ZnNPMGp6enpUbjNVNTVxUmx2cnBSeVgzUW9Nb1hPcmdZbmtrMzdlanhuMW5ES1pXZnZtTldMa0ptbVBNNA?oc=5"
-    },
-    {
-     "titulo": "Ricardinho será o novo executivo de futebol do Corinthians",
-     "fonte": "Band",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemItTHV4RFRkYWFvbXNLUTJYdks1blVPc0I1bW9oc0xyeU9zemhRWlhJck4tZGRTTXAxcFRrYWdjME5OQjZZMEVGZTFDQmNpQml5UE1fRHNfejFFN25kV1lvMnVidk51T0tHWU41MFN4eGZhdjlJUXp0UV9aVkNETlFlM196Q09ZYWJiTnZWQ0I1aVo3am55bmJwLWt3dm9HdGJ0SzgydThKQVhXX3dIZ2trNm9yYTNs?oc=5"
-    },
-    {
-     "titulo": "Ricardinho é novo executivo de futebol do Corinthians",
-     "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHY3NE1DbmpwLTNLWk9LbDdJR1M3ZkpCT19EdU1GQU9QZjRwY0tLMEFXODNsYnFJY2FhUVJzdTRyeEViUmdvTzBKMVRUSjhUYV9rMXVvNDFIZkk3bTJHamhvbE1oMl9PejdEaUFPeVd6NlF6Vi1UcUtHbER1M3FPUGc1OEpObGFaZjdzQThWcFhNZE55bGdreE5VZzQtUlBqYXJIaERaeWFHTjlKcUZmQXZWOUVkMzdsX0d2Smkwb3EtNTdZYXZxNHlOZmdIaGNqSHBsRXQyTWRJT3B4LWc?oc=5"
-    }
-   ],
-   "youtube": {
-    "amostra": [
-     {
-      "id": "KEZroOJlvgU",
-      "titulo": "RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS | CLUBE COMEÇA A REFORMULAÇÃO",
-      "canal": "Meu Timão",
-      "views": 4516,
-      "likes": 1720,
-      "comentarios": 1,
-      "publicado": "2026-12-08T00:04:23Z",
-      "duracao_s": 3556,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=KEZroOJlvgU"
-     },
-     {
-      "id": "nqygYvU8bXg",
-      "titulo": "RICARDINHO É O NOVO EXECUTIVO DO CORINTHIANS! Newcastle avança por Arthur Dias | GIRO 07/12",
-      "canal": "Bola Pro Mato Fc",
-      "views": 436,
-      "likes": 12,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:30:11Z",
-      "duracao_s": 71,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=nqygYvU8bXg"
-     },
-     {
-      "id": "RING9Wc80wk",
-      "titulo": "Corinthians acerta contratação de Ricardinho como executivo de futebol para 2027",
-      "canal": "Rádio Bandeirantes",
-      "views": 321,
-      "likes": 25,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:42:33Z",
-      "duracao_s": 30,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=RING9Wc80wk"
-     },
-     {
-      "id": "JooJCM5D2eY",
-      "titulo": "🚨CONTRATADO! RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS",
-      "canal": "Mano Brito ",
-      "views": 239,
-      "likes": 72,
-      "comentarios": 6,
-      "publicado": "2026-12-07T23:40:37Z",
-      "duracao_s": 611,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=JooJCM5D2eY"
-     },
-     {
-      "id": "bCbREhsuxRI",
-      "titulo": "Ricardinho e o novo executivo de Futebol do Corinthians",
-      "canal": "Daniel Mattos Nunes ",
-      "views": 25,
-      "likes": 1,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:20:32Z",
-      "duracao_s": 44,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=bCbREhsuxRI"
-     },
-     {
-      "id": "W8hLdqJFO34",
-      "titulo": "Ricardinho CONTRATADO| Executivo de Futebol| #corinthians #timão #shorts #ricardinho #timão",
-      "canal": "Corinthians Campeão",
-      "views": 20,
-      "likes": 2,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:43:30Z",
-      "duracao_s": 43,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=W8hLdqJFO34"
-     },
-     {
-      "id": "nsPPbZ9bW3M",
-      "titulo": "Ricardinho é o novo executivo de futebol do Corinthians! Bomba no Timão!",
-      "canal": "tudo é Corinthians!!!!",
-      "views": 8,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:46:19Z",
-      "duracao_s": 16,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=nsPPbZ9bW3M"
-     },
-     {
-      "id": "7uMkD94pAas",
-      "titulo": "AO VIVO SEGUNDA: RICARDINHO É O NOVO EXECUTIVO! E OS SALÁRIOS ATRASADOS? | NOTÍCIAS DO CORINTHIANS",
-      "canal": "Ruggiero TV",
-      "views": 0,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:40:53Z",
-      "duracao_s": 0,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=7uMkD94pAas"
-     }
-    ],
-    "consulta": "Corinthians Ricardinho executivo futebol",
-    "n_videos": 8,
-    "mais_de": false,
-    "views": 5565,
-    "top": [
-     {
-      "titulo": "RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS | CLUBE COMEÇA A REFORMULAÇÃO",
-      "canal": "Meu Timão",
-      "views": 4516,
-      "url": "https://www.youtube.com/watch?v=KEZroOJlvgU",
-      "publicado": "2026-12-08T00:04:23Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "RICARDINHO É O NOVO EXECUTIVO DO CORINTHIANS! Newcastle avança por Arthur Dias | GIRO 07/12",
-      "canal": "Bola Pro Mato Fc",
-      "views": 436,
-      "url": "https://www.youtube.com/watch?v=nqygYvU8bXg",
-      "publicado": "2026-12-07T23:30:11Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "Corinthians acerta contratação de Ricardinho como executivo de futebol para 2027",
-      "canal": "Rádio Bandeirantes",
-      "views": 321,
-      "url": "https://www.youtube.com/watch?v=RING9Wc80wk",
-      "publicado": "2026-12-07T23:42:33Z",
-      "do_canal": false
-     }
-    ]
-   }
-  },
-  {
-   "tema": "Em entrevista à RomárioTV, Ricardo Rocha, ex-zagueiro do Flamengo e da seleção brasileira, falou sobre André Jardine, possível novo técnico do Rubro-Negro. “O problema do André Jardine é que ele não é português. Eu conheço o Jardine na palma da m",
-   "categoria": "Técnico",
-   "clubes": [
-    "Flamengo"
-   ],
-   "foco": true,
-   "nota": 79.2,
-   "sinais": {
-    "busca": 70,
-    "aceleracao": 60,
-    "midia": 75,
-    "aderencia": 100,
-    "youtube": 100
-   },
-   "fator_categoria": 1.0,
-   "trafego_google": 0,
-   "busca_torcedor": "leonardo jardim",
-   "termos_trends": [],
-   "n_fontes": 5,
-   "n_manchetes": 6,
-   "assinatura": "jardi|flame|andre|tecni",
-   "ja_coberto": null,
-   "sugestao": {
-    "formato": "Opinião forte (60 a 90 s)",
-    "gancho": "2,5 milhões de visualizações em dois dias só sobre esse assunto. Eu vou direto no ponto que ficou de fora.",
-    "titulo_thumb": "TODO MUNDO VIU",
-    "pergunta_enquete": "Qual sua opinião: Em entrevista à RomárioTV, Ricardo Rocha, ex-zagueiro do Flamengo e da seleção brasileira,?",
-    "tecnica": "Dado",
-    "ganchos": [
-     {
-      "tecnica": "Dado",
-      "texto": "2,5 milhões de visualizações em dois dias só sobre esse assunto. Eu vou direto no ponto que ficou de fora.",
-      "thumb": "TODO MUNDO VIU"
-     },
-     {
-      "tecnica": "Conflito",
-      "texto": "Flamengo está perto de anunciar André Jardine como novo técnico. O técnico do Flamengo está contra o relógio: cada jogo agora é uma prova.",
-      "thumb": "QUEM TEM RAZÃO?"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Todo mundo culpa o técnico. Eu acho que o problema do Flamengo está em outro lugar.",
-      "thumb": "NÃO É BEM ASSIM"
-     },
-     {
-      "tecnica": "Pergunta aberta",
-      "texto": "Se o técnico do Flamengo cair amanhã, quem você colocaria no lugar?",
-      "thumb": "E AGORA, FLAMENGO?"
-     },
-     {
-      "tecnica": "Aposta",
-      "texto": "Minha aposta: essa história do técnico do Flamengo termina [SEU PALPITE]. Volta aqui e me cobra.",
-      "thumb": "MEU PALPITE"
-     }
-    ]
-   },
-   "manchetes": [
-    {
-     "titulo": "A possível chegada de André Jardine ao Flamengo pode trazer mudanças na maneira de a equipe jogar. Em análise ao ge, o jornalista e analista de desempenho, Rodrigo Coutinho destacou três características do treinador. Posse de bola, movimentação of",
-     "fonte": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XQ202bXZTSkx5MWdVS1Rxc3VUMVJCWWFJZ2Y0R0pndFpFMGptRXJycjFGbzRCTVlyR3AxR3N1akluMW1VMExidFFmblZpS1VMMEE?oc=5"
-    },
-    {
-     "titulo": "Em entrevista à RomárioTV, Ricardo Rocha, ex-zagueiro do Flamengo e da seleção brasileira, falou sobre André Jardine, possível novo técnico do Rubro-Negro. “O problema do André Jardine é que ele não é português. Eu conheço o Jardine na palma da m",
-     "fonte": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56dlZlLWFOOWZnR2FKdjJkeGJjQjFabHdnTG1mWFNOMkdJc2M2aXJMR0xnQzRyTWNkVWRyQzdxczJnZEd1QThVTmxJVm56OGFzN0E?oc=5"
-    },
-    {
-     "titulo": "Flamengo tem otimismo por acerto com André Jardine",
-     "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVktpWFNCV0FlREVtdHdTWXNfUWFPaDVfYUNjMWhxcTZ1UWN6WHZIYWVpaEk5YzF3WllqVzB2SGhfbV9QTXMxdlhwMU9oaE5ZQmJ1cnQ0M0F5SVhIYnlWQ3JIQlJacVU0eHdzcGRqMHFncFJqT0M0OU9hWUNoTzBLbTZWZ2hFYWgycWx4NlJMRjQybk1mR0lNdVFMUUpQM1BlMGREaW03bURiSDFxYk93eml6UTYxR2ExM2pxTU9Fb2xlSEtUZmtIUDhsQ3lWT0l3bUctbUJR?oc=5"
-    },
-    {
-     "titulo": "Conheça André Jardine, técnico favorito para assumir o Flamengo",
-     "fonte": "CNN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzk2eTNhVFFVa0tXYjljMEV4Z0U0V0JZUmd1eERfUXJKR1BWOXBTYXMwTG9vMjItRjI4U0xUYjRfZDUwZFNfX3RjWm5CR1BocTJERDdEbWdWU1RYaXRoRFRaRjJ4M0c1ZlNHRzZJVkxWR0V5MjlKclhKRXdMWmJ2LWFmQ0UtczVETW5neUVTSVppTThfVHkxZWM5dU1pZUpIUGowd2Z0ZWZQeFpBQW5iaWZ6YW5xcXBKV3c?oc=5"
-    },
-    {
-     "titulo": "Flamengo está perto de anunciar André Jardine como novo técnico",
-     "fonte": "ge",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ0Vrcm12OS00dGQwaFNQX3U3RjVVNU9tbnQtLWdEVEY4ZF9tLTZQdFVrcU1ZenlhRlV5Q1FETmFPbTlaX0lJR0tJM0RiM3NCd3pMUkZ4QWZJYTFhc216RHFoU3FuQUVOWHp6c1FXMUxyc1ZRd3B3TEtfdEdlNk1uZlVqUE5YTEp0Y2hjWHJjTVB2NHRSQnF1LS1qc2sxdXU1VTQtMDNMQzF3MVZJYUN5NmNNb3lNYTDSAbcBQVVfeXFMTUNFa3JtdjktNHRkMGhTUF91N0Y1VTVPbW50LS1nRFRGOGRfbS02UHRVa3FNWXp5YUZVeUNRRE5hT205Wl9JSUdLSTNEYjNzQnd6TFJGeEFmSWExYXNtekRxaFNxbkFFTlh6enNRVzFMcnNWUXdwd0xLX3RHZTZNbmZValBOWExKdGNoY1hyY01QdjR0UkJxdS0tanNrMXV1NVU0LTAzTEMxdzFWSWFDeTZjTW95TWEw?oc=5"
-    }
-   ],
-   "youtube": {
-    "amostra": [
-     {
-      "id": "Nwgu-xpGpV0",
-      "titulo": "MAURO CEZAR: \"Pra mim, o FLAMENGO CONTRATAR JARDINE e BARROCA é...\" VEJA A ANÁLISE!",
-      "canal": "Jovem Pan Esportes",
-      "views": 661641,
-      "likes": 12629,
-      "comentarios": 459,
-      "publicado": "2026-12-06T23:45:26Z",
-      "duracao_s": 1198,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Nwgu-xpGpV0"
-     },
-     {
-      "id": "s8mvqibzxiA",
-      "titulo": "Palmeirense reage com André Jardine no Flamengo ! #AndréJardine #FLAMENGO",
-      "canal": "Fanaticosporfutebol ",
-      "views": 372345,
-      "likes": 15615,
-      "comentarios": 387,
-      "publicado": "2026-12-06T01:11:22Z",
-      "duracao_s": 176,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=s8mvqibzxiA"
-     },
-     {
-      "id": "VafMpr52W3o",
-      "titulo": "MAURO CEZAR: \"ANDRÉ JARDINE é uma ESCOLHA RAZOÁVEL e que FAZ SENTIDO\"  #flamengo #futebol  #mengão",
-      "canal": "Cortes do Flamengo React",
-      "views": 230213,
-      "likes": 5777,
-      "comentarios": 233,
-      "publicado": "2026-12-06T02:35:04Z",
-      "duracao_s": 178,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=VafMpr52W3o"
-     },
-     {
-      "id": "pR73hAGPsFk",
-      "titulo": "O Flamengo fechou com Barroca, Rodrigo Caio e André Jardine, e a Nação não perdoou.",
-      "canal": "APITO FINAL",
-      "views": 153268,
-      "likes": 2983,
-      "comentarios": 141,
-      "publicado": "2026-12-06T00:37:17Z",
-      "duracao_s": 68,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=pR73hAGPsFk"
-     },
-     {
-      "id": "A1JirE9FwYU",
-      "titulo": "ANDRÉ JARDINE É O MELHOR NOME POSSÍVEL PARA O FLAMENGO EM 2027? | EQUIPE F",
-      "canal": "ESPN Brasil",
-      "views": 146399,
-      "likes": 1951,
-      "comentarios": 59,
-      "publicado": "2026-12-06T00:08:09Z",
-      "duracao_s": 1329,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=A1JirE9FwYU"
-     },
-     {
-      "id": "nhWXWHioQAE",
-      "titulo": "RENATO M. PRADO: \"ANDRÉ JARDINE é uma APOSTA no FLAMENGO e BARROCA GOSTO DELE\" #flamengo #futebol",
-      "canal": "Imperador da Nação React",
-      "views": 137711,
-      "likes": 3548,
-      "comentarios": 266,
-      "publicado": "2026-12-06T00:23:37Z",
-      "duracao_s": 177,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=nhWXWHioQAE"
-     },
-     {
-      "id": "-wIAtiAvNYg",
-      "titulo": "ANDRÉ JARDINE VEM AÍ ! GABIGOL QUER VOLTAR para o FLAMENGO ! ÁLVARO MONTORO no FLAMENGO ? E+",
-      "canal": "MEU MENGÃO REACT",
-      "views": 88562,
-      "likes": 2036,
-      "comentarios": 62,
-      "publicado": "2026-12-06T08:24:19Z",
-      "duracao_s": 1853,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=-wIAtiAvNYg"
-     },
-     {
-      "id": "Ir7w6Z0T8zM",
-      "titulo": "JARDINE É O NOVO TÉCNICO DO FLA? DE LA CRUZ DE SAÍDA DO CLUBE? | DEBATE AO VIVO COM MAURO CEZAR #332",
-      "canal": "S1 Live",
-      "views": 69083,
-      "likes": 5801,
-      "comentarios": 20,
-      "publicado": "2026-12-07T15:49:49Z",
-      "duracao_s": 6219,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=Ir7w6Z0T8zM"
-     },
-     {
-      "id": "G46ldNgKQsg",
-      "titulo": "COMBINA COM O FLAMENGO? VEJA COMO JOGAM OS TIMES DE ANDRÉ JARDINE | TREINADOR “REVELOU” LÉO ORTIZ",
-      "canal": "Venê Casagrande",
-      "views": 62925,
-      "likes": 3364,
-      "comentarios": 111,
-      "publicado": "2026-12-06T18:54:24Z",
-      "duracao_s": 535,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=G46ldNgKQsg"
-     },
-     {
-      "id": "CMXvAzg0ezw",
-      "titulo": "NA CARA!!! \"FLAMENGO DE 2027 VAI GANHAR TUDO\" ZUPAK ADMITE O MELHOR FLAMENGO É COM JARDINE",
-      "canal": "Portal do FLA OFC",
-      "views": 50617,
-      "likes": 490,
-      "comentarios": 41,
-      "publicado": "2026-12-06T15:55:44Z",
-      "duracao_s": 572,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=CMXvAzg0ezw"
-     },
-     {
-      "id": "yhioXbIaxeo",
-      "titulo": "RECEITA BILIONÁRIA no FLAMENGO é DESTAQUE na FORBES! ANDRÉ JARDINE VEM AÍ! VAI E VEM NO FLAMENGO",
-      "canal": "MEU MENGÃO REACT",
-      "views": 50551,
-      "likes": 1750,
-      "comentarios": 52,
-      "publicado": "2026-12-07T08:24:27Z",
-      "duracao_s": 1650,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=yhioXbIaxeo"
-     },
-     {
-      "id": "7dax8eOTONM",
-      "titulo": "JARDINE É A MELHOR OPÇÃO PARA O FLAMENGO? MENGÃO SEGUE NA BUSCA DE UM TÉCNICO!",
-      "canal": "Cortes da TNT Sports",
-      "views": 46865,
-      "likes": 1524,
-      "comentarios": 64,
-      "publicado": "2026-12-07T19:00:08Z",
-      "duracao_s": 607,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=7dax8eOTONM"
-     },
-     {
-      "id": "Vb36B4-MJ1s",
-      "titulo": "MIDIAS RIVAIS ESTÃO IMPACTADAS COM A CHEGADA DO BARROCA E ANDRÉ JARDINE NO FLAMENGO KKKK",
-      "canal": "Tradição Flamengo",
-      "views": 43742,
-      "likes": 585,
-      "comentarios": 17,
-      "publicado": "2026-12-06T08:00:02Z",
-      "duracao_s": 1060,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Vb36B4-MJ1s"
-     },
-     {
-      "id": "U079gWvjAyA",
-      "titulo": "🔴 JARDINE + BARROCA NO FLAMENGO: O NOVO PROJETO PARA 2027 VAI DAR CERTO?",
-      "canal": "Falso Nove",
-      "views": 42214,
-      "likes": 2954,
-      "comentarios": 124,
-      "publicado": "2026-12-06T16:21:48Z",
-      "duracao_s": 4571,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=U079gWvjAyA"
-     },
-     {
-      "id": "w_fJuo7B91o",
-      "titulo": "🚨 URGENTE! FLAMENGO AVANÇA POR YURI ALBERTO! 😱NÃO VEM MAIS? REVIRAVOLTA COM ANDRÉ JARDINE 🔴⚫",
-      "canal": "Fla Nação VVP / Flamengo",
-      "views": 39048,
-      "likes": 4518,
-      "comentarios": 179,
-      "publicado": "2026-12-07T10:00:11Z",
-      "duracao_s": 1151,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=w_fJuo7B91o"
-     },
-     {
-      "id": "ZPIPJ3kq6C4",
-      "titulo": "FLAMENGO SE MOVIMENTA PARA 2027! ANDRÉ JARDINE, VOLTA DE RODRIGO CAIO E BASTIDORES DA NOVA ESTRUTURA",
-      "canal": "DECO SRN",
-      "views": 38699,
-      "likes": 1908,
-      "comentarios": 9,
-      "publicado": "2026-12-06T02:11:24Z",
-      "duracao_s": 9121,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=ZPIPJ3kq6C4"
-     },
-     {
-      "id": "pPWUF3jDMjM",
-      "titulo": "ANDRÉ JARDINE JÁ CHEGA AO FLAMENGO \"DEMITIDO\" POR GRANDE PARTE DA TORCIDA DO FLAMENGO!",
-      "canal": "William Godoy",
-      "views": 37945,
-      "likes": 2366,
-      "comentarios": 491,
-      "publicado": "2026-12-06T15:40:16Z",
-      "duracao_s": 1124,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=pPWUF3jDMjM"
-     },
-     {
-      "id": "3_wtw0YN90U",
-      "titulo": "ANDRÉ JARDINE  CHEGANDO NO FLAMENGO! O QUE ESPERAR DE JARDINE NO FLA? DE LA CRUZ DE SAIDA?",
-      "canal": "Bruno Castanha",
-      "views": 35904,
-      "likes": 1905,
-      "comentarios": 21,
-      "publicado": "2026-12-07T00:51:11Z",
-      "duracao_s": 4995,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=3_wtw0YN90U"
-     },
-     {
-      "id": "KTEY1ul34WE",
-      "titulo": "🚨🔥 BARCA DO FLAMENGO! BETS DE VOLTA, MILHÕES PARA JARDINE E VENDA MILIONÁRIA DE LATERAL! 💰⚫🔴",
-      "canal": "Fla Nação VVP / Flamengo",
-      "views": 35362,
-      "likes": 3713,
-      "comentarios": 94,
-      "publicado": "2026-12-06T19:45:07Z",
-      "duracao_s": 1033,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=KTEY1ul34WE"
-     },
-     {
-      "id": "_cpOJmN44B4",
-      "titulo": "SEMANA DECISIVA PARA CONTRATAÇÃO DE ANDRÉ JARDINE! DE LA CRUZ NO PEÑAROL?",
-      "canal": "DECO SRN",
-      "views": 33214,
-      "likes": 1754,
-      "comentarios": 11,
-      "publicado": "2026-12-07T00:35:49Z",
-      "duracao_s": 9078,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=_cpOJmN44B4"
-     },
-     {
-      "id": "2A3VAxx8EH4",
-      "titulo": "André Jardine técnico do Flamengo #flamengo #palmeiras #futebol #brasileirão #andrejardine",
-      "canal": "FlaMais",
-      "views": 32637,
-      "likes": 1322,
-      "comentarios": 12,
-      "publicado": "2026-12-06T08:30:06Z",
-      "duracao_s": 25,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=2A3VAxx8EH4"
-     },
-     {
-      "id": "NTNrkBD6SXs",
-      "titulo": "ANDRÉ JARDINE NO FLAMENGO: FOI A ESCOLHA CERTA? MINHA ANÁLISE!",
-      "canal": "Falso Nove Comenta",
-      "views": 30443,
-      "likes": 1846,
-      "comentarios": 144,
-      "publicado": "2026-12-07T11:00:15Z",
-      "duracao_s": 1061,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=NTNrkBD6SXs"
-     },
-     {
-      "id": "hAz-XgOqY3o",
-      "titulo": "NÚMEROS IMPRESSIONANTES! VEJA A TRAJETÓRIA DE ANDRÉ JARDINE! TÉCNICO QUE NEGOCIA COM O #flamengo !",
-      "canal": "FLAZOEIRO",
-      "views": 28276,
-      "likes": 2198,
-      "comentarios": 48,
-      "publicado": "2026-12-06T01:19:39Z",
-      "duracao_s": 177,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=hAz-XgOqY3o"
-     },
-     {
-      "id": "V9TB6JQX45o",
-      "titulo": "André Jardine no Mengão! Foi uma boa escolha? Deixe sua opinião! #Flamengo #Jardine #SRN #mengão",
-      "canal": "Corneta da nação ",
-      "views": 23625,
-      "likes": 1234,
-      "comentarios": 15,
-      "publicado": "2026-12-06T12:55:57Z",
-      "duracao_s": 143,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=V9TB6JQX45o"
-     },
-     {
-      "id": "yI_W6gllEv0",
-      "titulo": "ANDRÉ JARDINE NO FLAMENGO: COMO JOGA O NOVO TÉCNICO? ENTENDA A TÁTICA",
-      "canal": "Falso Nove",
-      "views": 8866,
-      "likes": 1782,
-      "comentarios": 54,
-      "publicado": "2026-12-07T21:15:07Z",
-      "duracao_s": 2631,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=yI_W6gllEv0"
-     }
-    ],
-    "consulta": "Flamengo Jardine André possível",
-    "n_videos": 25,
-    "mais_de": true,
-    "views": 2500155,
-    "top": [
-     {
-      "titulo": "MAURO CEZAR: \"Pra mim, o FLAMENGO CONTRATAR JARDINE e BARROCA é...\" VEJA A ANÁLISE!",
-      "canal": "Jovem Pan Esportes",
-      "views": 661641,
-      "url": "https://www.youtube.com/watch?v=Nwgu-xpGpV0",
-      "publicado": "2026-12-06T23:45:26Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "Palmeirense reage com André Jardine no Flamengo ! #AndréJardine #FLAMENGO",
-      "canal": "Fanaticosporfutebol ",
-      "views": 372345,
-      "url": "https://www.youtube.com/watch?v=s8mvqibzxiA",
-      "publicado": "2026-12-06T01:11:22Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "MAURO CEZAR: \"ANDRÉ JARDINE é uma ESCOLHA RAZOÁVEL e que FAZ SENTIDO\"  #flamengo #futebol  #mengão",
-      "canal": "Cortes do Flamengo React",
-      "views": 230213,
-      "url": "https://www.youtube.com/watch?v=VafMpr52W3o",
-      "publicado": "2026-12-06T02:35:04Z",
-      "do_canal": false
-     }
-    ]
-   }
-  },
-  {
-   "tema": "Leonardo Jardim vai ao Ninho do Urubu e se despede do Flamengo: \"Meu muito obrigado\"",
-   "categoria": "Mercado da bola",
-   "clubes": [
-    "Flamengo"
-   ],
-   "foco": true,
-   "nota": 78.6,
-   "sinais": {
-    "busca": 70,
-    "aceleracao": 62,
-    "midia": 92,
-    "aderencia": 100,
-    "youtube": 81
-   },
-   "fator_categoria": 1.0,
-   "trafego_google": 0,
-   "busca_torcedor": "leonardo jardim",
-   "termos_trends": [],
-   "n_fontes": 8,
-   "n_manchetes": 9,
-   "assinatura": "jardi|flame|leona|despe",
-   "ja_coberto": null,
-   "sugestao": {
-    "formato": "React rápido (1 a 3 min)",
-    "gancho": "O Flamengo quer, mas do outro lado alguém está segurando. Essa queda de braço vai ter um perdedor.",
-    "titulo_thumb": "QUEM TEM RAZÃO?",
-    "pergunta_enquete": "Qual sua opinião: Leonardo Jardim vai ao Ninho do Urubu e se despede do Flamengo: \"Meu muito obrigado\"?",
-    "tecnica": "Conflito",
-    "ganchos": [
-     {
-      "tecnica": "Conflito",
-      "texto": "O Flamengo quer, mas do outro lado alguém está segurando. Essa queda de braço vai ter um perdedor.",
-      "thumb": "QUEM TEM RAZÃO?"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Leonardo Jardim vai ao Ninho do Urubu e se despede do Flamengo. Parece um grande negócio. Olhando de perto, não é bem assim.",
-      "thumb": "NÃO É BEM ASSIM"
-     },
-     {
-      "tecnica": "Pergunta aberta",
-      "texto": "Leonardo Jardim vai ao Ninho do Urubu e se despede do Flamengo. Se isso sair, quem perde espaço no elenco?",
-      "thumb": "E AGORA, FLAMENGO?"
-     },
-     {
-      "tecnica": "Aposta",
-      "texto": "Minha aposta é que essa novela do Flamengo termina [SEU PALPITE]. Guarda esse vídeo.",
-      "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Dado",
-      "texto": "39 mil visualizações em dois dias só sobre esse assunto. Eu vou direto no ponto que ficou de fora.",
-      "thumb": "TODO MUNDO VIU"
-     }
-    ]
-   },
-   "manchetes": [
-    {
-     "titulo": "Leonardo Jardim recusa três propostas após saída do Flamengo",
-     "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcW1xb0ZqUjFhWnNCdzNfWVRPZDN0MjdYTnNsMU1ybDNoYnpLZjZGaGNldWJjaHNROXFKaHdvdVc1cDFEdUxaS2d1cGNFRHV4SXBYTTdYaFJJMkhCdnJSaWFjNjhkbF9pMkt2ZmxlOXBYbjAwWFhsM2hLTEtxOUxjeTB6ZzZPUlJISFltWGluZlBmM29iTEdnbXNCLXlwUWJmM1lkcWZuckg0R1F5M0FaYkZ2TVNZYjRJeDhxcklmc214V21tcDZXVXdHclM3eF9LY2NlTmRjTXItRGZGOHNmODZzaw?oc=5"
-    },
-    {
-     "titulo": "Leonardo Jardim se despede do Flamengo: \"Meu muito obrigado\"",
-     "fonte": "Revista PLACAR",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjlHVFhjRjNSbHc0VE95SkVHN05mTElUSFlMeGFucFZ0QUtLdWdGUkJEMFc4NF9PTXFMc1cxdko4bzZFQUZ5RE96UzlZSmM5WFlDNEdaaWVycVZfbTFLVm9WbmZYX1l6a2lZamg3UERfS2tnT2lxQ2VESzUxVkd3a1dnX0tiRF9FTm5GdTJKdnVtQ2dtM2czNHZOdw?oc=5"
-    },
-    {
-     "titulo": "Léo Pereira comenta saída de Leonardo Jardim do Flamengo após título: ‘Filosofia do clube’",
-     "fonte": "Estadão",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUWc5cXR1eVR3SHRRX2l1UmFLeEZtNFlFcEl2TGVQeFo3aXdYVmV5YlN0SU5FOW82VGg3T0tzYlVxQ2MzUTd1SXNzb3N2R0dmY2NJc1k3bjdMZGR4Z1lzSl9jWTFDT0hfcU9YckNHQzREMl8yMWJydFZrU2F5UnlVd0ZnNnpCVTBNdHc3MHlXZ0FoZzF1VFJQbC0yUmo5RUtxMl9NMjB2WmkxYmc0NXJfUHlpLTR5V0lLT0tCYXFmUWNVOGx6YmF3RnJHMllLN1g4TWVZdkRxSQ?oc=5"
-    },
-    {
-     "titulo": "Leonardo Jardim se despede do Flamengo e relembra títulos pelo clube",
-     "fonte": "Metrópoles",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQei0zN2duejRWSG9XQUw3elgxSEdKWVJ0SF9EWW1GcnBSdnl4Z0plUUJROXNXVkVVU0VkMU5wVUFGU3NrNDZSOHRNLWVWNUVkMnQzMWtzc0tqZGV0Tk5QYlBiRkQ3dlNjek1sQVlOZTRoNXVtRFhnZS1PUHRIOWdhWXNsbktkandDX2lScnJnNmRRZ3JCMFNkY1Noem9rWV9ncF90OWFFbw?oc=5"
-    },
-    {
-     "titulo": "Leonardo Jardim vai ao Ninho do Urubu e se despede do Flamengo após saída. Veja vídeo",
-     "fonte": "Diário da Manhã",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS0RIenNrN21RWVdzc000S3NGV3dOZ2loTFFCa3h4UlpYUUdmQjJUQ3BnYi1KYkRBU2NxMkxBUUNOWWhtcDVVV0VBa09BVVVkX3BKT1VBSV95aHBDR0poYi0yaTA1NXRVTEI4TEZWT0R3TnVIQ3VkNWJ6QWRYbngxeWVZbWZPaHFrcGhjQ0VJc0tkODlxV3lXTEw5M09PNHhaSXpEOXhUbUYzR0hzQWJ6TTVKTFd3Yzg?oc=5"
-    }
-   ],
-   "youtube": {
-    "amostra": [
-     {
-      "id": "O0Ucj-4PMLY",
-      "titulo": "Leonardo Jardim foi ao Ninho do Urubu se despedir do Mengão e em especial aos funcionários do Clube!",
-      "canal": "Flamenguista Realista",
-      "views": 11911,
-      "likes": 438,
-      "comentarios": 14,
-      "publicado": "2026-12-07T16:22:27Z",
-      "duracao_s": 17,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=O0Ucj-4PMLY"
-     },
-     {
-      "id": "bVir9qN3UGk",
-      "titulo": "LEONARDO JARDIM SE DESPEDE DO FLAMENGO; O QUE FALTA PARA O ANÚNCIO DE ANDRÉ JARDINE?",
-      "canal": "UOL Esporte",
-      "views": 9409,
-      "likes": 228,
-      "comentarios": 2,
-      "publicado": "2026-12-07T18:53:37Z",
-      "duracao_s": 1071,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=bVir9qN3UGk"
-     },
-     {
-      "id": "FuA8zVyKjcc",
-      "titulo": "LEONARDO JARDIM SE DESPEDE  FLAMENGO! DESAFIOS PARA JARDINE NO FLAMENGO! PALMEIRAS TETRA VICE DO FLA",
-      "canal": "Wesley FLA 12",
-      "views": 5000,
-      "likes": 307,
-      "comentarios": 11,
-      "publicado": "2026-12-07T20:07:46Z",
-      "duracao_s": 1057,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=FuA8zVyKjcc"
-     },
-     {
-      "id": "yzMBYusVLTo",
-      "titulo": "“FOI UM PRAZER”:\nLeonardo Jardim se despede do Flamengo #Shorts",
-      "canal": "TMC Esporte",
-      "views": 1815,
-      "likes": 68,
-      "comentarios": 0,
-      "publicado": "2026-12-07T19:33:58Z",
-      "duracao_s": 19,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=yzMBYusVLTo"
-     },
-     {
-      "id": "cHcUoCH81fI",
-      "titulo": "LEONARDO JARDIM SE DESPEDE DO FLAMENGO E AGRADECE A TORCIDA E FUNCIONÁRIOS DO CLUBE",
-      "canal": "Canal do Emershow",
-      "views": 1673,
-      "likes": 101,
-      "comentarios": 4,
-      "publicado": "2026-12-07T16:47:56Z",
-      "duracao_s": 18,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=cHcUoCH81fI"
-     },
-     {
-      "id": "-umPXlJ8I1w",
-      "titulo": "FLAMENGO: LEONARDO JARDIM SE DESPEDE E ANDRÉ JARDINE FICA PERTO DO ANÚNCIO",
-      "canal": "UOL Esporte",
-      "views": 1604,
-      "likes": 35,
-      "comentarios": 0,
-      "publicado": "2026-12-07T20:55:21Z",
-      "duracao_s": 176,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=-umPXlJ8I1w"
-     },
-     {
-      "id": "8lXzQrj_P3g",
-      "titulo": "🥹 JARDIM SE DESPEDE DO FLAMENGO!",
-      "canal": "Rodrigo Ramos RN",
-      "views": 1174,
-      "likes": 50,
-      "comentarios": 3,
-      "publicado": "2026-12-07T17:00:05Z",
-      "duracao_s": 18,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=8lXzQrj_P3g"
-     },
-     {
-      "id": "2fCk6W5hfrI",
-      "titulo": "Léo Jardim se despede do Flamengo. #flamengo",
-      "canal": "Luva Rubro Negro",
-      "views": 1103,
-      "likes": 22,
-      "comentarios": 0,
-      "publicado": "2026-12-07T16:42:10Z",
-      "duracao_s": 17,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=2fCk6W5hfrI"
-     },
-     {
-      "id": "yPIbrrFxI5U",
-      "titulo": "Leonardo Jardim usou as redes sociais para se despedir do Flamengo #Flamengo #Futebol",
-      "canal": "Alma do Esporte",
-      "views": 1097,
-      "likes": 32,
-      "comentarios": 0,
-      "publicado": "2026-12-07T17:12:02Z",
-      "duracao_s": 18,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=yPIbrrFxI5U"
-     },
-     {
-      "id": "wdjbLGxNmE4",
-      "titulo": "FIM DE CICLO! Leonardo Jardim voltou ao Ninho para se despedir do Flamengo!",
-      "canal": "DUZ FUT",
-      "views": 1089,
-      "likes": 39,
-      "comentarios": 3,
-      "publicado": "2026-12-07T19:16:14Z",
-      "duracao_s": 41,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=wdjbLGxNmE4"
-     },
-     {
-      "id": "bqRsrKhkX_g",
-      "titulo": "LEONARDO JARDIM SE DESPEDE E JÁ RECUSOU 3 PROPOSTAS?",
-      "canal": "Fla Informa",
-      "views": 835,
-      "likes": 25,
-      "comentarios": 1,
-      "publicado": "2026-12-07T19:20:41Z",
-      "duracao_s": 54,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=bqRsrKhkX_g"
-     },
-     {
-      "id": "J_S0K5pKwMA",
-      "titulo": "Leonardo Jardim vai ao Ninho do Urubu e se despede oficialmente do Flamengo #Shorts",
-      "canal": "Camisa 10 - Canal",
-      "views": 758,
-      "likes": 16,
-      "comentarios": 1,
-      "publicado": "2026-12-07T19:30:39Z",
-      "duracao_s": 38,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=J_S0K5pKwMA"
-     },
-     {
-      "id": "w4XXSrIMGiA",
-      "titulo": "Campeão... e foi embora! 😱 Leonardo Jardim se despede do Flamengo #futebol #gremio #flamengo #soccer",
-      "canal": "BolaDividida",
-      "views": 659,
-      "likes": 22,
-      "comentarios": 0,
-      "publicado": "2026-12-07T20:30:32Z",
-      "duracao_s": 37,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=w4XXSrIMGiA"
-     },
-     {
-      "id": "ppa6SZOBq8I",
-      "titulo": "Jardim volta ao Ninho e se DESPEDE do Flamengo: 'Meu muito obrigado'",
-      "canal": "Diário Rubro-Negro",
-      "views": 621,
-      "likes": 14,
-      "comentarios": 0,
-      "publicado": "2026-12-07T17:03:20Z",
-      "duracao_s": 43,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=ppa6SZOBq8I"
-     },
-     {
-      "id": "sCdfxKAcX48",
-      "titulo": "Leonardo Jardim se despede do Flamengo em vídeo nas redes sociais",
-      "canal": "Leia Esporte",
-      "views": 66,
-      "likes": 1,
-      "comentarios": 0,
-      "publicado": "2026-12-07T22:38:59Z",
-      "duracao_s": 21,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=sCdfxKAcX48"
-     },
-     {
-      "id": "V80B4xiQCOE",
-      "titulo": "CHEGOU A HORA DO ADEUS! LEONARDO JARDIM SE DESPEDE DO FLAMENGO NO NINHO DO URUBU!",
-      "canal": "FLAJÁ",
-      "views": 52,
-      "likes": 10,
-      "comentarios": 0,
-      "publicado": "2026-12-07T21:38:17Z",
-      "duracao_s": 106,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=V80B4xiQCOE"
-     },
-     {
-      "id": "ooMfotdKVl0",
-      "titulo": "LEONARDO JARDIM DESPEDE DO FLAMENGO! SAIU DO MENGÃO! 🚨⚫️🔴",
-      "canal": "Plantão Fut",
-      "views": 1,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T17:12:49Z",
-      "duracao_s": 18,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=ooMfotdKVl0"
-     },
-     {
-      "id": "7GhFIK_YYiU",
-      "titulo": "Atitude rara! Leonardo Jardim foi ao Ninho agradecer os funcionários! ❤️🖤",
-      "canal": "Lucas Galileu ",
-      "views": 1,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T18:23:19Z",
-      "duracao_s": 18,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=7GhFIK_YYiU"
-     },
-     {
-      "id": "0bIxRyCxQTQ",
-      "titulo": "Palmeiras pode arrecadar mais que o Flamengo em 2026? Jardim se despede | Flamengo 247",
-      "canal": "Flamengo 247 - Notícias sobre o Mengão",
-      "views": 0,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T18:18:36Z",
-      "duracao_s": 67,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=0bIxRyCxQTQ"
-     },
-     {
-      "id": "iBnNx5Y9LZU",
-      "titulo": "ELE FOI AO NINHO HOJE, RECOLHEU TUDO E REPETIU A MESMA HISTÓRIA NO BRASIL! 😱🚨 #flamengo #shorts",
-      "canal": "Pulso da nação",
-      "views": 0,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T21:30:35Z",
-      "duracao_s": 36,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=iBnNx5Y9LZU"
-     }
-    ],
-    "consulta": "Flamengo Leonardo Jardim despede",
-    "n_videos": 20,
-    "mais_de": false,
-    "views": 38868,
-    "top": [
-     {
-      "titulo": "Leonardo Jardim foi ao Ninho do Urubu se despedir do Mengão e em especial aos funcionários do Clube!",
-      "canal": "Flamenguista Realista",
-      "views": 11911,
-      "url": "https://www.youtube.com/watch?v=O0Ucj-4PMLY",
-      "publicado": "2026-12-07T16:22:27Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "LEONARDO JARDIM SE DESPEDE DO FLAMENGO; O QUE FALTA PARA O ANÚNCIO DE ANDRÉ JARDINE?",
-      "canal": "UOL Esporte",
-      "views": 9409,
-      "url": "https://www.youtube.com/watch?v=bVir9qN3UGk",
-      "publicado": "2026-12-07T18:53:37Z",
-      "do_canal": false
-     },
-     {
-      "titulo": "LEONARDO JARDIM SE DESPEDE  FLAMENGO! DESAFIOS PARA JARDINE NO FLAMENGO! PALMEIRAS TETRA VICE DO FLA",
-      "canal": "Wesley FLA 12",
-      "views": 5000,
-      "url": "https://www.youtube.com/watch?v=FuA8zVyKjcc",
-      "publicado": "2026-12-07T20:07:46Z",
-      "do_canal": false
-     }
-    ]
-   }
-  },
   {
    "tema": "Pentacampeão: Palmeiras vence o Grêmio e conquista a Copa do Brasil",
    "categoria": "Jogo e resultado",
@@ -1445,32 +198,44 @@
     "Grêmio"
    ],
    "foco": true,
-   "nota": 77.0,
+   "nota": 89.4,
    "sinais": {
-    "busca": 65,
-    "aceleracao": 50,
+    "busca": 75,
+    "aceleracao": 36,
     "midia": 100,
     "aderencia": 100,
     "youtube": 96
    },
    "fator_categoria": 1.149,
    "trafego_google": 0,
-   "busca_torcedor": "palmeiras e grêmio",
+   "busca_torcedor": "ranking dos campeões da copa do brasil",
    "termos_trends": [],
-   "n_fontes": 19,
-   "n_manchetes": 22,
-   "assinatura": "brasi|gremi|copa|palme",
-   "ja_coberto": {
-    "titulo": "GRÊMIO  X  PALMEIRAS - FINAL",
-    "url": "https://www.youtube.com/watch?v=LepbXXqOJtY"
-   },
+   "n_fontes": 23,
+   "n_manchetes": 28,
+   "assinatura": "palme|brasi|copa|penta",
+   "ja_coberto": null,
    "sugestao": {
     "formato": "Corte da live com a reação (30 a 90 s)",
-    "gancho": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. O placar diz uma coisa. O jogo, visto de perto, diz outra.",
-    "titulo_thumb": "NÃO É BEM ASSIM",
+    "gancho": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. Eu aposto que esse resultado vai pesar lá na frente. Você concorda?",
+    "titulo_thumb": "MEU PALPITE",
     "pergunta_enquete": "Qual sua opinião: Pentacampeão: Palmeiras vence o Grêmio e conquista a Copa do Brasil?",
-    "tecnica": "Contradição",
+    "tecnica": "Aposta",
     "ganchos": [
+     {
+      "tecnica": "Aposta",
+      "texto": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. Eu aposto que esse resultado vai pesar lá na frente. Você concorda?",
+      "thumb": "MEU PALPITE"
+     },
+     {
+      "tecnica": "Dado",
+      "texto": "521 mil visualizações em dois dias só sobre esse assunto. Eu vou direto no ponto que ficou de fora.",
+      "thumb": "TODO MUNDO VIU"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. Quem venceu comemora; quem perdeu tem uma conta para acertar.",
+      "thumb": "PALMEIRAS x GRÊMIO"
+     },
      {
       "tecnica": "Contradição",
       "texto": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. O placar diz uma coisa. O jogo, visto de perto, diz outra.",
@@ -1480,49 +245,34 @@
       "tecnica": "Pergunta aberta",
       "texto": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. O que esse resultado muda daqui para frente?",
       "thumb": "E AGORA, PALMEIRAS?"
-     },
-     {
-      "tecnica": "Aposta",
-      "texto": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. Minha aposta: depois desse jogo, [SEU PALPITE]. Me cobra depois.",
-      "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Dado",
-      "texto": "521 mil visualizações em 48 horas. Todo mundo falou disso; quase ninguém explicou o principal.",
-      "thumb": "TODO MUNDO VIU"
-     },
-     {
-      "tecnica": "Conflito",
-      "texto": "Palmeiras vence o Grêmio e conquista a Copa do Brasil. Quem venceu comemora; quem perdeu tem uma conta para acertar.",
-      "thumb": "PALMEIRAS x GRÊMIO"
      }
     ]
    },
    "manchetes": [
+    {
+     "titulo": "Palmeiras pentacampeão da Copa do Brasil ganha pôster",
+     "fonte": "Tribuna Online",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcTZUM0xfMk8zU3BWaUNxTlJFYWZsNDZCY1paLWV5ZVRta1RyWHBMVFZ1eXpWY1ZzZUxHOXBpRHNFaGN0WUZjd1FQa3hkUG9nMkJKanFPTHV4VVpMdDFscTBqWGJ3amo3QXd0VFRBcURkS0dteUJYVzdObHlqRC1hWnZTUmFIMDZ5Q09ueQ?oc=5"
+    },
     {
      "titulo": "Palmeiras vence o Grêmio em Brasília e é penta da Copa do Brasil",
      "fonte": "Diário de São Paulo",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BaklHT1FwZmZqT3lJWkdNbzcwWUxFajNLQ2stbE12d1VlZVIyeHJaOVZlNnhDeXp4cHlibTdNcDg4VGphd2M2R2FGV293YUg3dUNlbTZnQmo0eUl2M0dKOHFxNUwtNHByd3gxZV9HaWdxQVhRa0HSAXtBVV95cUxQZmplRVJ3dmZVUnpCTlJ6T2oxbGk5WnVCNDNKN1JUZ2daMlFhUTc3NnQ3TmRycnNzVlU4TVlDd0ZabE9kOVN4azhfQkJxeWRuamFZMDBGYVJKNWxDR2lCVE9mNlBtWFNBQ2E3MXlXS1pSbGlDRUpJY1ZuR3c?oc=5"
     },
     {
-     "titulo": "Grêmio suspende torcedor acusado de racismo na final da Copa do Brasil",
-     "fonte": "365Scores",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUlHTVh4T1ZBV1JGemJ0UzEzSHFYNHJyX2VFVjhVc1diVEdaeEw2UnVCeEo4eXVLelh4SS1PSlpIM2R1R092U3ZYN2Z2YTdPVHRwUmgxWHg5eHJ6MTBLZ3Q1MHhvcF80UzQ1UFVTdVJ2Y2RZSXU0MC1fUU02Tks0U3hvUEk3ZTduVFVzSTZB?oc=5"
+     "titulo": "Com cinco títulos da Copa do Brasil, Palmeiras entra para grupo seleto",
+     "fonte": "Agência Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXIwa1ZINWJYYXBVUFIzQV9JbVRkTjJZOW9Jc2dEZ3R2SlNmc1ZDdV9FOWpHdWRKYmd2OXp3TTZKazVINjROeEQxaC12Q1NxTjhFd0ZIT2l4WUVmZDR5ekFqNHRtUTRsUF92YkZjaDY4SzIxbGRXdncwR1Jlb25paDBia21RSVRUaDRTNGRUWGtkNWFkX2pmcmRkY1FNczRHNVNhVjEyb3E3a1NVb2xrWVFrS2tlbGlVLUpQS1pDamhUU0tWSDZYLTNxSkRkS0ZBQ2RiZ2tjWWJxclBpSUY4Xw?oc=5"
     },
     {
-     "titulo": "Grêmio identifica suspeito de racismo na final da Copa do Brasil",
-     "fonte": "Esportes Brasília",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUjI5NkhJbGtXUG5PQk1VNW1ibFptUzZhZkVwcGNOdFM2NzN4M0Ffbi0tY1BETVlmN09qSlF6ZGlCX3dGM2hBd2Z4T0ZPWEwtM0Y3eGlBMXRVM1RDeUhMcmV2ZG5sQjRnOE81MGhJRjRzNThKWmVuXzd5Q3BBRDBoMjJfMDlEa0E2UjlGclZmUHhlcTQtNG54NjVuZ05VX0RSdzZjWWxpUmhOclhJRURjeUQ0dXhBVUNKY01NdXNlU2N5ZEdUdWFFU1JpYTBZT3I1LXI0X0xSb2JlTTJXVjNNcEswZHk?oc=5"
+     "titulo": "Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil; veja o ranking",
+     "fonte": "Exame",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXhNQ2Znd3p5RHVVdGE4alhkbjNZS1VXemgyWV95ZDNtR1dVanpCa3pscmpLTHhfMExncGVlRGZyRThVcmpVOFEta0hHZE5yR0JUa1dfNnQwclRma2R2WTRNejB0Smh3ZlNyNjZqSThxQ3FPU0RlS3NieVdlZ3VRWnliT3J3a1BpODRJWENuY3Q4VjdnOXBRY0xqUHJ3Sk1mcXQySVkxU2tKblFHWTNweTBxSFpURElRQUE?oc=5"
     },
     {
-     "titulo": "Confira o valor milionário que o Grêmio recebe com o vice da Copa do Brasil",
-     "fonte": "Correio do Povo",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS2ZnNVE4OUd5c01yWHBwYVo2ZlFhTWg0dXNyUWxQd0ZBWF9RbjNuSjRjUlFTZnJZVm10UTVUSVVLbVl1QjZlZUtLWjhSMTRvUFV5UWMyMXdoTG90b1dnRUd2Wk1YUmVzbDFUanRTRjNxRUxqYlFVZnVnbWlfU0dGLUxQME5BNTRtWGRpVHJYbVlSZURGWXgwTXMyM1hRdWtpM2cwT3lkTkxMSlJ1cEIxUHVZeXNOTFBmTWpzRGx5OW9BbF9Lc2dDbUprLXhOTy1BUTU5a29n?oc=5"
-    },
-    {
-     "titulo": "Grêmio perde para o Palmeiras e fica com o vice da Copa do Brasil",
-     "fonte": "Jornal - Folha Popular",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS1pJR3E5bGt5WWs3ZjdNRGRSbzd2aEw0N3VvR3o5d3JNeDFSQ3QtMVFXbDk3SGQxalVRVUozazBDSkt1VHh2YXhkVy12QWdfanZQY0p6TkxyaU90dTRTUW43SDJYR0txdmxKTDdpQ29qaGdiT1R3c2RWVU1ycTN2X1QxXzZnYVlKOFAtaWppSm42NkZCY0tBV0t6M2hfWVZoNXQxemlGTko3bDRiRmJBMEJ1NA?oc=5"
+     "titulo": "Após título da Copa do Brasil, Palmeiras embarca rumo ao Catar para a Copa Intercontinental",
+     "fonte": "Blog do Márcio Rangel",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOal9RUXljZUFqVUxOQUhQcTdZNzZ2X1lwZEh6QnJjTWxCbktlbWFRMDJZNEJiZGxqeUJjQm41bVZXSXFVM2U4eVBHeHRPUmhQY04yT0lOZFpQUlRXYkZQa21GS09LejdLMjlPaGt0T0FrS2ZrVlZhaHRqT2o4SVVlU0d0NF9mQUQzMmNXQkRaY0xnU0R5OV9hZUl3U2dzeks5ZXFVRndZTVdNUEF0TTB6WWIzQjNiY2tUUkZiaW1IUGlDNFlsWXlqNHFKTWR4eUF5T3c?oc=5"
     }
    ],
    "youtube": {
@@ -1861,408 +611,1315 @@
    }
   },
   {
-   "tema": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F",
+   "tema": "Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental",
    "categoria": "Jogo e resultado",
    "clubes": [
-    "Palmeiras",
-    "São Paulo"
+    "Palmeiras"
    ],
    "foco": true,
-   "nota": 73.4,
+   "nota": 81.6,
    "sinais": {
-    "busca": 65,
-    "aceleracao": 60,
-    "midia": 58,
+    "busca": 40,
+    "aceleracao": 48,
+    "midia": 92,
     "aderencia": 100,
-    "youtube": 43
+    "youtube": 96
    },
    "fator_categoria": 1.149,
    "trafego_google": 0,
-   "busca_torcedor": "sub-17 do palmeiras",
+   "busca_torcedor": "palmeiras campeão da copa do brasil",
    "termos_trends": [],
-   "n_fontes": 3,
-   "n_manchetes": 4,
-   "assinatura": "pauli|palme|jogo|paulo",
+   "n_fontes": 8,
+   "n_manchetes": 10,
+   "assinatura": "palme|flaco|onibu|perde",
    "ja_coberto": null,
    "sugestao": {
     "formato": "Corte da live com a reação (30 a 90 s)",
-    "gancho": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
-    "titulo_thumb": "E AGORA, PALMEIRAS?",
-    "pergunta_enquete": "Qual sua opinião: Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F?",
-    "tecnica": "Pergunta aberta",
+    "gancho": "459 mil visualizações em 48 horas. Todo mundo falou disso; quase ninguém explicou o principal.",
+    "titulo_thumb": "TODO MUNDO VIU",
+    "pergunta_enquete": "Qual sua opinião: Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental?",
+    "tecnica": "Dado",
     "ganchos": [
      {
+      "tecnica": "Dado",
+      "texto": "459 mil visualizações em 48 horas. Todo mundo falou disso; quase ninguém explicou o principal.",
+      "thumb": "TODO MUNDO VIU"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental. Dentro de campo acabou. Fora dele, a discussão está só começando.",
+      "thumb": "QUEM TEM RAZÃO?"
+     },
+     {
+      "tecnica": "Contradição",
+      "texto": "Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental. Todo mundo vai olhar o resultado; eu vou mostrar o que ele esconde.",
+      "thumb": "NÃO É BEM ASSIM"
+     },
+     {
       "tecnica": "Pergunta aberta",
-      "texto": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
+      "texto": "Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental. Foi mérito de quem venceu ou erro de quem perdeu?",
       "thumb": "E AGORA, PALMEIRAS?"
      },
      {
       "tecnica": "Aposta",
-      "texto": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F. Aposto que pouca gente entendeu o tamanho disso. Me cobra no fim da temporada.",
+      "texto": "Flaco López perde ônibus do Palmeiras antes de ida para o Intercontinental. Minha aposta: depois desse jogo, [SEU PALPITE]. Me cobra depois.",
       "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Conflito",
-      "texto": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F. Nem todo mundo no Palmeiras vai gostar disso, e eu vou explicar por quê.",
-      "thumb": "PALMEIRAS x SÃO PAULO"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F. Parece notícia pequena. Não é.",
-      "thumb": "NÃO É BEM ASSIM"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "CHOQUE-REI VALE VAGA NA FINAL DO PAULISTÃO FEMININO! 🔴⚪⚫ São Paulo e Palmeiras abrem a semifinal do Paulistão Feminino 2026 nesta quinta-feira (10), às 19h, no Brinco de Ouro, em Campinas. A entrada é gratuita, com retirada de ingressos p",
-     "fonte": "Instagram",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoLUFoeVhfWmE3M1MxQ2xVeGRtOVFNNjJ1Wnl2OEFzQnBZRFpwZE1mcFdIcEdDZ0xHc21tZExBS1BpeHVOa2RxOUF2WmRVekg5bnc?oc=5"
+     "titulo": "Palmeiras tem dia decisivo antes de estreia no Intercontinental",
+     "fonte": "iG Esportes",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUmFDT1JUakZ4Ui13cUZZM0JjWVc4a3hwakNBclBxR3ZodmRBS1Z4Nm5BTENVSGIwX0FQTkRBejVXRlZCTFN0ekJVVGMzdnJkb1hIdVdBUUwtaU8tX0xJd01TNk16MUpwdmZnNGhIUWRPODZaSzV2Q2JocXVYTlB6TkZoVjhrRUxZZzNWLUF5VndDU2pYUWtjVzE2cmdfbk1yTC1WbmN30gGrAUFVX3lxTE00R1pGcUhfTkprd1FOY29RMml0eVBxc19lT3c0WndZejlMMlNvWUJtX3U5dWpmbzA3a24ycFRiWFlTQlhfSFEtU1pscTVWNmdfa0RlMzR2YnBoX0RpcFZoRkxhczczcktDNHlwYlhkS0ZKaEkxY1Z6TlN3OElxR2RHTGl3MF9MenZTT012WkQzY2NMdS1remV1U3piOTJLTEppVU10ZTVzUGhwMA?oc=5"
     },
     {
-     "titulo": "Palmeiras visita São Paulo em jogo de ida da semifinal do Paulistão F",
-     "fonte": "Palmeiras",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUs0aWJhUV8yX1ZFZnV6Qm04R3FMN0pid2pGb0F4QU5qelZMd01CenJubEVER1ZiYklrQjdfenl2TzcyTEhjZTNQMHh5d2FwSnZPS1psN2Z1V21ENXIwMVRxc2xPbVFKdEVucFUtUUlUdmdiTWdjOURhVlZNRkowQmEzQ0NEY1hzUnZjbUVyQ2oxcl8tS3hXamRfVzRkVDBvbHU5eW1iQQ?oc=5"
+     "titulo": "Palmeiras usa tecnologia para driblar fuso e desgaste antes do Intercontinental",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeDZFaDdTRG4tTUZDa2JMWG9yVWtZeGpLQWdnU1MtUEQ1ZHJBWW4xbkRYZGpnU2JTV3FOblJJd2JBQ3paZ3ZjLXU5aFRrZFZ1MmpVM1VvZ2lGRlNfSEVlRmpmV2tndXRRMUxQLUkxYnRGeWVtcGRPVEx6a3hyVTRLblJ3S09FVjRRN2pLYzdUOFVZUnB0ZlNBbG4wVzNEQlpTSHhTM3VLaVoxT0J3N2JjV2MwNlFwdzE1V2ZiUndhd3JMNVVKY01BdEE2U1NnbTdJcnRxdndrSUF5ZDVrcXBxNUlLa9IB8gFBVV95cUxONUJTU2lIM2Q5dGF5NDN3eTFmTmhFWXJzLXZna1JIR24wVGhxTVlNWVJJMjVNWEp3alFTR2tsb0wyNFNBZTVGQjNlN0NRelU3UmM0TTNkRUJBY25FS0gxVDJRZmpUV2RVcjZTb05zMElVR0ZzVjVXYUk3OGFYYWhXNTRRVWozXzVpcGh1dGlBWHVTQU1yU21oRllrQnN6RVBNV2dneks4YlRJRGNybjBYOHVTSVd2MFg4VlRoVFBpZGdtYS1ZYkx1bU9Jb2tvcWR1N0tmUllVQWFEUjFmdmtGVHB6SnU2NDEzYlFvd204d3RHQQ?oc=5"
     },
     {
-     "titulo": "Verdão empata sem gols com Red Bull Bragantino no jogo de ida da final do Paulista Sub-11",
-     "fonte": "Palmeiras",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVFVzWFQxUm9Mal9qYlRSc1ZMMy1kdG1pVUlPeGhfdS1fbXJBTXpZS0VxNGZOR1hpQTVzeXNoam5wMy1vTnZmdUNXN2pYV2h1T25vQnBvOEY4OEtPcEZnZ0lfUkcxNmxFWEdZU3lzMm9fYmVoMS1fNFlrdkhmNzNVVGdxNEZKX2VnRzNGdXdURXV2c2M4YnkyWVpCUjdaR2F4UDhXcDdvWGM0cHdMRVJNV0ZPbFFPVEZaM2VhalNFbzVDZw?oc=5"
+     "titulo": "Flaco López vive imprevisto antes de embarque do Palmeiras para o Catar",
+     "fonte": "CartaCapital",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM3I2d19MN19qLWFYTzhIUHdsNS01NTV5c2ViZ0V0UElVNzJsTFhKbGFBRl9aM3k3UXVYc0kwLWYyNFAwaTZFSHZjX084RkpKZDhSZmZKd0JNV0kzeXZRRGFqZDNlOXVEeklqdjNwQWhLYXQxWnpTN255V0J5REhkbXNrSG5fSk1TMW9NT3haSkcwcUZOc181NjZ5QnJCdDZiOGx5T21xRHgxa0xmWmc2U1RR?oc=5"
     },
     {
-     "titulo": "Palmeiras x São Paulo: jogo de volta da semi do Paulistão F terá ingressos gratuitos",
-     "fonte": "Gazeta Esportiva",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVR3RFBwNDhvOGVqYzI5YnlHRDVwdm1QUnVPVmJZTVVLajFQLS11cEh3c1RYVF9DLWFNTDBmbnNlYVBkZEpaSm9Ga2VDZnpjMV9Scm1tdkhxMEhZU3ozbVZubTBrS3VYMWFUdUxRN1I5RnZ6ZnlwVzE2TkZmUUw4VGhuTmZzSzN1NFRzLTlWVElIdmNCOTJfOUJJQUpPd1JXSDRveEtzZEs4bmVkWlZrZmtwM2dfMEdmZFlHRjh6cWVMUVd0LWhQMDA5UEZWZ9IB0wFBVV95cUxQSkZFaW91N0N3YS1Ta2p6dVlheHdTa3FtQ0RrQU1jemhpUkVwTUJZUmgxRXhLbFZ1Y0kxZWVwRFlza3dBTFFwZHR3dW5kM0JxTzFfMTVSeTE2anBuWDR0UllnUm51azd1YlI3VkJVN3hFM0g5ZnlRWkdIbWxtU0Zqd3pHNmRiVHZqSnZKYWw1T2NObjJQOXA0bWRYVUF4T1czWXVPNGNoVktDUDZJaUNUM0E3cEozUWlqOS1SNmtVOEtiSWxQaUFJRk55dnNtaXFrdXhB?oc=5"
+     "titulo": "Intercontinental: Palmeiras tem Flaco 'perdido', novidade na lista e logística de Leila",
+     "fonte": "LANCE!",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTmFURmdlTzd5TERLSHRkZmpOOTd0R1FSM0Z2VWl5T29UUHk2Nm1JN2FWeWN2MUpHTklLczJqR1IwZG1GbnRueV96Z3RTaHR4cFduTjhXSWwtcERnSkkzWFQ5aDFIR1dNa1BGV0QyWkhWcFFneHE1XzZtNUlDR2VvOXhlSjVja2MtN1JFRnMzRzNUUDFnaFd5ekNxcGVDQmlfM1ZnYjVTZGg?oc=5"
+    },
+    {
+     "titulo": "Palmeiras: Flaco López quase perde voo, mas consegue embarcar rumo ao Catar",
+     "fonte": "CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblVCdmtWYXhyY1RFYkdiN3BBOWhMTkZXSUFabDM0WkYzSmgwUHV4V1hvVDZaNzVqZVp3M24yR3YxbW55VFNCclFwZlZ5OWRnNGFqTk9LclhYWTlXaG9fdnpQc1dEdVJBcldaVlJBVnFvYVhwV202aG1RTFh1MllvdjBsTTV5MDdzVmRNUENIUWxORjN0UFNZTHFxTUpaR3JXMzNHZllvbWxkVWJRM2NFLTJWajVudWZ2ZFhUTHhRM3VSVmltV2lxVVh3?oc=5"
     }
    ],
    "youtube": {
     "amostra": [
      {
-      "id": "--TCo4h1q_U",
-      "titulo": "PAULISTÃO: SÃO PAULO E PALMEIRAS AO VIVO NA RECORD NEWS. 📲 #RecordNews #PaulistãoF2026 #Shorts",
-      "canal": "Record News",
-      "views": 455,
-      "likes": null,
-      "comentarios": null,
-      "publicado": "2026-12-07T20:52:12Z",
-      "duracao_s": 31,
+      "id": "B-EQdzfBkh4",
+      "titulo": "O PALMEIRAS MUDOU A CARREIRA DE FLACO LÓPEZ! 🇦🇷💚🐷",
+      "canal": "Fernanda Arantes",
+      "views": 130337,
+      "likes": 6028,
+      "comentarios": 104,
+      "publicado": "2026-12-07T05:01:12Z",
+      "duracao_s": 133,
       "live": false,
-      "url": "https://www.youtube.com/watch?v=--TCo4h1q_U"
+      "url": "https://www.youtube.com/watch?v=B-EQdzfBkh4"
      },
      {
-      "id": "or-rwpdPhpM",
-      "titulo": "Clássico DE GRAÇA na semi do Paulistão Feminino, mas sem tricolor",
-      "canal": "Diário do Tricolor - São Paulo",
-      "views": 76,
+      "id": "3ixzgwafCTE",
+      "titulo": "👀 OLHA O PÉ! Você viu isso antes do pênalti de Flaco López? #CopaDoBrasil #Futebol",
+      "canal": "EditsSupremo",
+      "views": 122062,
+      "likes": 810,
+      "comentarios": 8,
+      "publicado": "2026-12-07T07:58:51Z",
+      "duracao_s": 17,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=3ixzgwafCTE"
+     },
+     {
+      "id": "wnCnx1CoOP0",
+      "titulo": "GOL DO PALMEIRAS! FLACO LÓPEZ ABRE O PLACAR DA FINAL CONTRA O GRÊMIO APÓS MÃO DE WALLACE NA ÁREA",
+      "canal": "UOL Esporte",
+      "views": 119345,
+      "likes": 113,
+      "comentarios": 4,
+      "publicado": "2026-12-06T20:17:23Z",
+      "duracao_s": 55,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=wnCnx1CoOP0"
+     },
+     {
+      "id": "vUTYDRa-OSI",
+      "titulo": "Gol de Flaco Lopez #avantipalestra #palmeiras",
+      "canal": "Verdão na veia",
+      "views": 32570,
+      "likes": 312,
+      "comentarios": 24,
+      "publicado": "2026-12-06T19:34:50Z",
+      "duracao_s": 10,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=vUTYDRa-OSI"
+     },
+     {
+      "id": "in2jW-aKblU",
+      "titulo": "💚PALMEIRAS 2 X 1 GRÊMIO! COM GOLS DE FLACO LÓPEZ E JHON ARIAS, VERDÃO CONQUISTA A COPA DO BRASIL",
+      "canal": "FUTEBOL TOTAL OFICIAL",
+      "views": 7839,
+      "likes": 137,
+      "comentarios": 0,
+      "publicado": "2026-12-06T21:28:55Z",
+      "duracao_s": 548,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=in2jW-aKblU"
+     },
+     {
+      "id": "vyVs0bFMOVo",
+      "titulo": "Palmeiras 2 x 0 Toluca? Simulação do Dérbi das Américas",
+      "canal": "Verdão Querido",
+      "views": 7681,
+      "likes": 90,
+      "comentarios": 5,
+      "publicado": "2026-12-07T18:08:52Z",
+      "duracao_s": 11,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=vyVs0bFMOVo"
+     },
+     {
+      "id": "AJs3yqO1Wxc",
+      "titulo": "⚽ GOOOOOL DO PALMEIRAS! Flaco López na marca do pênalti não perdoa! 🟢⚪🔥",
+      "canal": "BISONHO",
+      "views": 7187,
+      "likes": 41,
+      "comentarios": 0,
+      "publicado": "2026-12-06T19:35:56Z",
+      "duracao_s": 12,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=AJs3yqO1Wxc"
+     },
+     {
+      "id": "QphNFpc_Ld4",
+      "titulo": "GOL DO PALMEIRAS! GOL DE FLACO LÓPEZ! Grêmio 0 X 1 Palmeiras",
+      "canal": "Rádio Bandeirantes",
+      "views": 6152,
+      "likes": 90,
+      "comentarios": 1,
+      "publicado": "2026-12-06T19:40:35Z",
+      "duracao_s": 86,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=QphNFpc_Ld4"
+     },
+     {
+      "id": "1TFIr7n4Igs",
+      "titulo": "É GOL DO PALMEIRAS! Flaco López converte pênalti e abre o placar na final em Brasília #shorts",
+      "canal": "TMC Esporte",
+      "views": 5859,
+      "likes": 463,
+      "comentarios": 3,
+      "publicado": "2026-12-06T19:46:26Z",
+      "duracao_s": 50,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=1TFIr7n4Igs"
+     },
+     {
+      "id": "7NSYaDr6Qq8",
+      "titulo": "Palmeiras ‘esquece’ Flaco López no hotel antes de ir ao Catar",
+      "canal": "JOGOS DE HOJE NA TV ",
+      "views": 3665,
+      "likes": 18,
+      "comentarios": 0,
+      "publicado": "2026-12-07T22:58:59Z",
+      "duracao_s": 10,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=7NSYaDr6Qq8"
+     },
+     {
+      "id": "9Fr2LQ2b5VE",
+      "titulo": "1° Gol do Palmeiras - Flaco Lopez (Grêmio 0x1 Palmeiras) Copa do Brasil 06/12/2026",
+      "canal": "PernaPlays",
+      "views": 2209,
+      "likes": 27,
+      "comentarios": 3,
+      "publicado": "2026-12-06T19:29:22Z",
+      "duracao_s": 7,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=9Fr2LQ2b5VE"
+     },
+     {
+      "id": "nGJiH7mp808",
+      "titulo": "FLACO LÓPEZ PASSOU UM APERTO ANTES DE VIAJAR COM O PALMEIRAS! #palmeiras #futebol #shorts",
+      "canal": "Relance",
+      "views": 2198,
+      "likes": 67,
+      "comentarios": 1,
+      "publicado": "2026-12-07T21:07:32Z",
+      "duracao_s": 48,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=nGJiH7mp808"
+     },
+     {
+      "id": "BGX2K2YH1b0",
+      "titulo": "💚PALMEIRAS 2 X 1 GRÊMIO! FLACO LÓPEZ MARCA NA FINAL E FALA APÓS O TÍTULO DO VERDÃO!",
+      "canal": "RESENHA TOTAL",
+      "views": 2098,
+      "likes": 45,
+      "comentarios": 0,
+      "publicado": "2026-12-06T23:11:13Z",
+      "duracao_s": 732,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=BGX2K2YH1b0"
+     },
+     {
+      "id": "9yIyaeUhVXA",
+      "titulo": "GOL DO PALMEIRAS! FLACO LÓPEZ ABRE O PLACAR DA DECISÃO! #palmeiras #copadobrasil",
+      "canal": "Théo Bueno",
+      "views": 1352,
+      "likes": 20,
+      "comentarios": 1,
+      "publicado": "2026-12-06T19:38:40Z",
+      "duracao_s": 23,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=9yIyaeUhVXA"
+     },
+     {
+      "id": "9_N0iZZUvRo",
+      "titulo": "Gol de de Penalti para o Palmeiras, Flaco Lopez #gol #palmeiras #penalti",
+      "canal": "Mercedes React",
+      "views": 1213,
+      "likes": null,
+      "comentarios": 3,
+      "publicado": "2026-12-06T21:32:45Z",
+      "duracao_s": 31,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=9_N0iZZUvRo"
+     },
+     {
+      "id": "xcK8zKmG7os",
+      "titulo": "Gol do palmeiras Flaco Lopez",
+      "canal": "Papo Alviverde",
+      "views": 1193,
+      "likes": 42,
+      "comentarios": 3,
+      "publicado": "2026-12-06T19:51:32Z",
+      "duracao_s": 64,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=xcK8zKmG7os"
+     },
+     {
+      "id": "dxxC-dUUMyQ",
+      "titulo": "GOL DO PALMEIRAS! FLACO LÓPEZ ABRE O PLACAR NA COPA DO BRASIL",
+      "canal": "BandNews FM Esportes",
+      "views": 1134,
+      "likes": 13,
+      "comentarios": 0,
+      "publicado": "2026-12-06T20:15:53Z",
+      "duracao_s": 53,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=dxxC-dUUMyQ"
+     },
+     {
+      "id": "RXORNoQ8zDA",
+      "titulo": "1 a 0 PALMEIRAS FLACO LOPEZ",
+      "canal": "RESIDÊNCIA DOS PORKO",
+      "views": 1078,
+      "likes": 11,
+      "comentarios": 10,
+      "publicado": "2026-12-06T19:31:14Z",
+      "duracao_s": 22,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=RXORNoQ8zDA"
+     },
+     {
+      "id": "3XHZlNVyelU",
+      "titulo": "PÊNALTI PARA O PALMEIRAS FLACO LOPEZ ABRE O PLACAR #noticias #curiosidades #fut",
+      "canal": "Radar da bola 2.0",
+      "views": 1073,
+      "likes": 11,
+      "comentarios": 0,
+      "publicado": "2026-12-06T20:43:06Z",
+      "duracao_s": 17,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=3XHZlNVyelU"
+     },
+     {
+      "id": "7ar46GK0vlI",
+      "titulo": "Gol do Palmeiras! Flaco López abre o placar na final 💚",
+      "canal": "Bastidores e corte",
+      "views": 1031,
+      "likes": 15,
+      "comentarios": 0,
+      "publicado": "2026-12-06T19:43:02Z",
+      "duracao_s": 12,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=7ar46GK0vlI"
+     },
+     {
+      "id": "nC9RfbuuXTA",
+      "titulo": "Palmeiras: Flaco Lopes decide e torcida explode! #palmeiras #futebol",
+      "canal": "HELP SPORTS",
+      "views": 926,
+      "likes": 15,
+      "comentarios": 0,
+      "publicado": "2026-12-06T20:51:34Z",
+      "duracao_s": 47,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=nC9RfbuuXTA"
+     },
+     {
+      "id": "JAaABEmNXLY",
+      "titulo": "GOL DO PALMEIRAS. FLACO LOPES FAZ 1X0 EM CIMA DO GRÊMIO NA DECISÃO DA COPA DO BRASIL. BEM FEITO",
+      "canal": "Canal do Leão",
+      "views": 262,
+      "likes": 3,
+      "comentarios": 0,
+      "publicado": "2026-12-06T19:36:15Z",
+      "duracao_s": 94,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=JAaABEmNXLY"
+     },
+     {
+      "id": "FHJCvY2RUlc",
+      "titulo": "Gol do Palmeiras, Flaco Lopez ⚽",
+      "canal": "Futebol Simples e Objetivo 067",
+      "views": 72,
+      "likes": 2,
+      "comentarios": 2,
+      "publicado": "2026-12-06T19:33:27Z",
+      "duracao_s": 7,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=FHJCvY2RUlc"
+     },
+     {
+      "id": "qLLtDXJvOts",
+      "titulo": "OLHA O GOL DO PALMEIRAS! Flaco López abre o placar na Final da Copa do Brasil (Grêmio 0x1 Palmeiras)",
+      "canal": "Show das Copas ",
+      "views": 71,
       "likes": 1,
       "comentarios": 0,
-      "publicado": "2026-12-07T18:18:33Z",
-      "duracao_s": 40,
+      "publicado": "2026-12-06T19:41:50Z",
+      "duracao_s": 9,
       "live": false,
-      "url": "https://www.youtube.com/watch?v=or-rwpdPhpM"
+      "url": "https://www.youtube.com/watch?v=qLLtDXJvOts"
+     },
+     {
+      "id": "yryFbjP-mRw",
+      "titulo": "GOL DO PALMEIRAS \"Flaco Lopez\" #shorts #foryou #copadobrasil",
+      "canal": "BR FUTZ",
+      "views": 27,
+      "likes": 0,
+      "comentarios": 0,
+      "publicado": "2026-12-07T13:27:33Z",
+      "duracao_s": 26,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=yryFbjP-mRw"
      }
     ],
-    "consulta": "Palmeiras Paulistão semifinal visita",
-    "n_videos": 2,
-    "mais_de": false,
-    "views": 531,
+    "consulta": "Palmeiras Flaco antes",
+    "n_videos": 25,
+    "mais_de": true,
+    "views": 458634,
     "top": [
      {
-      "titulo": "PAULISTÃO: SÃO PAULO E PALMEIRAS AO VIVO NA RECORD NEWS. 📲 #RecordNews #PaulistãoF2026 #Shorts",
-      "canal": "Record News",
-      "views": 455,
-      "url": "https://www.youtube.com/watch?v=--TCo4h1q_U",
-      "publicado": "2026-12-07T20:52:12Z",
+      "titulo": "O PALMEIRAS MUDOU A CARREIRA DE FLACO LÓPEZ! 🇦🇷💚🐷",
+      "canal": "Fernanda Arantes",
+      "views": 130337,
+      "url": "https://www.youtube.com/watch?v=B-EQdzfBkh4",
+      "publicado": "2026-12-07T05:01:12Z",
       "do_canal": false
      },
      {
-      "titulo": "Clássico DE GRAÇA na semi do Paulistão Feminino, mas sem tricolor",
-      "canal": "Diário do Tricolor - São Paulo",
-      "views": 76,
-      "url": "https://www.youtube.com/watch?v=or-rwpdPhpM",
-      "publicado": "2026-12-07T18:18:33Z",
+      "titulo": "👀 OLHA O PÉ! Você viu isso antes do pênalti de Flaco López? #CopaDoBrasil #Futebol",
+      "canal": "EditsSupremo",
+      "views": 122062,
+      "url": "https://www.youtube.com/watch?v=3ixzgwafCTE",
+      "publicado": "2026-12-07T07:58:51Z",
+      "do_canal": false
+     },
+     {
+      "titulo": "GOL DO PALMEIRAS! FLACO LÓPEZ ABRE O PLACAR DA FINAL CONTRA O GRÊMIO APÓS MÃO DE WALLACE NA ÁREA",
+      "canal": "UOL Esporte",
+      "views": 119345,
+      "url": "https://www.youtube.com/watch?v=wnCnx1CoOP0",
+      "publicado": "2026-12-06T20:17:23Z",
       "do_canal": false
      }
     ]
    }
   },
   {
-   "tema": "Copa Intercontinental: Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão da RPC",
-   "categoria": "Notícia do dia",
+   "tema": "Corinthians contrata Ricardinho para ser o novo executivo de futebol",
+   "categoria": "Mercado da bola",
    "clubes": [
-    "Palmeiras"
+    "Corinthians"
    ],
    "foco": true,
-   "nota": 70.3,
+   "nota": 79.1,
    "sinais": {
-    "busca": 50,
-    "aceleracao": 59,
-    "midia": 96,
+    "busca": 45,
+    "aceleracao": 98,
+    "midia": 100,
     "aderencia": 100,
     "youtube": 64
    },
    "fator_categoria": 1.0,
    "trafego_google": 0,
-   "busca_torcedor": "palmeiras campeão da copa do brasil",
+   "busca_torcedor": "ricardinho corinthians",
    "termos_trends": [],
-   "n_fontes": 9,
-   "n_manchetes": 10,
-   "assinatura": "palme|inter|copa|toluc",
+   "n_fontes": 13,
+   "n_manchetes": 22,
+   "assinatura": "execu|corin|ricar|futeb",
    "ja_coberto": null,
    "sugestao": {
-    "formato": "Enquete e provocação (30 s)",
-    "gancho": "Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão da RPC. Minha aposta: [SEU PALPITE]. Me cobra daqui a uma semana.",
-    "titulo_thumb": "MEU PALPITE",
-    "pergunta_enquete": "Qual sua opinião: Copa Intercontinental: Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão d?",
-    "tecnica": "Aposta",
+    "formato": "React rápido (1 a 3 min)",
+    "gancho": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
+    "titulo_thumb": "QUEM TEM RAZÃO?",
+    "pergunta_enquete": "Qual sua opinião: Corinthians contrata Ricardinho para ser o novo executivo de futebol?",
+    "tecnica": "Conflito",
     "ganchos": [
      {
-      "tecnica": "Aposta",
-      "texto": "Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão da RPC. Minha aposta: [SEU PALPITE]. Me cobra daqui a uma semana.",
-      "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Dado",
-      "texto": "“palmeiras campeão da copa do brasil”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
-      "thumb": "VOCÊ PESQUISOU"
-     },
-     {
       "tecnica": "Conflito",
-      "texto": "Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão da RPC. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
+      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
       "thumb": "QUEM TEM RAZÃO?"
      },
      {
       "tecnica": "Contradição",
-      "texto": "Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão da RPC. Todo mundo leu a manchete; quase ninguém leu o que está por trás.",
+      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Todo mundo vai falar do óbvio; eu vou falar do que ninguém percebeu.",
       "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
-      "texto": "Toluca e Palmeiras se enfrentam nesta quarta (9), com transmissão da RPC. Isso é bom ou ruim para o Palmeiras? Responde antes de ver a minha análise.",
-      "thumb": "E AGORA, PALMEIRAS?"
+      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. E agora: o que muda para o Corinthians?",
+      "thumb": "E AGORA, CORINTHIANS?"
+     },
+     {
+      "tecnica": "Aposta",
+      "texto": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Minha aposta: [SEU PALPITE]. Me cobra daqui a uma semana.",
+      "thumb": "MEU PALPITE"
+     },
+     {
+      "tecnica": "Dado",
+      "texto": "O torcedor está digitando “ricardinho corinthians” no Google agora. A resposta não é tão simples.",
+      "thumb": "VOCÊ PESQUISOU"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Abel Ferreira teme desvantagem do Palmeiras na Copa Intercontinental",
-     "fonte": "Estadão",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0hhRTlpMzd5c00xV0xRWW9Jc1Qxd0NCWWI1RnB6ZUh1Vi1TRy1CZE5FM1Ria2N6NlBKQUJpbzZzNFVsUi1Cc09rVnRvQ01NQ1JRTVV2Z1J5SmE2YmlBcWUyUnQyMmZkVExCX2JnTEtnREhLYzUta3RtWEhfV3hYb3lqQ1Q5Nm9Sa28wRENabllZbldCMmExZXU1cW5ZR0pTUXp3SG91YzBUZDllblNzNXMtZW45YUxVTjE1WGFn?oc=5"
+     "titulo": "Ricardinho, campeão do mundo em 2002, é o novo executivo de futebol do Corinthians",
+     "fonte": "A Crítica de Campo Grande",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSGtQWnZpY2puMkpXZ1g1V0MxWWZXRWtQTTI0d2VlTHU4OXpfVkdOY3B5TjgwZ0hOTnN6T2Y5SzBDM0lpc3RIVzNwcWRhYWlKUC01X0QwMEdvZ0tYNkVhd21neEFEN0hUcnRpektTdTRnSzJBQjFxb1l0M1d1WFd5Wnp0VHVxUQ?oc=5"
     },
     {
-     "titulo": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain",
-     "fonte": "Máquina do Esporte",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1ZwMDhyTXY2WW5weWhFYXdNeEFBU2pqMXlKY1gzRmZILTJONmtKeG11T2R1Q3RXdnpxYngwRkwtWVBuY2VYWDZxbmdHOFFBTlIzVDFyWE0zWVdnX2NzZmFZaks0YktYdS1Wck1HUEJQVGl4V0JvLUZ4RTdRTEJzeWNjOHRhME11SC1SQ3BzcUVuZXRucFBOUkI3ZVR1Vk1CQUI0dmRtRlZfTjNkc3dzdEE1Q1AtdEYxV08yR1cyUmNzalE?oc=5"
+     "titulo": "Ex-jogador Ricardinho é o novo executivo de futebol do Corinthians",
+     "fonte": "CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGVzM044NzJqSXRjWlAtZkMzMW1XdmU4RWtIaVJaSFVGYlNvT212QlFUdXRYSnBzQkxSZnVMdXY4LWVxcEViem1adE1BaVI2Mkt0OTFPQlBEc2JaSk1uQ0VyTVlDRHFQMW1mUnZxY2l1WEVubzY1Zi1RZW03S1dxcDdKeFRVMk1lUjJsZlRlQW9fUk1wdmZRVGc5Um5RYVNJa19CYndLcTJBSmxRdEpfcWlyeHowd3pOa2pTUlpJRnBjODQ?oc=5"
     },
     {
-     "titulo": "Como é o avião de luxo que o Palmeiras fretou para a Copa Intercontinental? Veja detalhes",
-     "fonte": "Exame",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmZqS0p4d2NObDc5SUF6MEdyMzg4M19OVGVwQjRQOUJzRk9BZ0I0dXdZSGxvaG11ZHEtR3kxZ21oT2p3S2JGWWJmaGRCZG5SMjM5ZFRmbWtaTlhmMFpWZl9LNnpyMXFQMkhReDJrUGl2ZlI1a3VVMzJfbFJ5R19IS01NZXpLay1Ob0V5U1NVQU1Bd3VRRnA4U0ZST2dsNG5LVGFESTNfZzFJMDlScE93SVhRNFI0QQ?oc=5"
+     "titulo": "Corinthians fecha com ex-meia Ricardinho para ser novo executivo de futebol",
+     "fonte": "ESPN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT3Rsd2dEYzZTeVdPTGFCa2FnZDZtcVlkVnQyU1QwcW1FQlBucVB1WFVYYkI0NVJiZy03UkJWUlFKNGluczNmRDBUenhTUWRpRHRPQ0RfMW9EMVpGN2tXSXdPUlhtbGhIckR5VDFxc3JWNDY1VDhsX0tBUm1yQTExMm5JVWxwdUZiOHhpams3Y3ZfYTVKcnFvSnhFWHhLN1J2OUFDOWF1d2FZa2xNSjF5U3N3YW1xYU5aaVFySVVER21fXzdtczNyc2dELUtJcU11NWpfY1h2WQ?oc=5"
     },
     {
-     "titulo": "Toluca: Palmeiras enfrentará velhos conhecidos do futebol brasileiro",
-     "fonte": "Revista PLACAR",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3V5ZHdpaFFyT1BhYUl6VFhQYWxJWVRXUGplMllNck03SzV2MzBQdF9vZHhqbE0tN3FjOHpqdDN2ZXVZa0VwLWduVXpzc29RdFRkY2syb2tvd0FSdDlHZFBEWmVNVHNRcTdoU1JkbU50OWNDaEFlYlBXSUtSOE1OYUMyaFlmYlRSazBZMlhCSG1FQllQeURxNlpEUnk1WUZleGZVNU9fQ29XUVph?oc=5"
+     "titulo": "Outro Canal: Ricardinho pede demissão da Globo e assume cargo de executivo de futebol no Corinthians",
+     "fonte": "UOL",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVlobGlDVGE1RWpuRjlsWFpJMmpRX20zOXNuYjVCM0I1M2hVOVQtaHN2SUJ0STVtVTNkV05ENUVGMW5LNllqLXVIdUN0VGZESVRIbTVHVHhleVlMb21ydGRUVjRhTzJRVHZLQUhOSE1iRWpWdWNJTDh1eDNteVBTSXlkenhNbG83bmltVnFxczFRMGc1emZHdmxlZUliR1RrZFFoVVBRT2E4Wko5ZWFHTXN1Mk00RDgwYXZqdlZUVE5aN1MwcVVhSk9jdVJOY2VOb2l3OEx0YVdCMl94dTY5ZTBKbzM4TW8?oc=5"
     },
     {
-     "titulo": "Como joga o Toluca: conheça as armas do rival do Palmeiras no Intercontinental",
-     "fonte": "Band",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUjNrLUxPWUVfYnlhZUJwWERNNXpKaVNwSVZhTTl1eXZTY0R5dVdNbDVDUHZ1RHhzUllQZWNSY082VkhGdU5jeHg0ZDB5NUFQZW9hbkUteUoxSmtlWUVmb190MGNlR3BlVHJlNE5fQ3Z5bDU3SDZ2YjZJeFNOck5vR0szX1ludXFxUnNtM1dyWXJyVjF0aU81Z0d2ekoyZkFTVmg0SlVFS0RqeE1rYUF4azZIZWJPQlJpQUNIbHZLRWp4RnVGYkx3YUQ4Y0k3LW8?oc=5"
+     "titulo": "Corinthians contrata ex-jogador para cargo de executivo de futebol",
+     "fonte": "Terra",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcEtwNTM4ZEtYbDFKZnpNWm1XLWpGM2l4UHp5SWN0elo0dXZpMUhiN0VReHdiV1lDcEtFQ0lzU3VUUVQtbjYycVd1T0xkd2RJbk5zcjVmdjhjVlI0SlNieTdoM1JSeW5LR2V3X1VWclZ2bmx6c1h2aTJHSUY3VGc1TXR4bmptZE9fYUVBb1pySHZRcWJEb25TR2Y5Y25EZzQxOElIaHA1bXRCSjJhZnFBc2hSdmZrZnR0dVM5cThyc091ZGdTVGhWdmhrbHhWLWFHaWpEQkdmRGZDMW1VaU5EendpNGh6SHhsd3BKcnEyQQ?oc=5"
     }
    ],
    "youtube": {
     "amostra": [
      {
-      "id": "hXSpgFf5ymw",
-      "titulo": "CONFIRA AS ÚLTIMAS INFORMAÇÕES DE PALMEIRAS E TOLUCA",
-      "canal": "Os Donos da Bola",
-      "views": 6838,
-      "likes": 107,
+      "id": "KEZroOJlvgU",
+      "titulo": "RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS | CLUBE COMEÇA A REFORMULAÇÃO",
+      "canal": "Meu Timão",
+      "views": 4516,
+      "likes": 1720,
       "comentarios": 1,
-      "publicado": "2026-12-07T17:44:45Z",
-      "duracao_s": 377,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=hXSpgFf5ymw"
+      "publicado": "2026-12-08T00:04:23Z",
+      "duracao_s": 3556,
+      "live": true,
+      "url": "https://www.youtube.com/watch?v=KEZroOJlvgU"
      },
      {
-      "id": "Q5z5BJSJLCo",
-      "titulo": "ONDE ASSISTIR PALMEIRAS X TOLUCA AO VIVO | COPA INTERCONTINENTAL 2026",
-      "canal": "Tony Rocha",
-      "views": 1247,
-      "likes": 51,
-      "comentarios": 3,
-      "publicado": "2026-12-06T10:30:24Z",
-      "duracao_s": 97,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=Q5z5BJSJLCo"
-     },
-     {
-      "id": "tH83hqVcOZ0",
-      "titulo": "PALMEIRAS E TOLUCA SE ENFRENTAM PELO DÉRBI DAS AMÉRICAS, O QUE ESPERAR DESSE CONFRONTO? ",
-      "canal": "Mundial de Clubes no Peito",
-      "views": 87,
-      "likes": 11,
-      "comentarios": 2,
-      "publicado": "2026-12-07T17:26:38Z",
-      "duracao_s": 1382,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=tH83hqVcOZ0"
-     },
-     {
-      "id": "WqBvcmzD6r4",
-      "titulo": "ADVERSÁRIO DO PALMEIRAS ESTA MALUCO? RIKEZ E RICHARLYSON REAGIRAM AO TOLUCA",
-      "canal": "Diversos FC",
-      "views": 47,
-      "likes": null,
+      "id": "nqygYvU8bXg",
+      "titulo": "RICARDINHO É O NOVO EXECUTIVO DO CORINTHIANS! Newcastle avança por Arthur Dias | GIRO 07/12",
+      "canal": "Bola Pro Mato Fc",
+      "views": 436,
+      "likes": 12,
       "comentarios": 0,
-      "publicado": "2026-12-07T20:01:56Z",
-      "duracao_s": 724,
+      "publicado": "2026-12-07T23:30:11Z",
+      "duracao_s": 71,
       "live": false,
-      "url": "https://www.youtube.com/watch?v=WqBvcmzD6r4"
+      "url": "https://www.youtube.com/watch?v=nqygYvU8bXg"
      },
      {
-      "id": "bT3OGAmgz0g",
-      "titulo": "AO VIVO: PALMEIRAS x TOLUCA | COPA INTERCONTINENTAL | DERBY DAS AMERICAS | JOGO UNICO",
-      "canal": "Canal Rapha Luz",
+      "id": "RING9Wc80wk",
+      "titulo": "Corinthians acerta contratação de Ricardinho como executivo de futebol para 2027",
+      "canal": "Rádio Bandeirantes",
+      "views": 321,
+      "likes": 25,
+      "comentarios": 0,
+      "publicado": "2026-12-07T23:42:33Z",
+      "duracao_s": 30,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=RING9Wc80wk"
+     },
+     {
+      "id": "JooJCM5D2eY",
+      "titulo": "🚨CONTRATADO! RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS",
+      "canal": "Mano Brito ",
+      "views": 239,
+      "likes": 72,
+      "comentarios": 6,
+      "publicado": "2026-12-07T23:40:37Z",
+      "duracao_s": 611,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=JooJCM5D2eY"
+     },
+     {
+      "id": "bCbREhsuxRI",
+      "titulo": "Ricardinho e o novo executivo de Futebol do Corinthians",
+      "canal": "Daniel Mattos Nunes ",
+      "views": 25,
+      "likes": 1,
+      "comentarios": 0,
+      "publicado": "2026-12-07T23:20:32Z",
+      "duracao_s": 44,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=bCbREhsuxRI"
+     },
+     {
+      "id": "W8hLdqJFO34",
+      "titulo": "Ricardinho CONTRATADO| Executivo de Futebol| #corinthians #timão #shorts #ricardinho #timão",
+      "canal": "Corinthians Campeão",
+      "views": 20,
+      "likes": 2,
+      "comentarios": 0,
+      "publicado": "2026-12-07T23:43:30Z",
+      "duracao_s": 43,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=W8hLdqJFO34"
+     },
+     {
+      "id": "nsPPbZ9bW3M",
+      "titulo": "Ricardinho é o novo executivo de futebol do Corinthians! Bomba no Timão!",
+      "canal": "tudo é Corinthians!!!!",
+      "views": 8,
+      "likes": 0,
+      "comentarios": 0,
+      "publicado": "2026-12-07T23:46:19Z",
+      "duracao_s": 16,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=nsPPbZ9bW3M"
+     },
+     {
+      "id": "7uMkD94pAas",
+      "titulo": "AO VIVO SEGUNDA: RICARDINHO É O NOVO EXECUTIVO! E OS SALÁRIOS ATRASADOS? | NOTÍCIAS DO CORINTHIANS",
+      "canal": "Ruggiero TV",
       "views": 0,
       "likes": 0,
       "comentarios": 0,
-      "publicado": "2026-12-07T20:07:30Z",
+      "publicado": "2026-12-07T23:40:53Z",
       "duracao_s": 0,
       "live": true,
-      "url": "https://www.youtube.com/watch?v=bT3OGAmgz0g"
-     },
-     {
-      "id": "HBYoZy6MX9Y",
-      "titulo": "PREVISÃO ATUALIZADA PALMEIRAS X TOLUCA: ESSE TIME VAI SE CLASSIFICAR NO DERBY DAS AMÉRICAS? 🏆🔮",
-      "canal": "PROFECIAS DAS CARTAS - Astrólogo Bruno Vieira ",
-      "views": 0,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-07T23:14:17Z",
-      "duracao_s": 0,
-      "live": true,
-      "url": "https://www.youtube.com/watch?v=HBYoZy6MX9Y"
+      "url": "https://www.youtube.com/watch?v=7uMkD94pAas"
      }
     ],
-    "consulta": "Palmeiras Toluca enfrentam",
-    "n_videos": 6,
+    "consulta": "Corinthians Ricardinho executivo futebol",
+    "n_videos": 8,
     "mais_de": false,
-    "views": 8219,
+    "views": 5565,
     "top": [
      {
-      "titulo": "CONFIRA AS ÚLTIMAS INFORMAÇÕES DE PALMEIRAS E TOLUCA",
-      "canal": "Os Donos da Bola",
-      "views": 6838,
-      "url": "https://www.youtube.com/watch?v=hXSpgFf5ymw",
-      "publicado": "2026-12-07T17:44:45Z",
+      "titulo": "RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS | CLUBE COMEÇA A REFORMULAÇÃO",
+      "canal": "Meu Timão",
+      "views": 4516,
+      "url": "https://www.youtube.com/watch?v=KEZroOJlvgU",
+      "publicado": "2026-12-08T00:04:23Z",
       "do_canal": false
      },
      {
-      "titulo": "ONDE ASSISTIR PALMEIRAS X TOLUCA AO VIVO | COPA INTERCONTINENTAL 2026",
-      "canal": "Tony Rocha",
-      "views": 1247,
-      "url": "https://www.youtube.com/watch?v=Q5z5BJSJLCo",
-      "publicado": "2026-12-06T10:30:24Z",
+      "titulo": "RICARDINHO É O NOVO EXECUTIVO DO CORINTHIANS! Newcastle avança por Arthur Dias | GIRO 07/12",
+      "canal": "Bola Pro Mato Fc",
+      "views": 436,
+      "url": "https://www.youtube.com/watch?v=nqygYvU8bXg",
+      "publicado": "2026-12-07T23:30:11Z",
       "do_canal": false
      },
      {
-      "titulo": "PALMEIRAS E TOLUCA SE ENFRENTAM PELO DÉRBI DAS AMÉRICAS, O QUE ESPERAR DESSE CONFRONTO? ",
-      "canal": "Mundial de Clubes no Peito",
-      "views": 87,
-      "url": "https://www.youtube.com/watch?v=tH83hqVcOZ0",
-      "publicado": "2026-12-07T17:26:38Z",
+      "titulo": "Corinthians acerta contratação de Ricardinho como executivo de futebol para 2027",
+      "canal": "Rádio Bandeirantes",
+      "views": 321,
+      "url": "https://www.youtube.com/watch?v=RING9Wc80wk",
+      "publicado": "2026-12-07T23:42:33Z",
       "do_canal": false
      }
     ]
    }
   },
   {
-   "tema": "Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil; veja o ranking",
-   "categoria": "Jogo e resultado",
+   "tema": "Abel Ferreira aponta lições de Mundiais passados com o Palmeiras antes da estreia contra o Toluca",
+   "categoria": "Técnico",
    "clubes": [
     "Palmeiras"
    ],
    "foco": true,
-   "nota": 68.8,
+   "nota": 76.8,
+   "sinais": {
+    "busca": 75,
+    "aceleracao": 46,
+    "midia": 75,
+    "aderencia": 100,
+    "youtube": 99
+   },
+   "fator_categoria": 1.0,
+   "trafego_google": 0,
+   "busca_torcedor": "abel ferreira",
+   "termos_trends": [],
+   "n_fontes": 5,
+   "n_manchetes": 9,
+   "assinatura": "palme|abel|ferre|mundi",
+   "ja_coberto": null,
+   "sugestao": {
+    "formato": "Opinião forte (60 a 90 s)",
+    "gancho": "Todo mundo culpa o técnico. Eu acho que o problema do Palmeiras está em outro lugar.",
+    "titulo_thumb": "NÃO É BEM ASSIM",
+    "pergunta_enquete": "Qual sua opinião: Abel Ferreira aponta lições de Mundiais passados com o Palmeiras antes da estreia contra o?",
+    "tecnica": "Contradição",
+    "ganchos": [
+     {
+      "tecnica": "Contradição",
+      "texto": "Todo mundo culpa o técnico. Eu acho que o problema do Palmeiras está em outro lugar.",
+      "thumb": "NÃO É BEM ASSIM"
+     },
+     {
+      "tecnica": "Pergunta aberta",
+      "texto": "Se o técnico do Palmeiras cair amanhã, quem você colocaria no lugar?",
+      "thumb": "E AGORA, PALMEIRAS?"
+     },
+     {
+      "tecnica": "Aposta",
+      "texto": "Eu aposto que [SEU PALPITE] até a próxima rodada. Qual é a sua?",
+      "thumb": "MEU PALPITE"
+     },
+     {
+      "tecnica": "Dado",
+      "texto": "1,6 milhão de visualizações em 48 horas. Todo mundo falou disso; quase ninguém explicou o principal.",
+      "thumb": "TODO MUNDO VIU"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Abel Ferreira aponta lições de Mundiais passados com o Palmeiras antes da estreia contra o Toluca. O técnico do Palmeiras está contra o relógio: cada jogo agora é uma prova.",
+      "thumb": "QUEM TEM RAZÃO?"
+     }
+    ]
+   },
+   "manchetes": [
+    {
+     "titulo": "Abel Ferreira aponta lições de Mundiais passados com o Palmeiras antes da estreia contra o Toluca",
+     "fonte": "Gazeta Esportiva",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGJmYzNDUkdxQ3RQTXhyMTBjeDNJQm8tYW1GYkdoMVJrNUxmNnpQa2pLc0xuTXBmbFRZSWtRYlhBX0pyYUpJLU51MURNMmZuZ05JOEpLZXhkTHdKSElER25QQklsWEVqMXBRbkZUdEpQb2NJeVB6WVRQdXlyY19KWFZEX3BybHpaY1FIbFdIbTFCNDA4VE5LY2VaQmxVZVgxVF9rb3Z0TlZSYlBuelNoeHFSQWp0cmppcVN5VXBlMUtpVE4zZmxLWWlMLUVkUEpHQndEczYtTHpXb25tSURB0gHkAUFVX3lxTFBjbFljRGFoa0NuS3hISHVpTWdMZ1RQd29XcmY4M0dzYUcwZUpSQ2tnR2wtSENXWUlXQm9YUTJMa0diMFB1NFhGaHhrbnlvQWYtclVtZlExNWVrYmltZXNha0Y2VUJhSndwTUFZdkg4d2o3RXd4Y1V0Yml2RGIxWEhpVWk4NlhHNnYteGN2Q2s4U1JTSU5FSmV1R0NKcWxSS0pCUTIyd3B2cm5ic21jRU5XOF9WVzRCT1d2WGh3S2xqVUc1c1E0ZTVHWko1RmFJVDV1bjNPblBHRFdYTlZHS1AtU3RwaA?oc=5"
+    },
+    {
+     "titulo": "Palmeiras no Intercontinental: Abel explica plano para a estreia | Ge",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaC1UQkZ2UHVzVmNnS2tsNlZmZzlGUjdPSU9SRGdISmwwTTNNd3lkOF9ObjFsYURyMVNrM19QVWRnbUJ4NUktVVlJdE93Z2kxa0Z6eFRhYUhhbFJzUS1mZWtmbXlMX3VGcVZjdnlQQkhwSl9zclE0MVlMSFB6NFc1dDZKYmJOc1B5eEx6ZDc4VFM5ZTk0X2ZJeXRBQm5zTk5haThLckE5cDZ3MVp2NzBteEl5alpDcVgxMnlOcjNtbnlROXY5em5uZnhNaXN5YmhaU2lvVEhwZXg4dGNqWWJTaEZfWmVIdU9qVHNmWg?oc=5"
+    },
+    {
+     "titulo": "Técnico do Palmeiras, Abel Ferreira lamenta rebaixamento do Inter: \"É bom na primeira divisão\"",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPd3dyaXFaVkxkdlhDTDF4RjRpUHR4Zk9kY2NIdzRYcm0tX1NJTTJDbUFzQWN1NWlGbHFOYWRyTVlWWjFXbHR2RldmT1VwU3R3MEJMRERTb21qMW9ETDRrenVrVnpCanJYY1VPd2ZBaEU1YWttSjhFeGEtMk50VFBTdUVnYS1Ec1paQlBaWGtaWk5oUzVBdi1qbDV6NEN5SVRHUlY4V1lrMnp6ZldROE11MU1hZmFaN0Z1U0oxeEQ5bFNkNTRPQWt0R19Uem1nSE1JRVVmb3diWG9EWnVDbDlmUWhxSTFwYzVIV2xxOXNpZ0Zvc0p1OFMwOTEza9IBigJBVV95cUxQTUV5SUtmRXhvY3lQUnl4SDRQcWZhWVpNdHZvbkZIZkJ1UkV6dUtVRUktOTF1REVrNFNUdFdfbGtPN2d2dEUtNVdpY0ZBMno3TlVSUmRFUGJ5RmtYa0RqUWJna3ZZZ0hwQTZycEpvaWJRYWhIX2dUMkFheW5ubERPcm9CWG8weUZFR0p2VURsWWNheDUyUEg2V1JGOHp0cmFEb0UyWmJnOVBmVlB2c29EN09ZcHRqeExyMVFWdzNhLWExOUlnN2N6OHpZbEw1R3I0SmJjVjg1ajB2cVBUbXpFa0dkVDhrSWRpWThQbFpHYmkxb1VMN3dGeG1wT3psakNscWdfS0x4UFRHQQ?oc=5"
+    },
+    {
+     "titulo": "Abel Ferreira diz o que campanha da Libertadores ensinou ao Palmeiras e destaca Carlos Miguel: 'Era um tabu na minha era'",
+     "fonte": "ESPN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CWEs0dXQ1LTlPemM3YmhtMjlrYXpJN3NvRnRhQ0JrSEpJdEc3VG1zQlNKbHFWNHIzNDdvLTBuV1BmdF9LLUFNdWtHUnRkc2FJMHBhRVM0cjN1alFFYWc?oc=5"
+    },
+    {
+     "titulo": "Meia do Toluca preferiu Europa ao Palmeiras, mas é desfalque no Mundial",
+     "fonte": "UOL",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW9LX0RTUzFZUGFwX3UxdzVXQTQ3ZXlYQTduVTh5Z3lNMTJxOXFuYnFxOUk2ZFhwWGZfRFNRS3VBRnJxcUNmWjhNNG0yc2EzeXRBS045SkR6dmhpWTZQZG9iN2ZlcERyNWhQR2taT21ITkhhdy1lS1JSa1VJVmV1X0xIZ3hXUmxwcmlucERGdDMyaTF3QkhuRzM4YnRTWkxDN2k4c3oxZVFOTnhLWVRudlNMa3pTR3JSOXBRbmRzMUg0Y0JsRTRocUxxOExUbXJkU1diUE5oVDVOdw?oc=5"
+    }
+   ],
+   "youtube": {
+    "amostra": [
+     {
+      "id": "fmoxatlDYNA",
+      "titulo": "AEROPORCO | EMBARQUE DO PALMEIRAS PARA O MUNDIAL DE CLUBES",
+      "canal": "CazéTV",
+      "views": 450827,
+      "likes": 7596,
+      "comentarios": 160,
+      "publicado": "2026-12-07T15:38:06Z",
+      "duracao_s": 2140,
+      "live": true,
+      "url": "https://www.youtube.com/watch?v=fmoxatlDYNA"
+     },
+     {
+      "id": "lyzpx25NqJA",
+      "titulo": "FLAVIO PRADO SE IRRITA AO VIVO COM COMPARAÇÃO ENTRE ABEL FERREIRA E TELÊ SANTANA!",
+      "canal": "Jovem Pan Esportes",
+      "views": 264197,
+      "likes": 4170,
+      "comentarios": 753,
+      "publicado": "2026-12-07T19:30:32Z",
+      "duracao_s": 53,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=lyzpx25NqJA"
+     },
+     {
+      "id": "t6QohC-eqyI",
+      "titulo": "Abel Ferreira mira o BI MUNDIAL do Palmeiras contra o PSG! 🏆💚",
+      "canal": "FUTEBOL S90",
+      "views": 145321,
+      "likes": 425,
+      "comentarios": 130,
+      "publicado": "2026-12-07T00:40:20Z",
+      "duracao_s": 6,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=t6QohC-eqyI"
+     },
+     {
+      "id": "ui2hfVYCRZ8",
+      "titulo": "Leila Pereira mira o BI MUNDIAL e quer mais títulos com o Palmeiras!",
+      "canal": "LINE FUTEBOL",
+      "views": 110860,
+      "likes": 378,
+      "comentarios": 90,
+      "publicado": "2026-12-07T13:00:37Z",
+      "duracao_s": 6,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=ui2hfVYCRZ8"
+     },
+     {
+      "id": "Fh1WWPru6EE",
+      "titulo": "Abel projeta o BI MUNDIAL do Palmeiras! 🏆",
+      "canal": "FUTEBOL B9",
+      "views": 90303,
+      "likes": 415,
+      "comentarios": 112,
+      "publicado": "2026-12-07T01:20:17Z",
+      "duracao_s": 6,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Fh1WWPru6EE"
+     },
+     {
+      "id": "Kof8q4HdD8U",
+      "titulo": "CONHEÇA O TOLUCA: ADVERSÁRIO DO PALMEIRAS NO MUNDIAL",
+      "canal": "Footsplaining",
+      "views": 75871,
+      "likes": 891,
+      "comentarios": 78,
+      "publicado": "2026-12-06T21:00:12Z",
+      "duracao_s": 441,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=Kof8q4HdD8U"
+     },
+     {
+      "id": "ei_9QZMcQRY",
+      "titulo": "Abel Ferreira maior treinador da história do futebol brasileiro #palmeiras #copadobrasil #mundial",
+      "canal": "Um Palmeirense No Pedaço ",
+      "views": 61083,
+      "likes": 949,
+      "comentarios": 21,
+      "publicado": "2026-12-07T14:47:31Z",
+      "duracao_s": 10,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=ei_9QZMcQRY"
+     },
+     {
+      "id": "IildQ7bCGLM",
+      "titulo": "A prateleira do Abel: 13 taças no Palmeiras e um espaço guardado para o Mundial #Shorts",
+      "canal": "FutCards",
+      "views": 43172,
+      "likes": 1466,
+      "comentarios": 64,
+      "publicado": "2026-12-06T23:21:27Z",
+      "duracao_s": 60,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=IildQ7bCGLM"
+     },
+     {
+      "id": "VOXLjhqIG14",
+      "titulo": "PALMEIRAS É CAMPEÃO DA COPA DO BRASIL E VIAJA PARA O MUNDIAL | REAPRESENTAÇÃO",
+      "canal": "Jogo Aberto",
+      "views": 38255,
+      "likes": 930,
+      "comentarios": 30,
+      "publicado": "2026-12-07T21:30:05Z",
+      "duracao_s": 5614,
+      "live": true,
+      "url": "https://www.youtube.com/watch?v=VOXLjhqIG14"
+     },
+     {
+      "id": "VxBePsgOGzM",
+      "titulo": "O PALMEIRAS PODE SER CAMPEÃO DO MUNDO, MAS TEM UM PROBLEMA",
+      "canal": "Futebol Máximo",
+      "views": 37691,
+      "likes": 1467,
+      "comentarios": 124,
+      "publicado": "2026-12-07T01:20:12Z",
+      "duracao_s": 742,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=VxBePsgOGzM"
+     },
+     {
+      "id": "pIOjKRVhm6A",
+      "titulo": "PALMEIRAS: \"TEM DESTA VEZ O MELHOR DOS SEUS TIMES! MUNDIAL É UM SONHO POSSÍVEL\", DIZ ARNALDO",
+      "canal": "UOL Esporte",
+      "views": 31133,
+      "likes": 1025,
+      "comentarios": 53,
+      "publicado": "2026-12-07T13:19:46Z",
+      "duracao_s": 180,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=pIOjKRVhm6A"
+     },
+     {
+      "id": "0_bdL5rQEzA",
+      "titulo": "Leila Pereira manda recado a Abel Ferreira: “Agora quero o Mundial!”",
+      "canal": "Fala do Jogo",
+      "views": 29488,
+      "likes": 264,
+      "comentarios": 23,
+      "publicado": "2026-12-07T14:45:52Z",
+      "duracao_s": 8,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=0_bdL5rQEzA"
+     },
+     {
+      "id": "wEYJztLM_no",
+      "titulo": "EMOCIONANTE: JOGADORES DO PALMEIRAS REVELAM SACRIFÍCIOS NA FINAL DA COPA DO BR E JÁ MIRAM O MUNDIAL",
+      "canal": "Litoral News",
+      "views": 27086,
+      "likes": 480,
+      "comentarios": 15,
+      "publicado": "2026-12-07T00:39:04Z",
+      "duracao_s": 970,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=wEYJztLM_no"
+     },
+     {
+      "id": "4GEmCpcWwqc",
+      "titulo": "😱 RIZEK E FELIPE MELO SE IMPRESSIONAM COM ABEL FERREIRA: \"DINASTIA PALMEIRAS!\"",
+      "canal": "VS ESPORT",
+      "views": 25003,
+      "likes": 401,
+      "comentarios": 5,
+      "publicado": "2026-12-07T00:43:16Z",
+      "duracao_s": 4675,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=4GEmCpcWwqc"
+     },
+     {
+      "id": "edJWqXQQlJU",
+      "titulo": "NETO CRAVA PALMEIRAS CAMPEÃO DO MUNDIAL 🏆 #Palmeiras #craqueneto #mundial2026",
+      "canal": "JogoAbertoFC",
+      "views": 22032,
+      "likes": 518,
+      "comentarios": 30,
+      "publicado": "2026-12-07T21:31:04Z",
+      "duracao_s": 65,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=edJWqXQQlJU"
+     },
+     {
+      "id": "0Utrwlta9es",
+      "titulo": "DRACENA ALOPROU RENATA  | JOGO ABERTO AO VIVO! | \"VAMOS EM BUSCA DO MUNDIAL!\" | PALMEIRAS 2X1 GRÊMIO",
+      "canal": "Palestra Verde",
+      "views": 17702,
+      "likes": 204,
+      "comentarios": 6,
+      "publicado": "2026-12-07T14:56:45Z",
+      "duracao_s": 995,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=0Utrwlta9es"
+     },
+     {
+      "id": "yK1Tms7qtNA",
+      "titulo": "PALMEIRAS EMBARCA PARA O MUNDIAL NO QATAR EM AVIÃO LUXUOSO; VEJA AS ACOMODAÇÕES DOS JOGADORES",
+      "canal": "UOL Esporte",
+      "views": 16866,
+      "likes": 144,
+      "comentarios": 10,
+      "publicado": "2026-12-07T20:42:54Z",
+      "duracao_s": 96,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=yK1Tms7qtNA"
+     },
+     {
+      "id": "xbtn-GkiuOM",
+      "titulo": "Se o ABEL ganhar o MUNDIAL ninguém vai aguentar...",
+      "canal": "Davy Jones Torcedor",
+      "views": 15396,
+      "likes": 251,
+      "comentarios": 4,
+      "publicado": "2026-12-07T00:49:33Z",
+      "duracao_s": 202,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=xbtn-GkiuOM"
+     },
+     {
+      "id": "73HOtjjiPHQ",
+      "titulo": "🚨 PALMEIRAS x TOLUCA: TUDO SOBRE O CONFRONTO PELO MUNDIAL DE CLUBES!",
+      "canal": "CANAL JP PALMEIRAS",
+      "views": 13122,
+      "likes": 175,
+      "comentarios": 8,
+      "publicado": "2026-12-07T19:55:08Z",
+      "duracao_s": 1107,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=73HOtjjiPHQ"
+     },
+     {
+      "id": "2c0gvOc1xnA",
+      "titulo": "✈️ PALMEIRAS JÁ ESTÁ A CAMINHO DO CATAR! COMEÇOU A MISSÃO MUNDIAL! 🏆💚",
+      "canal": "AMICI 1914",
+      "views": 10786,
+      "likes": 933,
+      "comentarios": 4,
+      "publicado": "2026-12-08T01:39:33Z",
+      "duracao_s": 4521,
+      "live": true,
+      "url": "https://www.youtube.com/watch?v=2c0gvOc1xnA"
+     },
+     {
+      "id": "44elf61m2WI",
+      "titulo": "ABEL FERREIRA REVELA BASTIDORES DO VESTIÁRIO E PROJETA MUNDIAL: 'NINGUÉM QUER MAIS DO QUE NÓS'",
+      "canal": "UOL Esporte",
+      "views": 10509,
+      "likes": 162,
+      "comentarios": 9,
+      "publicado": "2026-12-07T16:42:53Z",
+      "duracao_s": 634,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=44elf61m2WI"
+     },
+     {
+      "id": "-uqA2YmEXh0",
+      "titulo": "Abel Ferreira foca o Palmeiras antes do Mundial",
+      "canal": "Fala Torcedor Cortes",
+      "views": 10415,
+      "likes": 248,
+      "comentarios": 3,
+      "publicado": "2026-12-06T20:01:01Z",
+      "duracao_s": 36,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=-uqA2YmEXh0"
+     },
+     {
+      "id": "AH_7926npj4",
+      "titulo": "VERDÃO CONQUISTA SEU 5º TÍTULO DE COPA DO BRASIL! ABEL FERREIRA PREPARA ELENCO PRO MUNDIAL NO CATAR!",
+      "canal": "LINK ALVIVERDE",
+      "views": 8854,
+      "likes": 622,
+      "comentarios": 1,
+      "publicado": "2026-12-07T23:02:12Z",
+      "duracao_s": 6310,
+      "live": true,
+      "url": "https://www.youtube.com/watch?v=AH_7926npj4"
+     }
+    ],
+    "consulta": "Palmeiras Abel Ferreira Mundiais",
+    "n_videos": 23,
+    "mais_de": true,
+    "views": 1555972,
+    "top": [
+     {
+      "titulo": "AEROPORCO | EMBARQUE DO PALMEIRAS PARA O MUNDIAL DE CLUBES",
+      "canal": "CazéTV",
+      "views": 450827,
+      "url": "https://www.youtube.com/watch?v=fmoxatlDYNA",
+      "publicado": "2026-12-07T15:38:06Z",
+      "do_canal": false
+     },
+     {
+      "titulo": "FLAVIO PRADO SE IRRITA AO VIVO COM COMPARAÇÃO ENTRE ABEL FERREIRA E TELÊ SANTANA!",
+      "canal": "Jovem Pan Esportes",
+      "views": 264197,
+      "url": "https://www.youtube.com/watch?v=lyzpx25NqJA",
+      "publicado": "2026-12-07T19:30:32Z",
+      "do_canal": false
+     },
+     {
+      "titulo": "Abel Ferreira mira o BI MUNDIAL do Palmeiras contra o PSG! 🏆💚",
+      "canal": "FUTEBOL S90",
+      "views": 145321,
+      "url": "https://www.youtube.com/watch?v=t6QohC-eqyI",
+      "publicado": "2026-12-07T00:40:20Z",
+      "do_canal": false
+     }
+    ]
+   }
+  },
+  {
+   "tema": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026",
+   "categoria": "Jogo e resultado",
+   "clubes": [
+    "Palmeiras",
+    "Grêmio"
+   ],
+   "foco": true,
+   "nota": 67.3,
    "sinais": {
     "busca": 65,
-    "aceleracao": 51,
-    "midia": 100,
+    "aceleracao": 25,
+    "midia": 58,
     "aderencia": 100,
-    "youtube": 0
+    "youtube": null
    },
    "fator_categoria": 1.149,
    "trafego_google": 0,
    "busca_torcedor": "palmeiras e grêmio",
    "termos_trends": [],
-   "n_fontes": 21,
-   "n_manchetes": 28,
-   "assinatura": "brasi|palme|copa|titul",
+   "n_fontes": 3,
+   "n_manchetes": 3,
+   "assinatura": "campe|brasi|copa|palme",
    "ja_coberto": null,
    "sugestao": {
     "formato": "Corte da live com a reação (30 a 90 s)",
-    "gancho": "Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil. Por trás disso, tem dois lados que não querem a mesma coisa.",
-    "titulo_thumb": "QUEM TEM RAZÃO?",
-    "pergunta_enquete": "Qual sua opinião: Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil; veja o ranki?",
-    "tecnica": "Conflito",
+    "gancho": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026. Isso é bom ou ruim para o Palmeiras? Responde antes de ver a minha análise.",
+    "titulo_thumb": "E AGORA, PALMEIRAS?",
+    "pergunta_enquete": "Qual sua opinião: Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026?",
+    "tecnica": "Pergunta aberta",
     "ganchos": [
      {
-      "tecnica": "Conflito",
-      "texto": "Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil. Por trás disso, tem dois lados que não querem a mesma coisa.",
-      "thumb": "QUEM TEM RAZÃO?"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil. Parece que está tudo resolvido. No futebol, quase nunca está.",
-      "thumb": "NÃO É BEM ASSIM"
-     },
-     {
       "tecnica": "Pergunta aberta",
-      "texto": "O que o Palmeiras precisa fazer para vencer esse jogo?",
+      "texto": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026. Isso é bom ou ruim para o Palmeiras? Responde antes de ver a minha análise.",
       "thumb": "E AGORA, PALMEIRAS?"
      },
      {
       "tecnica": "Aposta",
-      "texto": "Eu aposto que o Palmeiras [VENCE / EMPATA / PERDE], e explico por quê. Qual é o seu placar?",
+      "texto": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026. Eu já tenho meu palpite de como isso termina: [SEU PALPITE]. E você?",
+      "thumb": "MEU PALPITE"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026. Nem todo mundo no Palmeiras vai gostar disso, e eu vou explicar por quê.",
+      "thumb": "PALMEIRAS x GRÊMIO"
+     },
+     {
+      "tecnica": "Contradição",
+      "texto": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026. Todo mundo leu a manchete; quase ninguém leu o que está por trás.",
+      "thumb": "NÃO É BEM ASSIM"
+     }
+    ]
+   },
+   "manchetes": [
+    {
+     "titulo": "Palmeiras insaciável em 2026: Campeão da Libertadores e da Copa do Brasil",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVQ1UVhuazJINDNJZ0tuQ0RfUkhJQVp1ZXV6OXhEM3ZPNlhDZ0VWT3Q2eXlQeFp6WVNMVjZ6S3plZ1FaMnRvVjh2cHo3bkt5cUEwclk2X0U4eXk5bF82clpxT0RxaE1Pd0pOTnV5Vm0teE9DS0E5QzlSWlRCUXhYWm9SYXlhQkhGVURZVVh2OWJaWVZhN0ZtcE94ZVVGcWY1dDRvck9DU1NSYUVZb09zUmRCVC1nejNTR0U3aFI3TlJWYkdyRjNMVTI5VzZHQ0E0NFM3cTJqRGgxUdIB6AFBVV95cUxQVXJGR3ZKRDdhcnVoMk9UZTNUMUh0VzRNdmw0cXZuc1RRM2YtLVFueUxIak1QMXpDT0dSamU0WWhjRVJzdnRTVDhzZkdBWUxFdjlSRUI2VGh1aDVvN1g2VXMxNlFWWUNhcDdfblRBRzJPR3NKcXQ5M19MeWZKX2lIcjBOcGxSZXNkSm92U0N4WUxzSndmSGt4MnNVLV9TQUtlMnJjTnJDcWhaSzU1eVc1Y3BWQ0JvV0hfeGtoVFVpeV9nSHlGRW5WR2JQSWRNa1ROVENvbHNPajRsYjgya0laSlAyOWZnWXRC?oc=5"
+    },
+    {
+     "titulo": "Campeão da Copa do Brasil, Verdão inicia protocolo de adaptação para o Catar",
+     "fonte": "Palmeiras",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWkpTRTBmaWlrNldfVWNxRUk4eldnM0VKaFdLdExuZmVCc0FkS3dLSjhnZlNnZHRpN0dRb3NMdjIzWlBfR192QlRvUkJ1dGl2TmlMLVJhLWNzV3ZEZnp2ektsYzE1UXdXTWs3N2JTMnhrWXhobjVUSXZQbTZsWTRybEZvWmdDcGY2WTlBSzB1RzJUSllXdW9aWkhnQVlScjVHb19rYjFtTC1qYjRRcl9j?oc=5"
+    },
+    {
+     "titulo": "Palmeiras vence o Grêmio e é campeão da Copa do Brasil 2026",
+     "fonte": "bra1.com.br",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmdlN0NQVVhCRzR5dGVDbjVqR0dFR1Q0cXRFRjZIbHFqZGtfeGgxNG5xMjh3aWFUNjNyWjBWZm5xd1hIazJkT2pnYkdGaDEyeWp0ZUFEa01PN3VqVGFYa2JvRmNZY1NxeTd5MnJxeVZXa25RRUhoVl9oZXp4V0s4VkI5X1VmdHpLWDgzNk9kckk5eWJGZU5HdFFmSUlIMUNROERvVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "tema": "Carol Portaluppi pede jogador do Palmeiras no Grêmio: \"Só perdoo se você vier\"",
+   "categoria": "Seleção",
+   "clubes": [
+    "Palmeiras",
+    "Grêmio"
+   ],
+   "foco": true,
+   "nota": 67.3,
+   "sinais": {
+    "busca": 65,
+    "aceleracao": 62,
+    "midia": 46,
+    "aderencia": 100,
+    "youtube": null
+   },
+   "fator_categoria": 1.0,
+   "trafego_google": 0,
+   "busca_torcedor": "palmeiras e grêmio",
+   "termos_trends": [],
+   "n_fontes": 2,
+   "n_manchetes": 2,
+   "assinatura": "palme|pede|jogad|prime",
+   "ja_coberto": null,
+   "sugestao": {
+    "formato": "Lista ou ranking (3 a 5 min)",
+    "gancho": "Minha aposta para a vaga de Portaluppi: [SEU PALPITE]. Qual é a sua?",
+    "titulo_thumb": "MEU PALPITE",
+    "pergunta_enquete": "Qual sua opinião: Carol Portaluppi pede jogador do Palmeiras no Grêmio: \"Só perdoo se você vier\"?",
+    "tecnica": "Aposta",
+    "ganchos": [
+     {
+      "tecnica": "Aposta",
+      "texto": "Minha aposta para a vaga de Portaluppi: [SEU PALPITE]. Qual é a sua?",
+      "thumb": "MEU PALPITE"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Carol Portaluppi pede jogador do Palmeiras no Grêmio. Clube e Seleção puxando para lados diferentes: quem tem razão?",
+      "thumb": "PALMEIRAS x GRÊMIO"
+     },
+     {
+      "tecnica": "Contradição",
+      "texto": "Carol Portaluppi pede jogador do Palmeiras no Grêmio. Todo mundo está olhando para um lado; o que importa para a Seleção está do outro.",
+      "thumb": "NÃO É BEM ASSIM"
+     },
+     {
+      "tecnica": "Pergunta aberta",
+      "texto": "Se você fosse o técnico da Seleção, quem chamaria agora?",
+      "thumb": "E AGORA, PALMEIRAS?"
+     }
+    ]
+   },
+   "manchetes": [
+    {
+     "titulo": "Elias se rende a jogador do Palmeiras e pede primeira chance na Seleção Brasileira: 'Joga muito'",
+     "fonte": "ESPN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZGlGQ2NSeXJWNFVpdGxGTGZuY3ZNbEN1bE4zRmJDTXFXaTBTZGQ4b3ZJMFIyOHlzLXdJYjExXzNkNHJzMUVjX2FPLWRBR0dNOUROczgwRExJTW9hQjgtblptV0lGb3Z6a3JtbW1RWDhLYnBjQmN1bXhFbzJVTC12amVqY0k0UnZnbm5jNl83NWgzV3B6NGUxWHRTMUF3Y2NpbkdPQ1JkTHI0QndyN2lNRkVXRmNYeFQ1eDBFTEZLSVlTYUF0eHUzQVAxSnV3Snl1OFFiNVdYeWpUQVhtX0tiX0RSOEVSUQ?oc=5"
+    },
+    {
+     "titulo": "Carol Portaluppi pede jogador do Palmeiras no Grêmio: \"Só perdoo se você vier\"",
+     "fonte": "GZH",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZ0MtOXRpTTJmM0ZJd1JiMlNCSVctYk42VDhEaTdTVGI3UmExZGJtSFl2Wlh0SThZcS11Vnk1MW9jdHBYQWp5MU51R2JjQTZMT3lFYTJ6TVZCTzFiUU5Mc01mZTdYczVldjZJTkVWbm1jVFpHR19ITjJOUFQ4Q3pINmFYQk83YmZHZEJEYXNoZlQyOTc4OEJ5T2diSVJ3VWktejlBZ1lVeXp1MmFTVm5QV24zaURfVVAwSElLMmZDZ3h1b25uNG1UYW5HZDFYTzl6dVlKMjJRX2xhYmVSOXdWUW5jeUtVYVp2VFpCTW1VandRMXRianRhU3BFVl9YU0U?oc=5"
+    }
+   ]
+  },
+  {
+   "tema": "Lingard não atinge meta para renovação automática e deve deixar o Corinthians em 2027",
+   "categoria": "Mercado da bola",
+   "clubes": [
+    "Corinthians",
+    "Vasco"
+   ],
+   "foco": true,
+   "nota": 66.8,
+   "sinais": {
+    "busca": 70,
+    "aceleracao": 54,
+    "midia": 58,
+    "aderencia": 100,
+    "youtube": 59
+   },
+   "fator_categoria": 1.0,
+   "trafego_google": 0,
+   "busca_torcedor": "lingard corinthians",
+   "termos_trends": [],
+   "n_fontes": 3,
+   "n_manchetes": 3,
+   "assinatura": "corin|deve|renov|ating",
+   "ja_coberto": null,
+   "sugestao": {
+    "formato": "React rápido (1 a 3 min)",
+    "gancho": "“lingard corinthians”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+    "titulo_thumb": "VOCÊ PESQUISOU",
+    "pergunta_enquete": "Qual sua opinião: Lingard não atinge meta para renovação automática e deve deixar o Corinthians em 2027?",
+    "tecnica": "Dado",
+    "ganchos": [
+     {
+      "tecnica": "Dado",
+      "texto": "“lingard corinthians”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+      "thumb": "VOCÊ PESQUISOU"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Lingard não atinge meta para renovação automática e deve deixar o Corinthians em 2027. Nessa negociação, alguém vai sair perdendo.",
+      "thumb": "QUEM TEM RAZÃO?"
+     },
+     {
+      "tecnica": "Contradição",
+      "texto": "Todo mundo está comemorando essa negociação do Corinthians. Eu vejo um risco que ninguém está comentando.",
+      "thumb": "NÃO É BEM ASSIM"
+     },
+     {
+      "tecnica": "Pergunta aberta",
+      "texto": "Esse negócio vale a pena para o Corinthians? Pensa bem antes de responder.",
+      "thumb": "E AGORA, CORINTHIANS?"
+     },
+     {
+      "tecnica": "Aposta",
+      "texto": "Eu aposto: esse negócio [SAI / NÃO SAI] até o fim do mês. Se eu errar, pode me cobrar nos comentários.",
       "thumb": "MEU PALPITE"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Palmeiras pentacampeão da Copa do Brasil ganha pôster",
-     "fonte": "Tribuna Online",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcTZUM0xfMk8zU3BWaUNxTlJFYWZsNDZCY1paLWV5ZVRta1RyWHBMVFZ1eXpWY1ZzZUxHOXBpRHNFaGN0WUZjd1FQa3hkUG9nMkJKanFPTHV4VVpMdDFscTBqWGJ3amo3QXd0VFRBcURkS0dteUJYVzdObHlqRC1hWnZTUmFIMDZ5Q09ueQ?oc=5"
+     "titulo": "Vasco faz consulta por jogador que deve deixar o Corinthians",
+     "fonte": "Terra",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzRqU3RLZ0xxODdNUUNhWDFiclhQVGdQby1yS085dzBqcURhcFI4OC00NC0yenZ5QThpYkI4eTdyNTlkcGY0cjFRWG9SUEZWdERVRVB6ZFR3TnVoQk03emc5a0FjYlZ5NXBPUE8yUkFvU0d0OEVJRjJlaGY0TU5SZUtkRTAzcUhVNkdwTTlYVzJSeUg5c0JtMnVWdGYxV0FwcGhsS1NGRHcxQXhidlVSeXJqaUZQQndFdGs5RHZqY1duS2s4ckJBSnFodHhoc1E2N3h2QVNSVWF6dnpMSkhn?oc=5"
     },
     {
-     "titulo": "Com cinco títulos da Copa do Brasil, Palmeiras entra para grupo seleto",
-     "fonte": "Agência Brasil",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYXIwa1ZINWJYYXBVUFIzQV9JbVRkTjJZOW9Jc2dEZ3R2SlNmc1ZDdV9FOWpHdWRKYmd2OXp3TTZKazVINjROeEQxaC12Q1NxTjhFd0ZIT2l4WUVmZDR5ekFqNHRtUTRsUF92YkZjaDY4SzIxbGRXdncwR1Jlb25paDBia21RSVRUaDRTNGRUWGtkNWFkX2pmcmRkY1FNczRHNVNhVjEyb3E3a1NVb2xrWVFrS2tlbGlVLUpQS1pDamhUU0tWSDZYLTNxSkRkS0ZBQ2RiZ2tjWWJxclBpSUY4Xw?oc=5"
+     "titulo": "Lingard não atinge meta de renovação no Corinthians e deve ficar livre no mercado",
+     "fonte": "365Scores",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNlVYTE9rd0ZCWVhDNUtNR0NobEdNeXhHdS10dkFacDQzTTV4bVpPbGFYUF9la09KNUNwbGx6dm93VTVFYzZ4Mk1WR1hrMG1kSXk5M3pHQ1laVXRDQ0l2Wk80bjBnYUhBWmhwakJQZkEyUkVLWEpIaVMyR25LZmpHODUxNTlnQkpwSmRxZV9ieFVtaThldTJVa2NKRFpXMGdhUHhZcXBEQ0ZfUQ?oc=5"
     },
     {
-     "titulo": "Palmeiras amplia liderança de títulos nacionais após penta da Copa do Brasil; veja o ranking",
-     "fonte": "Exame",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXhNQ2Znd3p5RHVVdGE4alhkbjNZS1VXemgyWV95ZDNtR1dVanpCa3pscmpLTHhfMExncGVlRGZyRThVcmpVOFEta0hHZE5yR0JUa1dfNnQwclRma2R2WTRNejB0Smh3ZlNyNjZqSThxQ3FPU0RlS3NieVdlZ3VRWnliT3J3a1BpODRJWENuY3Q4VjdnOXBRY0xqUHJ3Sk1mcXQySVkxU2tKblFHWTNweTBxSFpURElRQUE?oc=5"
-    },
-    {
-     "titulo": "Após título da Copa do Brasil, Palmeiras embarca rumo ao Catar para a Copa Intercontinental",
-     "fonte": "Blog do Márcio Rangel",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOal9RUXljZUFqVUxOQUhQcTdZNzZ2X1lwZEh6QnJjTWxCbktlbWFRMDJZNEJiZGxqeUJjQm41bVZXSXFVM2U4eVBHeHRPUmhQY04yT0lOZFpQUlRXYkZQa21GS09LejdLMjlPaGt0T0FrS2ZrVlZhaHRqT2o4SVVlU0d0NF9mQUQzMmNXQkRaY0xnU0R5OV9hZUl3U2dzeks5ZXFVRndZTVdNUEF0TTB6WWIzQjNiY2tUUkZiaW1IUGlDNFlsWXlqNHFKTWR4eUF5T3c?oc=5"
-    },
-    {
-     "titulo": "Palmeiras conquista Copa do Brasil e garante premiação milionária",
-     "fonte": "Times Brasil | CNBC",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblFxZUc2V3ZOdzMxOElYbVJLVVc4ZTY4TXdvaXd1YW5WaUFVSmpwTDlnN2J2LUNlSHF1MUpESUxVU0pRelRhMWN2MVFXZl81RTdoRGFJSjRhMnNXSS13V2FSY2c1SlktdVBQVmFZT0J5SEU5NkRqdWc1MXBaSTJUeVV1MFV2bFVDREtOS005bk1DYUxZcHJB?oc=5"
+     "titulo": "Lingard não atinge meta para renovação automática e deve deixar o Corinthians em 2027",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU3hGS1drUzFudHpKc21GVXY1MkJSUnFNOGxxYW1xQ05ocmQ0OUNrRHdCX01WWXBpT1hjQU1BLVZfY3NiNlVidlJicXBaSVUtYmRZbmNyLWd6SlBIMGdSMnc1NXYzYndqczhWRHhvQ1M0SWp5UmpmUDlQNG1PczAtczFJUUNfOXNmWGVzV1RGRG9EX09wSy1HanRWb19yM1R3emxaMkRMRDYxV0RJSlRtVXNfT1N0MEpFb0N2TU5VTTdRa0xBOG9VR3VtVkRGZk85ZW9aeXpMckNoTFFRV0Fib1JyeE5LZC1ocUxrTy130gH8AUFVX3lxTE1rc3VRZURMdXJkVFhZcGVQcjN0RWZ1NFFHSHh6OXFtRHIwU3RLbTJfRG1MaXBkbkNCRVNjbjJuWXJlelc5ZDE0OFJEWXd6ekV6UjJhT2ozbEJBbDZIQkJzWlZHdndrZlBxWnQxd09GUndtUXI3UVp4VF8wSzg5MXVuX1lPZlJ1aFZMLUtOSTdfQ3kyNEFWTENNME55cnByUG9VaFBlbnpuV3NzV1ZrTlBLX0ZBTUJ4QWc5QUt5TzdzeVdLS2xfbVQxZmFYT2FjWEVYSGExbmRJRjBjNFpMR2pBeEFiazhETElVTXk4REYyMFlEMlBzR3Bpc1dELQ?oc=5"
     }
    ],
    "youtube": {
-    "amostra": [],
-    "consulta": "Palmeiras penta liderança",
-    "n_videos": 0,
+    "amostra": [
+     {
+      "id": "eNeSwtFbtNo",
+      "titulo": "Lingard não atinge meta para renovação e deve deixar o Corinthians #corinthians #viral #timão #rells",
+      "canal": "Resenha @lvinegra",
+      "views": 5149,
+      "likes": 96,
+      "comentarios": 1,
+      "publicado": "2026-12-07T12:31:32Z",
+      "duracao_s": 20,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=eNeSwtFbtNo"
+     },
+     {
+      "id": "lMF_ad7rVWQ",
+      "titulo": "Lingard não atinge meta e deve deixar o Corinthians após 34 jogos e 2 gols",
+      "canal": "Dossiê da Fiel",
+      "views": 1005,
+      "likes": 18,
+      "comentarios": 1,
+      "publicado": "2026-12-07T12:00:02Z",
+      "duracao_s": 41,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=lMF_ad7rVWQ"
+     },
+     {
+      "id": "9bIPDrbIj4U",
+      "titulo": "Lingard precisava de 35 jogos e só chegou a 14: deve deixar o Timão",
+      "canal": "ShortsTimão",
+      "views": 598,
+      "likes": 13,
+      "comentarios": 1,
+      "publicado": "2026-12-07T14:41:27Z",
+      "duracao_s": 49,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=9bIPDrbIj4U"
+     }
+    ],
+    "consulta": "Corinthians Lingard renovação atinge",
+    "n_videos": 3,
     "mais_de": false,
-    "views": 0,
-    "top": []
+    "views": 6752,
+    "top": [
+     {
+      "titulo": "Lingard não atinge meta para renovação e deve deixar o Corinthians #corinthians #viral #timão #rells",
+      "canal": "Resenha @lvinegra",
+      "views": 5149,
+      "url": "https://www.youtube.com/watch?v=eNeSwtFbtNo",
+      "publicado": "2026-12-07T12:31:32Z",
+      "do_canal": false
+     },
+     {
+      "titulo": "Lingard não atinge meta e deve deixar o Corinthians após 34 jogos e 2 gols",
+      "canal": "Dossiê da Fiel",
+      "views": 1005,
+      "url": "https://www.youtube.com/watch?v=lMF_ad7rVWQ",
+      "publicado": "2026-12-07T12:00:02Z",
+      "do_canal": false
+     },
+     {
+      "titulo": "Lingard precisava de 35 jogos e só chegou a 14: deve deixar o Timão",
+      "canal": "ShortsTimão",
+      "views": 598,
+      "url": "https://www.youtube.com/watch?v=9bIPDrbIj4U",
+      "publicado": "2026-12-07T14:41:27Z",
+      "do_canal": false
+     }
+    ]
    }
   },
   {
@@ -2288,24 +1945,24 @@
    "termos_trends": [],
    "n_fontes": 3,
    "n_manchetes": 3,
-   "assinatura": "flame|semif|femin|vence",
+   "assinatura": "semif|flame|femin|vence",
    "ja_coberto": null,
    "sugestao": {
     "formato": "Corte da live com a reação (30 a 90 s)",
-    "gancho": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. A leitura óbvia é uma. A que importa é outra.",
-    "titulo_thumb": "NÃO É BEM ASSIM",
+    "gancho": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. Por trás disso, tem dois lados que não querem a mesma coisa.",
+    "titulo_thumb": "FLAMENGO x BRAGANTINO",
     "pergunta_enquete": "Qual sua opinião: Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina?",
-    "tecnica": "Contradição",
+    "tecnica": "Conflito",
     "ganchos": [
      {
-      "tecnica": "Contradição",
-      "texto": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. A leitura óbvia é uma. A que importa é outra.",
-      "thumb": "NÃO É BEM ASSIM"
+      "tecnica": "Conflito",
+      "texto": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. Por trás disso, tem dois lados que não querem a mesma coisa.",
+      "thumb": "FLAMENGO x BRAGANTINO"
      },
      {
-      "tecnica": "Conflito",
-      "texto": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
-      "thumb": "FLAMENGO x BRAGANTINO"
+      "tecnica": "Contradição",
+      "texto": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. Parece notícia pequena. Não é.",
+      "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
@@ -2314,12 +1971,12 @@
      },
      {
       "tecnica": "Aposta",
-      "texto": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. Eu já tenho meu palpite de como isso termina: [SEU PALPITE]. E você?",
+      "texto": "Flamengo Maricá vence Red Bull Bragantino e garante vaga na semifinal da Copinha Feminina. Aposto que pouca gente entendeu o tamanho disso. Me cobra no fim da temporada.",
       "thumb": "MEU PALPITE"
      },
      {
       "tecnica": "Dado",
-      "texto": "“flamengo tem quantas copa do brasil”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+      "texto": "O torcedor está digitando “flamengo tem quantas copa do brasil” no Google agora. A resposta não é tão simples.",
       "thumb": "VOCÊ PESQUISOU"
      }
     ]
@@ -2425,71 +2082,138 @@
    }
   },
   {
-   "tema": "Palmeiras supera R$ 350 milhões em premiações e arrecada mais que o dobro do Flamengo em 2026",
-   "categoria": "Jogo e resultado",
+   "tema": "Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida",
+   "categoria": "Polêmica e bastidor",
    "clubes": [
-    "Palmeiras",
-    "Flamengo"
+    "Corinthians"
    ],
    "foco": true,
-   "nota": 65.5,
+   "nota": 66.4,
    "sinais": {
-    "busca": 60,
-    "aceleracao": 43,
-    "midia": 81,
+    "busca": 45,
+    "aceleracao": 71,
+    "midia": 58,
     "aderencia": 100,
     "youtube": null
    },
-   "fator_categoria": 1.149,
+   "fator_categoria": 1.0,
    "trafego_google": 0,
-   "busca_torcedor": "flamengo tem quantas copa do brasil",
+   "busca_torcedor": "ricardinho corinthians",
    "termos_trends": [],
-   "n_fontes": 6,
-   "n_manchetes": 6,
-   "assinatura": "palme|premi|flame|milho",
-   "ja_coberto": {
-    "titulo": "PALMEIRAS X FLAMENGO- RODADA 36",
-    "url": "https://www.youtube.com/watch?v=dYiIKVpbsa8"
-   },
+   "n_fontes": 3,
+   "n_manchetes": 3,
+   "assinatura": "ricar|corin|presi|torci",
+   "ja_coberto": null,
    "sugestao": {
-    "formato": "Corte da live com a reação (30 a 90 s)",
-    "gancho": "Palmeiras recebe quase R$ 300 milhões em premiações no ano e leva grande vantagem. Quase ninguém fez a conta do que isso significa para o Palmeiras.",
-    "titulo_thumb": "R$ 300 MILHÕES",
-    "pergunta_enquete": "Qual sua opinião: Palmeiras supera R$ 350 milhões em premiações e arrecada mais que o dobro do Flamengo em 2?",
-    "tecnica": "Dado",
+    "formato": "Explicador de bastidor (2 a 4 min)",
+    "gancho": "Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida. A leitura óbvia é uma. A que importa é outra.",
+    "titulo_thumb": "NÃO É BEM ASSIM",
+    "pergunta_enquete": "Qual sua opinião: Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida?",
+    "tecnica": "Contradição",
     "ganchos": [
      {
-      "tecnica": "Dado",
-      "texto": "Palmeiras recebe quase R$ 300 milhões em premiações no ano e leva grande vantagem. Quase ninguém fez a conta do que isso significa para o Palmeiras.",
-      "thumb": "R$ 300 MILHÕES"
-     },
-     {
       "tecnica": "Contradição",
-      "texto": "Palmeiras x Flamengo parece um jogo com dono. É exatamente aí que mora o perigo.",
+      "texto": "Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida. A leitura óbvia é uma. A que importa é outra.",
       "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
-      "texto": "Palmeiras x Flamengo: qual é o detalhe que vai decidir?",
-      "thumb": "E AGORA, PALMEIRAS?"
+      "texto": "Até onde essa história do Corinthians vai chegar?",
+      "thumb": "E AGORA, CORINTHIANS?"
      },
      {
       "tecnica": "Aposta",
-      "texto": "Meu palpite para Palmeiras x Flamengo: [SEU PLACAR]. Deixa o seu nos comentários.",
+      "texto": "Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida. Eu aposto que [SEU PALPITE]. Se eu acertar, você me deve um like.",
       "thumb": "MEU PALPITE"
      },
      {
+      "tecnica": "Dado",
+      "texto": "“ricardinho corinthians”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+      "thumb": "VOCÊ PESQUISOU"
+     },
+     {
       "tecnica": "Conflito",
-      "texto": "Palmeiras contra Flamengo vale mais do que três pontos, e os dois sabem disso.",
-      "thumb": "PALMEIRAS x FLAMENGO"
+      "texto": "Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida. Por trás disso, tem dois lados que não querem a mesma coisa.",
+      "thumb": "QUEM TEM RAZÃO?"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Flamengo ganha menos da metade do Palmeiras em premiações em 2026; veja o valor",
-     "fonte": "Exame",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzh4V040a1hsZmEzYXZXcC1VVm9lVVFmendNNnJZSWpnOUNXWmFCZWc0SUZ1cWdpU0VHV2dmQW5iYW93eldFUndLOENiRG5UMTFER3RqNWVFRGdfNy1ZdXJoaVljY2xYaXZzTWN3eGhpSlRKZzBJUnBERlJYaDFsYXJIY3VhQ3RVTE5kZGRKbklqd2dfc2Y4QUhzTU9vVk12MjVOMDJxMGU?oc=5"
+     "titulo": "Presidente do Corinthians crava sucesso de Ricardinho e faz promessa à torcida",
+     "fonte": "ESPN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPd0llTjFPTXpqVDdUQnEzSEFMcWNKMzNSQ2dZMmJKOUNVR2plWHhsd3haOUROcVhDX01LemR3MWtZeURsQ2x6VnRnZjdCWXJJa1ZpYUJUTHUzZ1dOMzhSREt5UW56bDRoNWliR3Q2UkF4bkt1NDJoTlFSS3VJNHNVWFlJaTUyOUQwb2Q2Q3VPNXJyQ05uRW1EU3FyaV9PY2VIbHJONEd0dWR4dnNUS1ctLXNBNnloMXdNdkFmTTNRb1daeTBPdXdBRmpCUjVBRmxQYnU4a2hydTh0dnRrRkhEdjBVc1VhRWVHYTRKQmNmME9NMlVKZzZJejVtM0hPZw?oc=5"
+    },
+    {
+     "titulo": "Presidente eleito confirma contratação e detalha função de Ricardinho no Corinthians",
+     "fonte": "Meu Timão",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT3ZqYnN1MVhoTGxkcFE3TFRzRlMtLS1LWnhqRVExX2RkcUxsYWFXMUdvUWpwdzRKc2gxbEVia1FOSUgteXp3b3Z4MGEyUlh5ZlhaTXBCNzgzcHZLS3pocTdnOU9MdkdOc29DVEhxOUlQVzUxazVYWnZZX0pNRWVfUnJLWW42V1J5WTYycUkyMXktd1ZhR2xJNHdBYThNXy0xRFkwUTgycjFGaEhVOG9xR1N3MU1zbXNuTlh4TmtNVGNtdDJTZGpoVVNVMA?oc=5"
+    },
+    {
+     "titulo": "Ricardinho envia mensagem à torcida do Corinthians",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVTE4VGk4NE9QNC1wRzd3dkdWQXZlaHhYU3FsYWdrRVJsR2RMZTRvTGVLWV9pemtCdUcwUmE3X2U5Sk9NZHl5Qmw5Rm9waUpsaG9FaGlDTF9RMlpRbVpacWRfSnB5dDBZbmJUQ1RmWDlUOHE5T3FsRWpkSUY1YnZPVnhsUElWektEcUtoSGoyeU9CMEw0N0R0NVpmZGhfOXFXYy1Ha1dB0gGmAUFVX3lxTE1VMThUaTg0T1A0LXBHN3d2R1ZBdmVoeFhTcWxhZ2tFUmxHZExlNG9MZUtZX2l6a0J1RzBSYTdfZTlKT01keXlCbDlGb3BpSmxob0VoaUNMX1EyWlFtWlpxZF9KcHl0MFluYlRDVGZYOVQ4cTlPcWxFamRJRjVidk9WeGxQSVZ6S0RxS2hIajJ5T0IwTDQ3RHQ1WmZkaF85cVdjLUdrV0E?oc=5"
+    }
+   ]
+  },
+  {
+   "tema": "CHORORÔ VAO SER GRANDE! FLAMENGO DEVE GANHAR MAIS DOIS JOGOS “EM CASA” NO BRASILEIRÃO! Link do Workshop do Paparazzo Rubro-Negro nos Stories. Garanta agora mesmo o Método Paparazzo!",
+   "categoria": "Notícia do dia",
+   "clubes": [
+    "Flamengo",
+    "Corinthians"
+   ],
+   "foco": true,
+   "nota": 66.0,
+   "sinais": {
+    "busca": 65,
+    "aceleracao": 67,
+    "midia": 58,
+    "aderencia": 100,
+    "youtube": 45
+   },
+   "fator_categoria": 1.0,
+   "trafego_google": 0,
+   "busca_torcedor": "palmeiras e grêmio",
+   "termos_trends": [],
+   "n_fontes": 3,
+   "n_manchetes": 5,
+   "assinatura": "flame|papar|metod|stori",
+   "ja_coberto": null,
+   "sugestao": {
+    "formato": "Enquete e provocação (30 s)",
+    "gancho": "Flamengo, Corinthians e Grêmio lideram jogos da Globo no Brasileirão. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
+    "titulo_thumb": "E AGORA, FLAMENGO?",
+    "pergunta_enquete": "Qual sua opinião: CHORORÔ VAO SER GRANDE! FLAMENGO DEVE GANHAR MAIS DOIS JOGOS “EM CASA” NO BRASILEIRÃO! Lin?",
+    "tecnica": "Pergunta aberta",
+    "ganchos": [
+     {
+      "tecnica": "Pergunta aberta",
+      "texto": "Flamengo, Corinthians e Grêmio lideram jogos da Globo no Brasileirão. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
+      "thumb": "E AGORA, FLAMENGO?"
+     },
+     {
+      "tecnica": "Aposta",
+      "texto": "Flamengo, Corinthians e Grêmio lideram jogos da Globo no Brasileirão. Eu aposto que essa história ainda ganha capítulo novo esta semana. Guarda esse vídeo.",
+      "thumb": "MEU PALPITE"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Flamengo, Corinthians e Grêmio lideram jogos da Globo no Brasileirão. Nem todo mundo no Flamengo vai gostar disso, e eu vou explicar por quê.",
+      "thumb": "QUEM TEM RAZÃO?"
+     },
+     {
+      "tecnica": "Contradição",
+      "texto": "Flamengo, Corinthians e Grêmio lideram jogos da Globo no Brasileirão. Todo mundo leu a manchete; quase ninguém leu o que está por trás.",
+      "thumb": "NÃO É BEM ASSIM"
+     }
+    ]
+   },
+   "manchetes": [
+    {
+     "titulo": "CHORORÔ VAO SER GRANDE! FLAMENGO DEVE GANHAR MAIS DOIS JOGOS “EM CASA” NO BRASILEIRÃO! Link do Workshop do Paparazzo Rubro-Negro nos Stories. Garanta agora mesmo o Método Paparazzo!",
+     "fonte": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WUlJvZlI4RmsyZ0hoSUM2cUJRalp4Rmk2c2MtTGh5U0FlRGx3SVljZmJEcnQ5THBCZmlMZDh0RXduUnNwZWdIWkR2OURmb05DLW5mOXFn?oc=5"
     },
     {
      "titulo": "FLAMENGO É SUPERADO NAS PREMIAÇÕES PELO PALMEIRAS EM 2026, APÓS DOIS ANOS DE DOMÍNIO! LINK DO MÉTODO PAPARAZZO NOS DESTAQUES, STORIES E BIO",
@@ -2497,210 +2221,150 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56dDFmdldDakw1Q0dOYVNKS0l0d2RBU2VPbXlRN3N0dWpyeUlJWnV4YUtlaU9lYms2azNURHZMYnR4c044NjdFaDYzMF9XUzRMdjFtQlRR?oc=5"
     },
     {
-     "titulo": "Palmeiras recebe quase R$ 300 milhões em premiações no ano e leva grande vantagem sobre o Flamengo",
-     "fonte": "Revista Oeste",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlJfSVBVbGpEb2YwbnQ1MDExaVpwSjhMNWVkUmFoUDBjalJjcVNzTzFJdmdZdnB0Qi05NG1pQUZXLVZLSXJrcHRrNXdZQUI4OTBMeFZzaENtbDRucjd5Wkl0NEluankxNmxPREZPbU4xUm9ZR3AtN2JhLXVVUElxdmJBekFvMU1CdmVfc2ExV096WTFiNHlTWFlleWJGek9GNWYwd283NA?oc=5"
+     "titulo": "DANILO LIGOU PARA ALEX SANDRO ANTES DE REALIZAR O SONHO DE VIR PARA O FLAMENGO Link do Workshop do Paparazzo Rubro-Negro nos Stories. Garanta agora mesmo o Método Paparazzo!",
+     "fonte": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YNzJHYnRlUmZ6dkU1QTJyUElvcWphUjdudUY3TUVuUUd0WmREVi1LRkFJS3VWWFdFV3JQMGdtNDVCcTI2VmhWUWpweUhaalJBbVBiS3l3?oc=5"
     },
     {
-     "titulo": "Palmeiras supera R$ 350 milhões em premiações e arrecada mais que o dobro do Flamengo em 2026",
-     "fonte": "Sinal News",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZFltQkdUcEdHS3EzOENPbnBwczR4VUxiX2l4VFY3d1RkbzFETlowbVhOdGNCVHFNNU5aMmZxUzdvS19aV24zTW5OWElWbWYzMEpPWG9GUGJ5dm5NbkM1djZqeEtxTHZiV1M0RnRQTmkyNHFCYWJnYnZPMWFfRmZlZ0g1TXVUakJvYmtseU95XzIyVlpiVzcwRXFlaU41N3Z5bWp1NHlUUGZzWHJ6bUkwNHJtR0NmcG1PU0E?oc=5"
+     "titulo": "Flamengo, Corinthians e Grêmio lideram jogos da Globo no Brasileirão",
+     "fonte": "Terra",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTTlpdTN5M2FIVGNONWlReWtscHR5Y183YVotOU83X3ZGWDBydEd5dTZSaHBBU3hWWGJRb2ItRkE0Zko5UXU4VWs2b1dxX0hOeVhEbVV0WGMxb3dhdk5jc3lvVlNaeVBJeVR0Y0dwX2Y5d01NaVFOc25LZ1dDRmppemtJV3dfem9BdWxoT19XMEV5N1ZUN0hZa0ljdHNFTTgzZnB5dHA5aUpCTjlmWUw5NjVMUjZGS1JjWGpwNWdDaGdZTkx2aGZIMHh5RXBZYkVqODJ5YS1kbV8zbTlpZjNHRTczd2RnWUpZbWNrMQ?oc=5"
     },
     {
-     "titulo": "Palmeiras tem R$ 273 milhões de 'lucro' em premiações orçadas para 2026 e pode 'explodir' com Intercontinental; veja valores",
-     "fonte": "ESPN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYnFJTWprZ0ZuV1VBc2YwY2ttbmd4SUZuNGJ5OEpSbG9TUXNJeWlUMlJOUmhpb2tuZGNjSUotREluZHBzaXU4WlZFXzJORC1CYWY2cnVlMjBFM0E0d051dlNBWGdDU1l0bmk4VWZXV2FtN3F2bndyWlVtV3dYWkltS0N5UnVzRVJ5TDdPQnViVTZqZlEtTWpCX3hRSERQWnNFc2hHWHhVYjhlSHdOb2QwUURCWGw3dFdVQld3M25zYlp3VFFiMU45dndXY0JSLTZLS0xWNjRKdmxwSjgweEtmODdhb19CX0Ru?oc=5"
+     "titulo": "Vila Nova estuda possibilidade de mandar jogos contra Flamengo e Corinthians em Brasília",
+     "fonte": "Diário de Goiás",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWVhydFFWR0NFVTVseWJtRTczU1l6dS1YSGszdnNaQXNIV3hIX21tOUotVTE0WDNNOUtORnhxZUtiWjh2UTY4VWJTOVVpaDkwQ1hGNGJhQ203VWE5MHVqTGJrQ3JIVHVJSnFkV1RQX1E0STh0V2FmTTNQWUpsMUxMZTRWcnNrQ1lYUjY1amVGRS1mQW02d2dZYndvQkhlcHIya0huMWYzYlczN0xHREdyM3VMVnNMMmswVlhVQTZJNUJOYTg?oc=5"
     }
-   ]
-  },
-  {
-   "tema": "Santos entra em disputa com Palmeiras e monta operação para tentar contratar Danilo",
-   "categoria": "Mercado da bola",
-   "clubes": [
-    "Palmeiras",
-    "Botafogo"
    ],
-   "foco": true,
-   "nota": 65.0,
-   "sinais": {
-    "busca": 50,
-    "aceleracao": 77,
-    "midia": 92,
-    "aderencia": 100,
-    "youtube": null
-   },
-   "fator_categoria": 1.0,
-   "trafego_google": 0,
-   "busca_torcedor": "palmeiras campeão da copa do brasil",
-   "termos_trends": [],
-   "n_fontes": 8,
-   "n_manchetes": 10,
-   "assinatura": "santo|danil|botaf|palme",
-   "ja_coberto": {
-    "titulo": "SANTOS  X  BOTAFOGO - RODADA 38",
-    "url": "https://www.youtube.com/watch?v=ScsLMx0aZI0"
-   },
-   "sugestao": {
-    "formato": "React rápido (1 a 3 min)",
-    "gancho": "Esse negócio vale a pena para o Palmeiras? Pensa bem antes de responder.",
-    "titulo_thumb": "E AGORA, PALMEIRAS?",
-    "pergunta_enquete": "Qual sua opinião: Santos entra em disputa com Palmeiras e monta operação para tentar contratar Danilo?",
-    "tecnica": "Pergunta aberta",
-    "ganchos": [
+   "youtube": {
+    "amostra": [
      {
-      "tecnica": "Pergunta aberta",
-      "texto": "Esse negócio vale a pena para o Palmeiras? Pensa bem antes de responder.",
-      "thumb": "E AGORA, PALMEIRAS?"
-     },
+      "id": "06x8wEDVnJA",
+      "titulo": "JARDINE JÁ TEVE PAPEL IMPORTANTE NA CARREIRA DE LÉO ORTIZ! SE LIGA NESSA HISTÓRIA!",
+      "canal": "Paparazzo Rubro-Negro",
+      "views": 1402,
+      "likes": 78,
+      "comentarios": 0,
+      "publicado": "2026-12-06T20:10:25Z",
+      "duracao_s": 171,
+      "live": false,
+      "url": "https://www.youtube.com/watch?v=06x8wEDVnJA"
+     }
+    ],
+    "consulta": "Flamengo Rubro-Negro Paparazzo Stories",
+    "n_videos": 1,
+    "mais_de": false,
+    "views": 1402,
+    "top": [
      {
-      "tecnica": "Aposta",
-      "texto": "Eu aposto: esse negócio [SAI / NÃO SAI] até o fim do mês. Se eu errar, pode me cobrar nos comentários.",
-      "thumb": "MEU PALPITE"
-     },
-     {
-      "tecnica": "Conflito",
-      "texto": "Santos entra em disputa com Palmeiras e monta operação para tentar contratar Danilo. Nessa negociação, alguém vai sair perdendo.",
-      "thumb": "QUEM TEM RAZÃO?"
-     },
-     {
-      "tecnica": "Contradição",
-      "texto": "Todo mundo está comemorando essa negociação do Palmeiras. Eu vejo um risco que ninguém está comentando.",
-      "thumb": "NÃO É BEM ASSIM"
+      "titulo": "JARDINE JÁ TEVE PAPEL IMPORTANTE NA CARREIRA DE LÉO ORTIZ! SE LIGA NESSA HISTÓRIA!",
+      "canal": "Paparazzo Rubro-Negro",
+      "views": 1402,
+      "url": "https://www.youtube.com/watch?v=06x8wEDVnJA",
+      "publicado": "2026-12-06T20:10:25Z",
+      "do_canal": false
      }
     ]
-   },
-   "manchetes": [
-    {
-     "titulo": "Santos tenta costurar acordo por Danilo, do Botafogo, mas enfrenta concorrência pesada do Palmeiras",
-     "fonte": "Diário de Goiás",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzdkZDdDdkZSM3VYbUJmS09RZ1NVQkJ3Njh1U2E4Q0I2bGJONnNKWkJNMFVCcHUtbW1IUzhWRWRGT0ZUcnRpSnh1LXpTV2RQWkJjNlpHZkZuOEs2T0o2azE5ZXJvbUNVdWNlSFNVMlN0WndmczIyS3JnUWZuNHEwcFBVLXlFZ2NSQUxqaEJ1T1FBMGdWWm00MDBjVmQ0ckVfWTcxaVJkZW5KalpHaEszRXRheHZ3N1ZFZ1gzVWExSVlVajExRldEZHJmMzZ3MEk?oc=5"
-    },
-    {
-     "titulo": "Palmeiras ganha concorrência por Bruno Gomes do Internacional",
-     "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMTgxbG5uTFE0UDNNdzRVWG1uYWFlcUJCakFvZDdBaUxTSU5sSTlrUXN1RHFQT09uSFh6ZVM2aFI4Rzl3bV9vQ0dqRTE2U3UzWVptMWt6MlpMOEEzUTdpSlhQd2djMXhfQzBkal9JcDRMSGZIS3pFclZNbFVWQVRONVRzc1FSN3ZXV25GOHFmR0cxSHd2RmpYVkdwNi00dGlNNG1jU0FnRkNWV2pUQkVramlUOXVXRnhtS29JWUdzNllmVnBvY3hLOXE5aUdMd0VjbVI0T1hqSGtoVUNqSEFPMU1zVmZTVVA0WWN4djFtLUNxVDIyaVJ0VA?oc=5"
-    },
-    {
-     "titulo": "Santos abre conversas por Danilo e monta 'operação' para contratar ex-Botafogo e Palmeiras; entenda os bastidores",
-     "fonte": "ESPN Brasil",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWG9aQ1NMSWFqdFJHZ3hQdmJPejZkejkzNUNmV0hlMUhJeTNDc3Q5RFNidVJ2bFJnUUdiX3I4aTdWNzdPQnVMb1hSWFVqUWY1VF9XenU0bW1LcE92TUQybVlRYmtFSEdfUVJQVUFYV1JRWkNGeDI2SkE4YkRiNTdPTDd1RGV3cDlMeV8xdG1sVmFSbFhxc05IZkdZbzcxUm9GM3JGckJiRmRyMHJkdGs1RURLaFEyNkxrbDA1aGlEMXBYRF9lTHhwcGhJNDVITFFkSzJLajMxNy1sQ2NtZ213b205a1pacmFqNXJfRQ?oc=5"
-    },
-    {
-     "titulo": "Santos avança para contratar o volante Danilo, que deve deixar o Botafogo rebaixado",
-     "fonte": "A Crítica de Campo Grande",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT05ZWVhDZ1hkUzYxdGdYbE1DU0F2bE1HTThERXFvMEROSWpUSjFMMDJ5NXV4VmwwNy1NVlcydkRLRXZKT284ZzdLcXFLZlBlbEVJNUxwTmMyWFJMNnNCRkx2SFBTV0pBRHRIODlDR1llZUplTEE3UEN5aXlJX3czSVNMOFR4aVJldkVxTEYtT3BaNHpzWmN6ZzlUQTJ2R3dxMmpRUDdiYXppbjlHdTNMeURVZ1VEVWVvTXFndUk3cjJ6UQ?oc=5"
-    },
-    {
-     "titulo": "Santos tem interesse em Danilo, do Botafogo, mas vê concorrência do Palmeiras como empecilho",
-     "fonte": "ge",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZE81NXJMM3lCb01uSVdBTG16djVEamNVb0QxNnJoRDI4akd0QVBkUUtoU1dhM2U5REFsT0dVcTZqRXFnTGdlbHhmN1dDNWp3b3VjSWtqVm81SG9Yc1BQX2lhUEZ6YWZhOEJ3UWpRd21LUDQ1UGp6TGR4OFlKLWpLUTdmcmdMaHR1c2M2YnJMWDJPZENmaTJlZTdPSkFxUTFPeEFQMFJMOTIzRGprS3BzY25pWkN3dkUtMFdCVGROQ1VmWjU2NHZDcl95djlxLUxiMVlGc3ZraXFtUGdaMjN2c3MtbXpHWllHakhHNTBDT3BLSU9UZ19SUkpBVXJJdmlfWHdrM2lUMNIBlgJBVV95cUxNbU1wekJpRURmWkpEWS1vV3NOZVZWcHZ4aFdRNlQ2d1p4cHJmNURwX0dsWDAtRnZwSWJTbkxOeHAtQmxuTzRpNWkwWEtoOUxpVklaUkF6MXBaWENjRXhrVjU1V2lweVhNTU5DUWQyWmx1Nm9TTm1COVNJdmRrblJQX21KQUN4bmd3RTZ2RTlZbTBTTkJoTHlvaFBlX1ZfZDJGMkJZb3BtekkyZmwtdXFKbm1xOHlJSGFtUmtpODdieFlNdEthYjlpUVozOGZyX1dGOWZHMVprdU5DdHd5ZUhXamNMaXZvM1h5dWZPV1hpRjM0VW92WlN4ZFA2TDhMMnMyZFNBbVdobXRqSEVJeDlTLUNUamxSdw?oc=5"
-    }
-   ]
+   }
   },
   {
-   "tema": "Fifa terá que pagar mais de R$ 1 milhão ao São Paulo por intervenção",
-   "categoria": "Notícia do dia",
+   "tema": "Goleiro do Brasil revela sonho de jogar no Flamengo",
+   "categoria": "Seleção",
    "clubes": [
-    "Flamengo",
-    "Corinthians"
+    "Flamengo"
    ],
    "foco": true,
-   "nota": 64.8,
+   "nota": 65.2,
    "sinais": {
-    "busca": 40,
-    "aceleracao": 90,
-    "midia": 29,
+    "busca": 60,
+    "aceleracao": 60,
+    "midia": 46,
     "aderencia": 100,
     "youtube": null
    },
    "fator_categoria": 1.0,
    "trafego_google": 0,
-   "busca_torcedor": "corinthians x são paulo",
+   "busca_torcedor": "flamengo tem quantas copa do brasil",
    "termos_trends": [],
-   "n_fontes": 1,
-   "n_manchetes": 3,
-   "assinatura": "inter|pagar|fifa|tera",
+   "n_fontes": 2,
+   "n_manchetes": 2,
+   "assinatura": "golei|flame|brasi|sonho",
    "ja_coberto": null,
    "sugestao": {
-    "formato": "Enquete e provocação (30 s)",
-    "gancho": "Fifa terá que pagar R$ 10 milhões ao Flamengo por intervenções. Eu aposto que essa história ainda ganha capítulo novo esta semana. Guarda esse vídeo.",
+    "formato": "Lista ou ranking (3 a 5 min)",
+    "gancho": "Eu aposto que a próxima lista da Seleção vai ter [SEU PALPITE]. Me cobra depois.",
     "titulo_thumb": "MEU PALPITE",
-    "pergunta_enquete": "Qual sua opinião: Fifa terá que pagar mais de R$ 1 milhão ao São Paulo por intervenção?",
+    "pergunta_enquete": "Qual sua opinião: Goleiro do Brasil revela sonho de jogar no Flamengo?",
     "tecnica": "Aposta",
     "ganchos": [
      {
       "tecnica": "Aposta",
-      "texto": "Fifa terá que pagar R$ 10 milhões ao Flamengo por intervenções. Eu aposto que essa história ainda ganha capítulo novo esta semana. Guarda esse vídeo.",
+      "texto": "Eu aposto que a próxima lista da Seleção vai ter [SEU PALPITE]. Me cobra depois.",
       "thumb": "MEU PALPITE"
      },
      {
       "tecnica": "Dado",
-      "texto": "Fifa terá que pagar mais de R$ 1 milhão ao São Paulo por intervenção. Guarda esse número, porque ele muda a conversa sobre o Flamengo.",
-      "thumb": "R$ 1 MILHÃO"
+      "texto": "“flamengo tem quantas copa do brasil”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+      "thumb": "VOCÊ PESQUISOU"
      },
      {
       "tecnica": "Conflito",
-      "texto": "Fifa terá que pagar R$ 10 milhões ao Flamengo por intervenções. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
-      "thumb": "QUEM TEM RAZÃO?"
+      "texto": "Goleiro do Brasil revela sonho de jogar no Flamengo. Nem todo mundo no Flamengo vai gostar disso, e eu vou explicar por quê.",
+      "thumb": "SEM GOLEIRO?"
      },
      {
       "tecnica": "Contradição",
-      "texto": "Fifa terá que pagar R$ 10 milhões ao Flamengo por intervenções. Todo mundo vai falar do óbvio; eu vou falar do que ninguém percebeu.",
+      "texto": "Goleiro do Brasil revela sonho de jogar no Flamengo. A leitura óbvia é uma. A que importa é outra.",
       "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
-      "texto": "Fifa terá que pagar R$ 10 milhões ao Flamengo por intervenções. E agora: o que muda para o Flamengo?",
+      "texto": "Goleiro do Brasil revela sonho de jogar no Flamengo. E agora: o que muda para o Flamengo?",
       "thumb": "E AGORA, FLAMENGO?"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Fifa terá que pagar mais de R$ 1 milhão ao São Paulo por intervenção",
-     "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYUxreHJFTnI1MkxCaFZndDlTTnoyLVFQMUZQWkFkU25md3pySU1IOFdUY20zT0FjdkVyNWtSamt0SWpVV0dGajNBNk5XV0VrRVJTdU9DTGFiX25NakVPNzB1SmlsajNXVkJyd2tOTWxma2RTWG5Fc1FVMUlDSTBLZWNlNlo0QW1HTkNwZGVkVUlKY0tucTdZTXhGTkpqekM4dmpyZWRfd2J2dFBtaDBISHl5UlFaMzM1allna0sxWDFyMUp1MEpESjNhdVl1SjhITGNFRnFfRzExelVFTmNNLWk4Y2NqNHY2LUU4VzBR?oc=5"
+     "titulo": "Multa milionária e recorde no Flamengo: conheça o goleiro que brilhou pela Seleção Brasileira",
+     "fonte": "LANCE!",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkE2UjFKdUR6VWVFNVVqRHFQWFRvSGVDZngyMTZ0VjJBZjEtYWdvMWRuSHVSRkFOb2lFV2c4dV9YWWRpd2JLMWhhaDdJWlBpeDRXbmJkUTN2NGhMRFdSNXJZdDR6dlY2RkhqMWNuQ2JUWkstVmlHM1M2N2JaM2taNDRJYjNlZ3d1WUNyVHhhOE8zdjNHT21EUEc0NDN1YTFWallzMF9QYUxXUmN5NWpfeTM3U1Q0cndHMm1xX0RObkwyUG52MldaLXA4RQ?oc=5"
     },
     {
-     "titulo": "Fifa terá que pagar mais de R$ 1 milhão ao Corinthians por intervenção",
+     "titulo": "Goleiro do Brasil revela sonho de jogar no Flamengo",
      "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNY0ZSNUZxVDJxbkU5WG1jYUdhTnh1dVZVVWRUVDhjamdyUE9JNmc1QmNadDN2WFhrcjN3Vnp5ZVl2ejFpYV9YTWxZTHhEYTdXdnpvM0FLaExjUFhjUEtrT2ZCWXBrc3JkRDBxOUlYNGpoUldlcTJFQnQ0YnlkWFloX1Z2NWFLRk1GQXJxYmk4bFdrUXBiZm92R1VkWlBOWnA1VXNFRFZXR1dGdEY4Y1ZGbDdjY0pZMTkwMGotZWtKenctOUoydnNFNzlQVzg1dl83OTlMSjFIQ0RfNkpnWWNiWk9iQkh3Ym1wMS1iSzY4WEVZZTA?oc=5"
-    },
-    {
-     "titulo": "Fifa terá que pagar R$ 10 milhões ao Flamengo por intervenções",
-     "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNblpZQzFjNm9HaUFTSGNZWWFZVGp6S1NJTnJVUDdEb1BialJSVHpLc0MxSnhFRTNONExUN28wbEEtN3dfZlRLbVF3VFhhaTFYc3ZtNG9DWjZiTmlzVDRzMHNhU2xoVFJJRzJQUUFjY3V0LWctY1M5TDdNZkFjNFd2aHY5RmxncGZHc1RNQ2FvbXc0R0ZoQ0xWWU5uZU9EN3BGRndvVEdrelJLQzNiUU96eHlOZklpbFZnXzM3emZ3SjdLSlN0a0FBVi1aMFZJcXhiZ3JzNUl5WnlfMlNwUzNfb2p6Mms?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQl9BSHUwN3dVWWVWaVFMQzJGQ2g1c2h2emhqYVJ5eWJnYVZfMXZSVUhlZkpvOWx4amEtUkdWNm81dGZoQnNpcE54RGVkWDlCc0JjRTkwZHpyblMtdjY0U2pWN0h0TGwtSkliZnVYOHNsd0VlalkyWkY5VjFyRi1LbDJFdi15dEs0SnBJU2gtUWR3RFdhRW93NDYyZTBLUzNhV3FqWllPNVM5bkh3YU5FQUFjdWJmOWdMTmZfVTZSeXRDNWhqWk52WnlRRy1WanlzbjJhUGt5Zw?oc=5"
     }
    ]
   },
   {
-   "tema": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os lances",
-   "categoria": "Arbitragem e VAR",
+   "tema": "Em entrevista à RomárioTV, Ricardo Rocha, ex-zagueiro do Flamengo e da seleção brasileira, falou sobre André Jardine, possível novo técnico do Rubro-Negro. “O problema do André Jardine é que ele não é português. Eu conheço o Jardine na palma da m",
+   "categoria": "Técnico",
    "clubes": [
     "Flamengo"
    ],
    "foco": true,
-   "nota": 64.7,
+   "nota": 64.4,
    "sinais": {
     "busca": 60,
-    "aceleracao": 43,
-    "midia": 81,
+    "aceleracao": 38,
+    "midia": 75,
     "aderencia": 100,
-    "youtube": 55
+    "youtube": null
    },
    "fator_categoria": 1.0,
    "trafego_google": 0,
    "busca_torcedor": "flamengo tem quantas copa do brasil",
    "termos_trends": [],
-   "n_fontes": 6,
-   "n_manchetes": 6,
-   "assinatura": "brasi|sub-1|mundi|penal",
+   "n_fontes": 5,
+   "n_manchetes": 7,
+   "assinatura": "jardi|andre|flame|tecni",
    "ja_coberto": null,
    "sugestao": {
-    "formato": "Corte de debate (30 a 60 s)",
+    "formato": "Opinião forte (60 a 90 s)",
     "gancho": "O torcedor está digitando “flamengo tem quantas copa do brasil” no Google agora. A resposta não é tão simples.",
     "titulo_thumb": "VOCÊ PESQUISOU",
-    "pergunta_enquete": "Qual sua opinião: Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os ?",
+    "pergunta_enquete": "Qual sua opinião: Em entrevista à RomárioTV, Ricardo Rocha, ex-zagueiro do Flamengo e da seleção brasileira,?",
     "tecnica": "Dado",
     "ganchos": [
      {
@@ -2710,287 +2374,293 @@
      },
      {
       "tecnica": "Conflito",
-      "texto": "O Flamengo contra a arbitragem: alguém está errado nesse lance, e eu vou mostrar quem.",
+      "texto": "Diretoria de um lado, elenco do outro, e no meio um técnico que precisa de resultado já.",
       "thumb": "QUEM TEM RAZÃO?"
      },
      {
       "tecnica": "Contradição",
-      "texto": "Todo mundo viu o mesmo lance e cada um enxergou uma coisa. A regra é mais clara do que parece.",
+      "texto": "Conheça André Jardine, técnico favorito para assumir o Flamengo. O técnico parece garantido no cargo. Os bastidores dizem outra coisa.",
       "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
-      "texto": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17. Foi ou não foi? Responde nos comentários antes de ver a minha análise.",
+      "texto": "Quanto tempo o técnico ainda tem no Flamengo?",
       "thumb": "E AGORA, FLAMENGO?"
      },
      {
       "tecnica": "Aposta",
-      "texto": "Aposto que ninguém vai ser punido por esse lance. Você aposta em quê?",
+      "texto": "Minha aposta: essa história do técnico do Flamengo termina [SEU PALPITE]. Volta aqui e me cobra.",
       "thumb": "MEU PALPITE"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Goleiro do Brasil revela sonho de jogar no Flamengo",
+     "titulo": "André Jardine no Flamengo: bastidores revelam divisão interna",
      "fonte": "Terra",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQl9BSHUwN3dVWWVWaVFMQzJGQ2g1c2h2emhqYVJ5eWJnYVZfMXZSVUhlZkpvOWx4amEtUkdWNm81dGZoQnNpcE54RGVkWDlCc0JjRTkwZHpyblMtdjY0U2pWN0h0TGwtSkliZnVYOHNsd0VlalkyWkY5VjFyRi1LbDJFdi15dEs0SnBJU2gtUWR3RFdhRW93NDYyZTBLUzNhV3FqWllPNVM5bkh3YU5FQUFjdWJmOWdMTmZfVTZSeXRDNWhqWk52WnlRRy1WanlzbjJhUGt5Zw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbG1Yc21KT1oxR2lVcC1ZZkVtcW5OUVhmV2Q1R0RPRWg0U1dOTHc5SXd5YU5YdzVENWQ1dW8tenp6MDNYTUFLRHl4ekVtaF9aeng0aklGeGd6WUVsUTJWR1JqeVVHS282TWo0dG9sc2VYYnBnSWgyZjhKTzZSQkhBQ1V2QTk4M2h1VVlPRkVTRHBrc1A5WXhLQlpCNG5KYjRmUHdaVWIxZi11MWNIVTdiYVN2QlhFX2pWdEhhVktWVTJySFdVMUttRG9GdDUyRUxoRkR3c0lKNzRtSmtFdzFUZG84UQ?oc=5"
     },
     {
-     "titulo": "Goleiro da Itália brilha nos pênaltis e Brasil é eliminado do Mundial Sub-17",
-     "fonte": "Revista PLACAR",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYnF2czVoOHZnZEpVN0tfc25iNTB3SjVPZTNKZUUyMkZKclptZVRSSnpqRm9XUXFGVEZjOFMteTBjVFdidzU1c01zc1lwbGFmWV9DOFI2bXpucVlxdnVlc0h2SmJNczlvZ2FmRjUwRGt2bFV6N2lCRUttVklGTjhWakdlRG9XSzRDdW9nbjlKS0drcVNzOUE?oc=5"
+     "titulo": "A possível chegada de André Jardine ao Flamengo pode trazer mudanças na maneira de a equipe jogar. Em análise ao ge, o jornalista e analista de desempenho, Rodrigo Coutinho destacou três características do treinador. Posse de bola, movimentação of",
+     "fonte": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XQ202bXZTSkx5MWdVS1Rxc3VUMVJCWWFJZ2Y0R0pndFpFMGptRXJycjFGbzRCTVlyR3AxR3N1akluMW1VMExidFFmblZpS1VMMEE?oc=5"
     },
     {
-     "titulo": "Brasil é eliminado do Mundial Sub-17; Kauê Furquim perde pênalti",
-     "fonte": "Portal Salvador FM",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVJTMGJnRkZZTS1vUHhwLXdkWWJyRjhjRG56VmdXSEl2dkQxeGdlc0NkZmh1NEp3WFlTM2hWNUtacWJZbzM2ZVZDSkdHWGNVRXQ5TXlYV3UzdmZRczBLRVAtT3gzQ01mZGJIdlYtSmVYLVIzVGtKWkRab0RWUkYtMUNoTWoxOUJ1dnNKVEFmdW9PdzJqYXZWQmlHYk1adjdtb3V5UUpoZzVlMXAzMnc?oc=5"
+     "titulo": "Em entrevista à RomárioTV, Ricardo Rocha, ex-zagueiro do Flamengo e da seleção brasileira, falou sobre André Jardine, possível novo técnico do Rubro-Negro. “O problema do André Jardine é que ele não é português. Eu conheço o Jardine na palma da m",
+     "fonte": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56dlZlLWFOOWZnR2FKdjJkeGJjQjFabHdnTG1mWFNOMkdJc2M2aXJMR0xnQzRyTWNkVWRyQzdxczJnZEd1QThVTmxJVm56OGFzN0E?oc=5"
     },
     {
-     "titulo": "Goleiro do Flamengo pega três pênaltis, mas Brasil é eliminado no Mundial Sub-17; veja os lances",
-     "fonte": "ge",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcGtHOFE2eEd0T1Q4TWVtcTlybEhNVkZ0blFEU1prVmx4S2N4UXdGZ3UyZUc0RU5kMFNNbndoc3JTNi1tUXRmTHRyUkh4M2NEQ09yMmRGeWlfdktBZDBEenZGSGRra09vbWhnS3NDUF9DdG1aOFZaQXVjOW9YanVvNmJZZlAzZ2p1UWdpeVF0Rk1QMGtFY2ExSVI5RWhHQTExWkUzM3R6QUFzODZodGpaWWd6anVjbm5ibXRHQ0xuamFFZ0plR2RuZUVxMWY0WTN6TTVXSjRQempKWWpyMl9acTVVeEszZ9IB9AFBVV95cUxNY3IzX2l6LXNFeldGb3dPaGEySVhXWGM0S09MU3hTR3E4dU5SdGNja3hBYmN5Mk5QRTlPNVUwVUtvQUMxbFpIa2ZadUVSb3Z2VGhqclFabDJLTUNmcnMyUE5leHl2ZDdqbUdzMVpSOVdoQzhCb3hrTmNPTmV1SUhoMUtvQnB2aEp0TjJxbTFoT21TSWZ3V1ljRGhrYnBJRUoyeTROQ1lKaVk3V1F4cWJBUk51bTlXSnJsUjQ3SklMVS1aUEdJOUx5amNfUGxOVDh4eDd3STh5ekp2UFFTdGtxR0l2MzhmdkxsNi12aVdUNWlYSjhr?oc=5"
+     "titulo": "Flamengo tem otimismo por acerto com André Jardine",
+     "fonte": "Terra",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVktpWFNCV0FlREVtdHdTWXNfUWFPaDVfYUNjMWhxcTZ1UWN6WHZIYWVpaEk5YzF3WllqVzB2SGhfbV9QTXMxdlhwMU9oaE5ZQmJ1cnQ0M0F5SVhIYnlWQ3JIQlJacVU0eHdzcGRqMHFncFJqT0M0OU9hWUNoTzBLbTZWZ2hFYWgycWx4NlJMRjQybk1mR0lNdVFMUUpQM1BlMGREaW03bURiSDFxYk93eml6UTYxR2ExM2pxTU9Fb2xlSEtUZmtIUDhsQ3lWT0l3bUctbUJR?oc=5"
     },
     {
-     "titulo": "Gabriel Werneck pega três pênaltis, mas Brasil cai para a Itália no Mundial Sub-17",
-     "fonte": "Olimpíada Todo Dia",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHhxLVJTYV84SDM3ZVR6QVFSYnFtd1lCVTVVNVFrN0ZkZ1pfeUVPZ1hLUFB4enRIY3FEWHhtc1pKOXlxTFV3SGxiaXM2TzBwUXhXVzBNOTNZaEhia25tV3kydVZoY2NCNkxRX3hZTTU2NVAzWDZYbDBQdnRFekptbTJNRzB1ZjQ0NFFRNlhHRjQzWkJJR2VUY1VMRE9GQQ?oc=5"
+     "titulo": "Conheça André Jardine, técnico favorito para assumir o Flamengo",
+     "fonte": "CNN Brasil",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzk2eTNhVFFVa0tXYjljMEV4Z0U0V0JZUmd1eERfUXJKR1BWOXBTYXMwTG9vMjItRjI4U0xUYjRfZDUwZFNfX3RjWm5CR1BocTJERDdEbWdWU1RYaXRoRFRaRjJ4M0c1ZlNHRzZJVkxWR0V5MjlKclhKRXdMWmJ2LWFmQ0UtczVETW5neUVTSVppTThfVHkxZWM5dU1pZUpIUGowd2Z0ZWZQeFpBQW5iaWZ6YW5xcXBKV3c?oc=5"
     }
-   ],
-   "youtube": {
-    "amostra": [
-     {
-      "id": "y3ud9dRIKfM",
-      "titulo": "GOLEIRO DO BRASIL DEFENDE 3 PÊNALTIS, MAS SELEÇÃO É ELIMINADA PELA ITÁLIA!",
-      "canal": "Bola na Rede",
-      "views": 10294,
-      "likes": 31,
-      "comentarios": 2,
-      "publicado": "2026-12-07T19:41:38Z",
-      "duracao_s": 6,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=y3ud9dRIKfM"
-     }
-    ],
-    "consulta": "Flamengo Mundial Sub-17 pênaltis",
-    "n_videos": 1,
-    "mais_de": false,
-    "views": 10294,
-    "top": [
-     {
-      "titulo": "GOLEIRO DO BRASIL DEFENDE 3 PÊNALTIS, MAS SELEÇÃO É ELIMINADA PELA ITÁLIA!",
-      "canal": "Bola na Rede",
-      "views": 10294,
-      "url": "https://www.youtube.com/watch?v=y3ud9dRIKfM",
-      "publicado": "2026-12-07T19:41:38Z",
-      "do_canal": false
-     }
-    ]
-   }
+   ]
   },
   {
-   "tema": "Presidente do Peñarol revela mensagem de meia do Flamengo: 'Tomara'",
-   "categoria": "Polêmica e bastidor",
+   "tema": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain",
+   "categoria": "Notícia do dia",
    "clubes": [
-    "Flamengo"
+    "Palmeiras"
    ],
    "foco": true,
-   "nota": 63.6,
+   "nota": 63.7,
    "sinais": {
-    "busca": 30,
-    "aceleracao": 85,
-    "midia": 46,
+    "busca": 75,
+    "aceleracao": 21,
+    "midia": 75,
     "aderencia": 100,
     "youtube": null
    },
    "fator_categoria": 1.0,
    "trafego_google": 0,
-   "busca_torcedor": "peñarol x flamengo",
+   "busca_torcedor": "abel ferreira",
    "termos_trends": [],
-   "n_fontes": 2,
-   "n_manchetes": 2,
-   "assinatura": "penar|flame|presi|tomar",
+   "n_fontes": 5,
+   "n_manchetes": 5,
+   "assinatura": "palme|inter|copa|assis",
    "ja_coberto": null,
    "sugestao": {
-    "formato": "Explicador de bastidor (2 a 4 min)",
-    "gancho": "Presidente do Peñarol revela mensagem de meia do Flamengo. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
+    "formato": "Enquete e provocação (30 s)",
+    "gancho": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain. Por trás disso, tem dois lados que não querem a mesma coisa.",
     "titulo_thumb": "QUEM TEM RAZÃO?",
-    "pergunta_enquete": "Qual sua opinião: Presidente do Peñarol revela mensagem de meia do Flamengo: 'Tomara'?",
+    "pergunta_enquete": "Qual sua opinião: Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain?",
     "tecnica": "Conflito",
     "ganchos": [
      {
       "tecnica": "Conflito",
-      "texto": "Presidente do Peñarol revela mensagem de meia do Flamengo. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
+      "texto": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain. Por trás disso, tem dois lados que não querem a mesma coisa.",
       "thumb": "QUEM TEM RAZÃO?"
      },
      {
       "tecnica": "Contradição",
-      "texto": "Presidente do Peñarol revela mensagem de meia do Flamengo. A leitura óbvia é uma. A que importa é outra.",
+      "texto": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain. A leitura óbvia é uma. A que importa é outra.",
       "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
-      "texto": "Até onde essa história do Flamengo vai chegar?",
-      "thumb": "E AGORA, FLAMENGO?"
+      "texto": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain. E agora: o que muda para o Palmeiras?",
+      "thumb": "E AGORA, PALMEIRAS?"
      },
      {
       "tecnica": "Aposta",
-      "texto": "Presidente do Peñarol revela mensagem de meia do Flamengo. Eu aposto que [SEU PALPITE]. Se eu acertar, você me deve um like.",
+      "texto": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain. Eu já tenho meu palpite de como isso termina: [SEU PALPITE]. E você?",
       "thumb": "MEU PALPITE"
      },
      {
       "tecnica": "Dado",
-      "texto": "“peñarol x flamengo”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+      "texto": "“abel ferreira”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
       "thumb": "VOCÊ PESQUISOU"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Presidente do Peñarol reforça desejo de contratar De La Cruz, do Flamengo",
-     "fonte": "Metrópoles",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaC1sV2dhOU1DdHgwNzU4cjJrOWJVSmM0SW9BX0dGMVlUVXN4VUowd25xUldRcDl0b3BueXUtRUwtVDI2RzZLcWM2b1FHeTBZQjMzc05ULVR4RThVVXhKWG45aElaSk1JNHVQTnJFNnJOQnlTTDBGWGM1MmxIT1d6bWZOT0ltTFZBcTBZelItX0xuaGhBdlNPOFA2UGxCNFhWTjZFdmJCdTVhY0l2?oc=5"
+     "titulo": "O Palmeiras já está viajando para Doha, no Catar, onde vai disputar a Copa Intercontinental.",
+     "fonte": "G1",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMk5qMkJkWmhKcTB1M3pIVGVwcjM1LUxqd2x3cDhIWFM2VUNWQmxkSjluV2ZhN1FNTU15bC1NZlpYRFIyY2pfVHBBamdyTHZmYjRPcFJVQmxSaFc5a0VqYzFKSUNYcXFRYWdodVdOQ3hFbTFvVEc0Y1M3TXdoWDRoNllENEZFNXpSRWxoRHFiV1dYZU45Znd1V1VqV2JIcnl1bFcwUzQyNkNmT3pfelVIR2VZMU1BMG9ILXZzOEVJNnUyNi1zMWhKUFp0NkltU29DV0sySVNSOGlSNW1LZ3JzVNIB7wFBVV95cUxNTlNNellHQWxibkhwVERPajFhTGk2TEJzQUxKV2ZBbFdVRW9KZENQdXVwSEdBMVIzU2ltdDZwZzhPd09BUUNLcG1lZlBBcDNkNXdZZmkwa1h4amhJckRpWTFnSXNrWXR5MUM3LTFhUi01R0xYS0pJM0Zveml4MHl2UE94OWhlbUVRQzBsV1RucDVJcWxSVndxcXZ3U3NkeEEtUTZHNjJ3ZjRDTmg0b1BDUW5WMFZscUlQTDhaZVdMT0hTVHpsa1hIWUxoanpTNEprZVF2ckpEVmJyRjNUOWtoRC0yOHowanZfX0dmTjdjRQ?oc=5"
     },
     {
-     "titulo": "Presidente do Peñarol revela mensagem de meia do Flamengo: 'Tomara'",
-     "fonte": "LANCE!",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMl84cEJxdDRXeC1ncjNaaHhadldUZGlaR1hraWFnT3ZPTTd5V29QUjZXRFZsOXZOYXlqdTJBY3FPQ1R5ZGltNDdhQWdMYWRGeGVTam1oUV9SbGk3UWVjMVd5MEJFbGVjd0hId3ExbUdBanZIRlM2dXN1Y2Q4RXFzRDZrdG9rMWxHNzhKbWlsd0hkS2tHYmFfTjNLVVA3T3FFQVRn?oc=5"
+     "titulo": "Abel Ferreira teme desvantagem do Palmeiras na Copa Intercontinental",
+     "fonte": "Estadão",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX0hhRTlpMzd5c00xV0xRWW9Jc1Qxd0NCWWI1RnB6ZUh1Vi1TRy1CZE5FM1Ria2N6NlBKQUJpbzZzNFVsUi1Cc09rVnRvQ01NQ1JRTVV2Z1J5SmE2YmlBcWUyUnQyMmZkVExCX2JnTEtnREhLYzUta3RtWEhfV3hYb3lqQ1Q5Nm9Sa28wRENabllZbldCMmExZXU1cW5ZR0pTUXp3SG91YzBUZDllblNzNXMtZW45YUxVTjE1WGFn?oc=5"
+    },
+    {
+     "titulo": "Veja onde assistir à Copa Intercontinental com Palmeiras e Paris Saint-Germain",
+     "fonte": "Máquina do Esporte",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR1ZwMDhyTXY2WW5weWhFYXdNeEFBU2pqMXlKY1gzRmZILTJONmtKeG11T2R1Q3RXdnpxYngwRkwtWVBuY2VYWDZxbmdHOFFBTlIzVDFyWE0zWVdnX2NzZmFZaks0YktYdS1Wck1HUEJQVGl4V0JvLUZ4RTdRTEJzeWNjOHRhME11SC1SQ3BzcUVuZXRucFBOUkI3ZVR1Vk1CQUI0dmRtRlZfTjNkc3dzdEE1Q1AtdEYxV08yR1cyUmNzalE?oc=5"
+    },
+    {
+     "titulo": "Como é o avião de luxo que o Palmeiras fretou para a Copa Intercontinental? Veja detalhes",
+     "fonte": "Exame",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmZqS0p4d2NObDc5SUF6MEdyMzg4M19OVGVwQjRQOUJzRk9BZ0I0dXdZSGxvaG11ZHEtR3kxZ21oT2p3S2JGWWJmaGRCZG5SMjM5ZFRmbWtaTlhmMFpWZl9LNnpyMXFQMkhReDJrUGl2ZlI1a3VVMzJfbFJ5R19IS01NZXpLay1Ob0V5U1NVQU1Bd3VRRnA4U0ZST2dsNG5LVGFESTNfZzFJMDlScE93SVhRNFI0QQ?oc=5"
+    },
+    {
+     "titulo": "Copa Intercontinental 2026: conheça os participantes, o caminho do Palmeiras e onde assistir",
+     "fonte": "VEJA",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRDhUbS1DNm43NjBRTzU1WmJ6aS1YbUctclVsQXRyMnEwMUlfQzhwdTNOSlhNcFFFbC1INmN4VmNHSngzd05FcDRUQ0plZ0tzRDJJenpycjhXMXktemxQcktxa00zX1JEUzVRZXBDVUpXb1hKQ0NhU1Vnb2FpTUN6MjhXbjQ2X3B3Z21EVGNCNzNrM2tTRnF1S2dyTWg3OGlta1VwcGZnMzBDeXhJSzI5LVNKWk10bU9NVDNYMkNOMWRFWFk?oc=5"
     }
    ]
   },
   {
-   "tema": "Flamengo lidera Ranking de Clubes da CBF; Palmeiras vem logo atrás",
-   "categoria": "Notícia do dia",
+   "tema": "Mercado: Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf",
+   "categoria": "Mercado da bola",
    "clubes": [
-    "Flamengo",
-    "Palmeiras"
+    "São Paulo"
    ],
    "foco": true,
-   "nota": 63.3,
+   "nota": 62.9,
    "sinais": {
     "busca": 65,
-    "aceleracao": 77,
-    "midia": 81,
+    "aceleracao": 33,
+    "midia": 67,
     "aderencia": 100,
-    "youtube": 57
+    "youtube": null
    },
    "fator_categoria": 1.0,
    "trafego_google": 0,
-   "busca_torcedor": "palmeiras e grêmio",
+   "busca_torcedor": "intercontinental de clubes",
    "termos_trends": [],
-   "n_fontes": 6,
-   "n_manchetes": 7,
-   "assinatura": "palme|flame|ranki|lider",
-   "ja_coberto": {
-    "titulo": "PALMEIRAS X FLAMENGO- RODADA 36",
-    "url": "https://www.youtube.com/watch?v=dYiIKVpbsa8"
-   },
+   "n_fontes": 4,
+   "n_manchetes": 4,
+   "assinatura": "paulo|clube|lucas|prior",
+   "ja_coberto": null,
    "sugestao": {
-    "formato": "Enquete e provocação (30 s)",
-    "gancho": "Flamengo lidera Ranking de Clubes da CBF. Todo mundo vai falar do óbvio; eu vou falar do que ninguém percebeu.",
+    "formato": "React rápido (1 a 3 min)",
+    "gancho": "Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf. Parece um grande negócio. Olhando de perto, não é bem assim.",
     "titulo_thumb": "NÃO É BEM ASSIM",
-    "pergunta_enquete": "Qual sua opinião: Flamengo lidera Ranking de Clubes da CBF; Palmeiras vem logo atrás?",
+    "pergunta_enquete": "Qual sua opinião: Mercado: Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf?",
     "tecnica": "Contradição",
     "ganchos": [
      {
       "tecnica": "Contradição",
-      "texto": "Flamengo lidera Ranking de Clubes da CBF. Todo mundo vai falar do óbvio; eu vou falar do que ninguém percebeu.",
+      "texto": "Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf. Parece um grande negócio. Olhando de perto, não é bem assim.",
       "thumb": "NÃO É BEM ASSIM"
      },
      {
       "tecnica": "Pergunta aberta",
-      "texto": "Flamengo lidera Ranking de Clubes da CBF. Isso é bom ou ruim para o Flamengo? Responde antes de ver a minha análise.",
-      "thumb": "E AGORA, FLAMENGO?"
+      "texto": "Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf. Se isso sair, quem perde espaço no elenco?",
+      "thumb": "E AGORA, SÃO PAULO?"
      },
      {
       "tecnica": "Aposta",
-      "texto": "Flamengo lidera Ranking de Clubes da CBF. Eu aposto que essa história ainda ganha capítulo novo esta semana. Guarda esse vídeo.",
+      "texto": "Minha aposta é que essa novela do São Paulo termina [SEU PALPITE]. Guarda esse vídeo.",
       "thumb": "MEU PALPITE"
      },
      {
       "tecnica": "Conflito",
-      "texto": "Flamengo lidera Ranking de Clubes da CBF. Nem todo mundo no Flamengo vai gostar disso, e eu vou explicar por quê.",
+      "texto": "O São Paulo quer, mas do outro lado alguém está segurando. Essa queda de braço vai ter um perdedor.",
       "thumb": "QUEM TEM RAZÃO?"
      }
     ]
    },
    "manchetes": [
     {
-     "titulo": "Ranking da CBF tem Flamengo líder, Palmeiras em 2º e Vasco no top 5",
-     "fonte": "SBT News",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbldLYnNzT1F2V25vWE9ibWhnUlp5MDh3SVVFeF9rcURTbFlhRHVmVloyek9HaUxObEhSdkk1ak5fNXE0Y0VyS1dobVZrT1lQUHJLeXF5ck9DLWt2ZzN5TDJEOXI2SmJiSlcwQUhLNjZrbmh3OXlYcHNld3hzc29MTG9scW5yYjY5c1pwcFFqNW0xZkNIcmtiUGcwbVpNTWRQb0k2eHM5Vzh4ZGpwQ3Rz?oc=5"
-    },
-    {
-     "titulo": "Ranking da CBF 2027: Flamengo lidera; Palmeiras é vice",
-     "fonte": "40graus.com.br",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81dkdxblRZUndLYmNReHptSDkzN0RaMF9jYVMtSHZxS3JOTFNTNm54d3U5YkhraVR3MlA4VXp5enpOZGhHRS05MkdHN29KdFhoQ2pxS1VsWllOcGtzbENjakxEUUkzTnV3Z3NNZmR3dlI5Nnc?oc=5"
-    },
-    {
-     "titulo": "Flamengo mantém liderança de ranking da CBF; Palmeiras ultrapassa Corinthians",
-     "fonte": "Band",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWVSQklPZXFrMGM3Nktvbk53dGJaTjJtYjRDeHUtcktqWkxtUTV1VXBtXzRXY21HUk11b2lpUHEwVU9EanlvRlYzZjRxREw2aGtpM3kzUWI2NGdYTVd6RzhUNE8wX1UzS2Fkd2UxN0NYX1lUQlJ6dkJETDFneEg1NnlaajY4OTNUeXNYY2lFS2JvWWNpQW5pV3FKRjJyVTVJU0hyYXQxRG9zTTN1c3RJUnc0MmFHNW5yMTMzWVJUTDA2VFRPMjZ3a2Jha2hZcDE3b1lV?oc=5"
-    },
-    {
-     "titulo": "Ranking Nacional de Clubes 2027: Flamengo é o líder, e Palmeiras o segundo; confira a lista completa",
-     "fonte": "365Scores",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmZxcWtrREt3a1RlblJlS1JkX3F3Y0RrNXlWcmhHRFRQU3hKdDZOSi00cXQ1TU8zdUZ1eXg5cmF6SmUyeDVFVVlOOHF0alBfV3lZRXJzQUxDUkNPZDFqLU0xNmlMMHZZSmJnZXkwMEFpMnhBaDhpc0NjQ0E4NmRpbjlINThfdzZGT3NLc3B2SUNhV3FOeUR5WWdTWUktTHNxcVE5MmhZQ2pVZ3hGcjB5dzUyXzFBNndNVHBXX2lQWVE?oc=5"
-    },
-    {
-     "titulo": "Flamengo lidera Ranking de Clubes da CBF; Palmeiras vem logo atrás",
+     "titulo": "Mercado: Lucas prioriza São Paulo, interesse em Diniz e novo clube de Ralf",
      "fonte": "UOL",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmJUUWRLZVRRM3lIaXBKbnJOS1dZdklEdk5NOWtrcWlzYllaRFg1dzZIY2lNOUpUMTczQ0RBR2laQ0w3UGwxcU1qOTI2RjBEUnRBaVdUT0JqOFdaaDhVUk5VekVRYTkzcXRuNjZmWmp3Nk9HV0FWMUgwT2VIVkpUUmRJdnVfQXlwbEZkMzhkbVhOT2VJMFlhcDBUTGFKWlRDb3lveHJuZmJITlNrQndUZGlsNk84MWw2OUVGeldPMkptUlBfZnBLQnRER1pGNVJKNC1B?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUEQ0anNMN2NvWXZnUFRRSi1kdmxPNkFtNUh6dlJHeGRxUUNRVlZQQkd6eG1LekF0czYtY1p0dUppX1NTZjJhOFJkbFpiX0xJVHcwN2JGcWxMMERnUWtOMVJpb2VLOXVRYUQ0LXp5NXRVWVAtLWo3SDVnWktxWFktWFN3aUl3TDlNVHdzNzdka3hFLTRocnNQd0Mwb3hIU1JYQ0RpN1BkRHBwUkJGek9vcktSX1NJSWo1bnpOcTJ3MkhMOUFVMVRVV3NhQkpTN2FneGM2UFpnV21oZ2cx?oc=5"
+    },
+    {
+     "titulo": "Lucas Moura prioriza renovação com o São Paulo para 2027 e aguarda novo diretor de futebol, diz agente",
+     "fonte": "Mix Vale",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUl0S2Y5ZlQ3bF9LWi1EdUttOXBMckE2NGtyY0JMUVRUWFVUT3VQdWVGaTZwWXNObXRFRTNwcnNOaGpYc05CSko1ekhBVi1hYTE4MVUzSnNBZ1pzTU1LVmxzOGptMjlBRkNmaXJ5VV9WSWc0ODFLNmRzN3ROOEZjWXRtcmlCRTlMclVscmNxNVR3bVplZ1RWOWM4NnlJSjRDUEx4TDluR21obTZTblBiYk84WkRHT3hNZ3NLb2JSUVFsc2ZYbGFiUWM4ODR5RjV1UUxFQ0tqWdIB3AFBVV95cUxNQUE5M2NwVVZTR0RGTEVYYVZlb0RJOXZONVBiTFFkLXlLel9kVm5mbmd4SFpxc2F2d0JvM1BBNkJfQkM4bUozOFZBckxpa3FBb1JiU2M3cFRBYzBQWVZ5bl92Q29QOGs4TWdJNXJITmkyLUl2WFRvOTNVQnJ6cUJnbnJCRDhneTAzQ2loWDJDNXQwRm9Lam95czVESlBtX29Kd05jSVNmMlEzaGVSQ0Q2aGJHWndYeVV2Q1BmVXdyNjdQeWMyVlpPNm1tYUNIMWg3NmFrQ2djQVlXMkYy?oc=5"
+    },
+    {
+     "titulo": "Ex-São Paulo surpreende no mercado e acerta com clube do Canadá após deixar o Ypiranga",
+     "fonte": "Blog do São Paulo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2NsamFOOTdrdVI1MFhXSzBQbE1kcjZ4WWFHZ3RHMGRDejFWSjhPdHV6S0F0UVF4UU9aZUJPVHVjOERYV09lREZoZEtzS2hObUwwU0lIdDJQd1lSS2dfOVZZNWwzVGlYM2ZQSW4ydHU2bUY3U1hhQ0FTeENBZmJheDUxNVp3NnRsdlE?oc=5"
+    },
+    {
+     "titulo": "São Paulo encaminha compra de porcentagem maior de Osório junto a clube do interior",
+     "fonte": "Avante Meu Tricolor",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZU42VDhLV29yTDVRTkJORWRRWmpXR1E0ajBnZ0JIcnJsOEc4WnpoZWtNOXc4YVlxM2FFMUdGUHQ0Z0ZGZWVNTFZwOXNzTG1XNlRpY1BXd1JOVHJSSkJwYzRWV3p5STlXaUFhcy1lOHJiLWxibVcwR2o2X005VzNCdEpadzREa2FFQmxjRmZiWDFUNlR1cFVKajhiWGtmeXZHY0VNUnM2X2RCOFduS1plSFhiMmNHV3FmQ0JLdzh5YmFxN3U2YVlyV1hn?oc=5"
     }
+   ]
+  },
+  {
+   "tema": "Flamengo aprova orçamento bilionário para 2027 e estipula cortes no futebol",
+   "categoria": "Finanças e gestão",
+   "clubes": [
+    "Flamengo"
    ],
-   "youtube": {
-    "amostra": [
+   "foco": true,
+   "nota": 61.6,
+   "sinais": {
+    "busca": 0,
+    "aceleracao": 94,
+    "midia": 67,
+    "aderencia": 100,
+    "youtube": null
+   },
+   "fator_categoria": 1.0,
+   "trafego_google": 0,
+   "busca_torcedor": null,
+   "termos_trends": [],
+   "n_fontes": 4,
+   "n_manchetes": 4,
+   "assinatura": "flame|orcam|aprov|corte",
+   "ja_coberto": null,
+   "sugestao": {
+    "formato": "Explicador de bastidor (2 a 4 min)",
+    "gancho": "Flamengo aprova orçamento bilionário para 2027 e estipula cortes no futebol. De onde vai sair esse dinheiro?",
+    "titulo_thumb": "E AGORA, FLAMENGO?",
+    "pergunta_enquete": "Qual sua opinião: Flamengo aprova orçamento bilionário para 2027 e estipula cortes no futebol?",
+    "tecnica": "Pergunta aberta",
+    "ganchos": [
      {
-      "id": "qofEnQ7gR1o",
-      "titulo": "PALMEIRAS LIDERA! 😱 VEJA OS 10 CLUBES COM MAIS TÍTULOS NACIONAIS DO BRASIL! 🏆 #tvfutresenha #futebol",
-      "canal": "📺TvFutResenha",
-      "views": 7586,
-      "likes": 17,
-      "comentarios": 6,
-      "publicado": "2026-12-07T15:12:28Z",
-      "duracao_s": 5,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=qofEnQ7gR1o"
+      "tecnica": "Pergunta aberta",
+      "texto": "Flamengo aprova orçamento bilionário para 2027 e estipula cortes no futebol. De onde vai sair esse dinheiro?",
+      "thumb": "E AGORA, FLAMENGO?"
      },
      {
-      "id": "FkUWTzNQZyA",
-      "titulo": "Quem somou mais pontos desde 2003? Flamengo lidera com 1.510 (pontos corridos)",
-      "canal": "Machpin",
-      "views": 4,
-      "likes": 0,
-      "comentarios": 0,
-      "publicado": "2026-12-06T21:25:20Z",
-      "duracao_s": 61,
-      "live": false,
-      "url": "https://www.youtube.com/watch?v=FkUWTzNQZyA"
-     }
-    ],
-    "consulta": "Flamengo Ranking lidera Clubes",
-    "n_videos": 2,
-    "mais_de": false,
-    "views": 7590,
-    "top": [
-     {
-      "titulo": "PALMEIRAS LIDERA! 😱 VEJA OS 10 CLUBES COM MAIS TÍTULOS NACIONAIS DO BRASIL! 🏆 #tvfutresenha #futebol",
-      "canal": "📺TvFutResenha",
-      "views": 7586,
-      "url": "https://www.youtube.com/watch?v=qofEnQ7gR1o",
-      "publicado": "2026-12-07T15:12:28Z",
-      "do_canal": false
+      "tecnica": "Aposta",
+      "texto": "Eu aposto que essa conta chega no elenco do Flamengo ainda nesta temporada. Você aposta em quê?",
+      "thumb": "MEU PALPITE"
      },
      {
-      "titulo": "Quem somou mais pontos desde 2003? Flamengo lidera com 1.510 (pontos corridos)",
-      "canal": "Machpin",
-      "views": 4,
-      "url": "https://www.youtube.com/watch?v=FkUWTzNQZyA",
-      "publicado": "2026-12-06T21:25:20Z",
-      "do_canal": false
+      "tecnica": "Dado",
+      "texto": "Clube tem meta de R$ 200 mi em vendas. Parece só um número, mas ele vai pesar nos próximos meses do Flamengo.",
+      "thumb": "R$ 200 MI"
+     },
+     {
+      "tecnica": "Conflito",
+      "texto": "Flamengo aprova orçamento bilionário para 2027 e estipula cortes no futebol. Dinheiro de um lado, time do outro: alguma coisa vai ter que ceder.",
+      "thumb": "QUEM TEM RAZÃO?"
+     },
+     {
+      "tecnica": "Contradição",
+      "texto": "Todo clube fala em equilíbrio. Clube tem meta de R$ 200 mi em vendas. Esse número conta outra história.",
+      "thumb": "NÃO É BEM ASSIM"
      }
     ]
-   }
+   },
+   "manchetes": [
+    {
+     "titulo": "Conselho do Flamengo aprova orçamento para 2027; veja detalhes",
+     "fonte": "ge",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXByQlJUcDdWWms3SkRDQ3hwX1FDN0kwZFZ6MWJzVVd0Q3R0MmdpNkRXeEhIX250N00zcUtfTEM5dENKY0ZoaGhybXhLOXN4d1dmZ2g4TGphLXlxMnk3aDlsbDloMEhlWkVsc1FjNGJGRERoQnVhcVNKZG5Xd3lyYTQ2QUZWN0tuMkRneTNHbGdJZjVMOHZla0xyVE5RaXQ5MGNRVGFGZnlfczg1U0p4cEVUUWx0dTFXZTVhU1hDRnYwNjdBUzBqSG9B0gHYAUFVX3lxTE5MZGlnbzlHZzhsc2N0dHFCc01OWTRuSktJLWdnQzlKVzdYQ1JxS29vbjAxVGF6SzBPQkVObUh1Y3NmQjB1am9VRWJ0Y2JDN3NUQXVjdXdfUTBTYTZoR2ZnMno4OXN4Zm9ra19YdXlCUGNkZUZwTGc1Tldhd051TTVDWG41RWEwbGlLRGlHeGxUaEQ4c0daSDZxY2xEQnlKUUhrdDlRY2FHVk9FYW5YUG9qRFA0RUdteDhZRlVOeDM2MTJuTzlPRXpxbHJVa0Ywc09tQW82MTkxSQ?oc=5"
+    },
+    {
+     "titulo": "Flamengo aprova orçamento bilionário para 2027 e estipula cortes no futebol",
+     "fonte": "LANCE!",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjBVc0RnYXJfTnlmMEhDdzU3dS1uUGUwNVNTLVU5Wm5qdU9hdW1iMTdveE1pSFNxTXRpT3Z3MEJwNVFyd3lMWUVBY3hJNEFQdDNHNFM4TUNVci1IZ2ZFQ3RSc0hVMG5tZXVyYU02NXBzSTFVMHJWMXFoS0dTVkEtWEZ2aFFrRm5vVXAtUEVVTkJMdWpmWkR0RHR1Y2RJZEFkcnR4U2RMWnNkS01jVWUzQU5Mb2s?oc=5"
+    },
+    {
+     "titulo": "Flamengo aprova orçamento para 2027; Clube tem meta de R$ 200 mi em vendas",
+     "fonte": "Terra",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORlRId2Nibk5DM2RHby1aY0dLN1QzUUJlMUQtTEM2X0Z5TkFXMS1yeGNuZTU4UlVhcVUyOHBfaWFnT1lqY0V2VGg5YUdlNnNyN3o0clJ6bnA1NGVMNVJmQUQ5N1VBR1luMmo5M2hHbjhpN1RhS096STh0Wm9QR25ISE5kVkRIRTVEY0tBd21md1RqTFRYM295VVVEalhhaFhtemFUd2lwWTJMNVlZQ3BCS0RHdVc4R1g1V21JZ2l6Nmtla3g1Ym84aGtpN0NoN0MwQ0FqNjhkMzgtUWJMNWlFNklDSDdYdDd4U09yX1JIYVVveHc?oc=5"
+    },
+    {
+     "titulo": "O Flamengo aprovou o orçamento para 2027 com previsão de corte de R$ 70 milhões em despesas. De acordo com informações trazidas pela jornalista Raisa Simplicio, o planejamento considera uma possível perda de R$ 350 milhões em receitas por conta",
+     "fonte": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUY3ozN1FBLVJVMVZLdTJjbHZPUi02SU9NRFJDMW1SR0daa0RNY192dVRnbkRvbkpRYXgxU0NnNlN1czl2ZWpwNFFuN3lMOWdHcEE?oc=5"
+    }
+   ]
   }
  ]
 }
