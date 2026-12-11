@@ -1,81 +1,50 @@
 {
- "atualizado_em": "2026-12-08T11:01:41.471284+00:00",
+ "atualizado_em": "2026-12-11T15:26:08.262487+00:00",
  "alertas": [
   {
-   "id": "KEZroOJlvgU",
-   "tema": "Corinthians contrata Ricardinho para ser o novo executivo de futebol",
+   "id": "0BLbiO9G3Hw",
+   "tema": "Empresário de André detona diretoria do Corinthians e dispara: 'Não paga há três meses'",
    "clubes": [
     "Corinthians"
    ],
    "origem": "Pauta do radar",
-   "formato_em_alta": "Lives",
-   "sugestao": "Live de debate ou react ao vivo, com o assunto no título",
-   "dica_do_canal": "No seu canal, Transmissão de jogo rende 2,9x a média: puxe o assunto também na próxima live.",
-   "n_videos": 8,
-   "views": 74673,
-   "velocidade": 23.2,
-   "engajamento": 1.7,
-   "engajamento_pct": 4.1,
-   "ganho_hora": null,
-   "exemplos": [
-    {
-     "titulo": "RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS | CLUBE COMEÇA A REFORMULAÇÃO",
-     "canal": "Meu Timão",
-     "views": 62366,
-     "url": "https://www.youtube.com/watch?v=KEZroOJlvgU",
-     "formato": "Lives",
-     "views_hora": 5693
-    },
-    {
-     "titulo": "Corinthians acerta contratação de Ricardinho como executivo de futebol para 2027",
-     "canal": "Rádio Bandeirantes",
-     "views": 5555,
-     "url": "https://www.youtube.com/watch?v=RING9Wc80wk",
-     "formato": "Shorts",
-     "views_hora": 491
-    },
-    {
-     "titulo": "🚨CONTRATADO! RICARDINHO É O NOVO EXECUTIVO DE FUTEBOL DO CORINTHIANS",
-     "canal": "Mano Brito ",
-     "views": 5039,
-     "url": "https://www.youtube.com/watch?v=JooJCM5D2eY",
-     "formato": "Vídeos longos",
-     "views_hora": 444
-    }
-   ],
-   "gancho": "Corinthians contrata Ricardinho para ser o novo executivo de futebol. Tem gente ganhando e gente perdendo com isso, e eu vou dizer quem.",
-   "avisado_em": "2026-12-08T11:01:41.471284+00:00",
-   "pelo_vigia": true
-  },
-  {
-   "id": "RnGfcGbmTiE",
-   "tema": "Palmeiras rumo ao Bi mundial!#mascotesdosclubes #palmeiras #MundialDeClubes #gremio #CopaDoBrasil",
-   "clubes": [
-    "Palmeiras",
-    "Grêmio"
-   ],
-   "origem": "Em alta no YouTube (Esportes)",
    "formato_em_alta": "Shorts",
    "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
    "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 1,
-   "views": 441175,
-   "velocidade": 81.9,
+   "n_videos": 9,
+   "views": 128801,
+   "velocidade": 47.0,
    "engajamento": 1.0,
-   "engajamento_pct": 2.8,
+   "engajamento_pct": 2.4,
    "ganho_hora": null,
    "exemplos": [
     {
-     "titulo": "Palmeiras rumo ao Bi mundial!#mascotesdosclubes #palmeiras #MundialDeClubes #gremio #CopaDoBrasil",
-     "canal": "Tiktacos",
-     "views": 441175,
-     "url": "https://www.youtube.com/watch?v=RnGfcGbmTiE",
+     "titulo": "Empresário de André revela bastidores e detona Sérgio Janikian!  #corinthians",
+     "canal": "Coringaço",
+     "views": 119436,
+     "url": "https://www.youtube.com/watch?v=0BLbiO9G3Hw",
      "formato": "Shorts",
-     "views_hora": 20069
+     "views_hora": 8933
+    },
+    {
+     "titulo": "VASCO ENCAMINHA CONTRATAÇÃO DE HENRY MOSQUERA! EMPRESÁRIO DE ANDRÉ DETONA CORINTHIANS E ABRE O JOGO!",
+     "canal": "React Do Futebol Oficial",
+     "views": 5266,
+     "url": "https://www.youtube.com/watch?v=SgLOFXN8m6A",
+     "formato": "Vídeos longos",
+     "views_hora": 345
+    },
+    {
+     "titulo": "🚨 EMPRESÁRIO DE ANDRÉ EXPÕE BASTIDORES DO CORINTHIANS, DETONA DIRETORIA   #corinthians #timão",
+     "canal": "Quebrada Corinthiana",
+     "views": 1256,
+     "url": "https://www.youtube.com/watch?v=DyztpNQeWQ4",
+     "formato": "Shorts",
+     "views_hora": 106
     }
    ],
-   "gancho": "Palmeiras rumo ao Bi mundial!#mascotesdosclubes #palmeiras #MundialDeClubes #gremio #CopaDoBrasil. Isso é bom ou ruim para o Palmeiras? Responde antes de ver a minha análise.",
-   "avisado_em": "2026-12-08T00:37:09.773561+00:00",
+   "gancho": "“andré corinthians”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
+   "avisado_em": "2026-12-11T15:26:08.262487+00:00",
    "pelo_vigia": true
   }
  ]
