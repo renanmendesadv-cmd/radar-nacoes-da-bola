@@ -1,50 +1,34 @@
 {
- "atualizado_em": "2026-12-11T15:26:08.262487+00:00",
+ "atualizado_em": "2026-12-16T20:21:26.521293+00:00",
  "alertas": [
   {
-   "id": "0BLbiO9G3Hw",
-   "tema": "Empresário de André detona diretoria do Corinthians e dispara: 'Não paga há três meses'",
+   "id": "comw87IBjVw",
+   "tema": "POR QUE ESTÃO CRITICANDO TANTO O PALMEIRAS? #palmeiras #polemica #futebol",
    "clubes": [
-    "Corinthians"
+    "Palmeiras"
    ],
-   "origem": "Pauta do radar",
+   "origem": "Em alta no YouTube (Esportes)",
    "formato_em_alta": "Shorts",
    "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
    "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 9,
-   "views": 128801,
-   "velocidade": 47.0,
-   "engajamento": 1.0,
-   "engajamento_pct": 2.4,
+   "n_videos": 1,
+   "views": 946396,
+   "velocidade": 147.9,
+   "engajamento": 1.1,
+   "engajamento_pct": 2.7,
    "ganho_hora": null,
    "exemplos": [
     {
-     "titulo": "Empresário de André revela bastidores e detona Sérgio Janikian!  #corinthians",
-     "canal": "Coringaço",
-     "views": 119436,
-     "url": "https://www.youtube.com/watch?v=0BLbiO9G3Hw",
+     "titulo": "POR QUE ESTÃO CRITICANDO TANTO O PALMEIRAS? #palmeiras #polemica #futebol",
+     "canal": "Aura Nextt",
+     "views": 946396,
+     "url": "https://www.youtube.com/watch?v=comw87IBjVw",
      "formato": "Shorts",
-     "views_hora": 8933
-    },
-    {
-     "titulo": "VASCO ENCAMINHA CONTRATAÇÃO DE HENRY MOSQUERA! EMPRESÁRIO DE ANDRÉ DETONA CORINTHIANS E ABRE O JOGO!",
-     "canal": "React Do Futebol Oficial",
-     "views": 5266,
-     "url": "https://www.youtube.com/watch?v=SgLOFXN8m6A",
-     "formato": "Vídeos longos",
-     "views_hora": 345
-    },
-    {
-     "titulo": "🚨 EMPRESÁRIO DE ANDRÉ EXPÕE BASTIDORES DO CORINTHIANS, DETONA DIRETORIA   #corinthians #timão",
-     "canal": "Quebrada Corinthiana",
-     "views": 1256,
-     "url": "https://www.youtube.com/watch?v=DyztpNQeWQ4",
-     "formato": "Shorts",
-     "views_hora": 106
+     "views_hora": 43874
     }
    ],
-   "gancho": "“andré corinthians”: é isso que o torcedor está pesquisando hoje. Eu vou responder sem enrolação.",
-   "avisado_em": "2026-12-11T15:26:08.262487+00:00",
+   "gancho": "POR QUE ESTÃO CRITICANDO TANTO O PALMEIRAS? #palmeiras #polemica #futebol. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
+   "avisado_em": "2026-12-16T20:21:26.521293+00:00",
    "pelo_vigia": true
   }
  ]
