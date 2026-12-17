@@ -1,33 +1,33 @@
 {
- "gerado_em": "2026-12-16T04:52:05.158382+00:00",
+ "gerado_em": "2026-12-17T16:57:24.477705+00:00",
  "canal": {
   "id": "UC7OnJqzY_AFkpMR0pmtR0OQ",
   "nome": "NAÇÕES DA BOLA o canal de todas as torcidas",
   "inscritos": 5950
  },
  "periodo": {
-  "inicio": "2026-11-16",
-  "fim": "2026-12-13",
-  "janela_inicio": "2026-09-15"
+  "inicio": "2026-11-17",
+  "fim": "2026-12-14",
+  "janela_inicio": "2026-09-16"
  },
- "n_videos": 57,
+ "n_videos": 56,
  "n_videos_v7": 40,
  "mediana_v7": 118,
  "resumo_semana": {
   "views": {
-   "atual": 3962,
-   "anterior": 1813,
-   "variacao": 118.5
+   "atual": 3921,
+   "anterior": 1810,
+   "variacao": 116.6
   },
   "minutos": {
-   "atual": 1827,
-   "anterior": 3654,
-   "variacao": -50.0
+   "atual": 1601,
+   "anterior": 3727,
+   "variacao": -57.0
   },
   "inscritos_ganhos": {
-   "atual": 6,
-   "anterior": 6,
-   "variacao": 0.0
+   "atual": 5,
+   "anterior": 3,
+   "variacao": 66.7
   },
   "inscritos_perdidos": {
    "atual": 1,
@@ -53,10 +53,10 @@
    "mediana_v7": 0,
    "indice": null,
    "pct_assistido": null,
-   "views": 34,
+   "views": 33,
    "pct_views": 0.4,
    "inscritos": 0,
-   "minutos": 10
+   "minutos": 5
   },
   {
    "formato": "Lives",
@@ -64,10 +64,10 @@
    "mediana_v7": 118,
    "indice": 1.0,
    "pct_assistido": 4.8,
-   "views": 9052,
+   "views": 9051,
    "pct_views": 99.3,
-   "inscritos": 16,
-   "minutos": 10021
+   "inscritos": 12,
+   "minutos": 9807
   }
  ],
  "tipos": [
@@ -76,8 +76,8 @@
    "n_videos": 20,
    "mediana_v7": 306,
    "indice": 2.61,
-   "inscritos7": 10,
-   "exemplo": "GRÊMIO  X  PALMEIRAS - FINAL"
+   "inscritos7": 9,
+   "exemplo": "BARCELONA  X   MANCHESTER CITY  - RODADA 6"
   },
   {
    "nome": "Sai pro Jogo (programa)",
@@ -135,9 +135,9 @@
   },
   {
    "nome": "Corinthians",
-   "n_videos": 10,
-   "mediana_v7": 195,
-   "indice": 1.66
+   "n_videos": 9,
+   "mediana_v7": 146,
+   "indice": 1.24
   },
   {
    "nome": "Palmeiras",
@@ -159,9 +159,9 @@
   },
   {
    "nome": "Sem clube",
-   "n_videos": 14,
-   "mediana_v7": 64,
-   "indice": 0.54
+   "n_videos": 15,
+   "mediana_v7": 83,
+   "indice": 0.71
   }
  ],
  "retencao": [
@@ -249,18 +249,18 @@
  "trafego": [
   {
    "origem": "Página inicial e inscrições",
-   "views": 5480,
-   "pct": 60.1
+   "views": 5547,
+   "pct": 60.9
   },
   {
    "origem": "Vídeos sugeridos",
-   "views": 2394,
+   "views": 2392,
    "pct": 26.3
   },
   {
    "origem": "Sites e apps externos",
-   "views": 532,
-   "pct": 5.8
+   "views": 495,
+   "pct": 5.4
   },
   {
    "origem": "Busca do YouTube",
@@ -269,26 +269,32 @@
   },
   {
    "origem": "Outras páginas do YouTube",
-   "views": 146,
+   "views": 142,
    "pct": 1.6
   },
   {
    "origem": "Página do canal",
-   "views": 139,
-   "pct": 1.5
+   "views": 127,
+   "pct": 1.4
   },
   {
    "origem": "Notificações",
-   "views": 114,
-   "pct": 1.3
+   "views": 111,
+   "pct": 1.2
   },
   {
    "origem": "Acesso direto ou desconhecido",
-   "views": 83,
-   "pct": 0.9
+   "views": 76,
+   "pct": 0.8
   }
  ],
  "melhores_dias": [
+  {
+   "quando": "terça",
+   "n_videos": 3,
+   "mediana_v7": 2148,
+   "indice": 18.28
+  },
   {
    "quando": "domingo",
    "n_videos": 3,
@@ -315,9 +321,9 @@
   },
   {
    "quando": "quarta",
-   "n_videos": 8,
-   "mediana_v7": 71,
-   "indice": 0.6
+   "n_videos": 7,
+   "mediana_v7": 62,
+   "indice": 0.53
   },
   {
    "quando": "sexta",
@@ -401,6 +407,14 @@
    "publicado": "17/10 23:20"
   },
   {
+   "titulo": "BARCELONA  X   MANCHESTER CITY  - RODADA 6",
+   "url": "https://www.youtube.com/watch?v=RvbY-ZEQAVo",
+   "formato": "Lives",
+   "categoria": "Jogo e resultado",
+   "v7": 2148,
+   "publicado": "08/12 19:28"
+  },
+  {
    "titulo": "PALMEIRAS  X   ESTUDIANTES  - FINAL",
    "url": "https://www.youtube.com/watch?v=jZYCQnc3vMI",
    "formato": "Lives",
@@ -415,14 +429,6 @@
    "categoria": "Jogo e resultado",
    "v7": 782,
    "publicado": "11/10 19:37"
-  },
-  {
-   "titulo": "INTERNACIONAL  X  CORINTHIANS  - 29ª RODADA",
-   "url": "https://www.youtube.com/watch?v=CH9iLpalAn0",
-   "formato": "Lives",
-   "categoria": "Jogo e resultado",
-   "v7": 744,
-   "publicado": "07/10 22:24"
   }
  ],
  "fatores_categoria": {
@@ -436,38 +442,38 @@
   "Jogo e resultado": 1.149
  },
  "alcance": {
-  "impressoes": 64030,
+  "impressoes": 64530,
   "ctr": 5.4,
   "por_formato": [
    {
     "nome": "Lives",
-    "impressoes": 61881,
+    "impressoes": 62404,
     "ctr": 5.5,
-    "n_videos": 56
+    "n_videos": 55
    }
   ],
   "por_tipo": [
    {
     "nome": "Transmissão de jogo",
-    "impressoes": 41198,
-    "ctr": 7.6,
-    "n_videos": 29
+    "impressoes": 42149,
+    "ctr": 7.5,
+    "n_videos": 28
    },
    {
     "nome": "Resenha multitemas",
-    "impressoes": 10958,
+    "impressoes": 10884,
     "ctr": 1.4,
     "n_videos": 15
    },
    {
     "nome": "Sai pro Jogo (programa)",
-    "impressoes": 3840,
+    "impressoes": 3490,
     "ctr": 1.2,
     "n_videos": 6
    },
    {
     "nome": "Outros",
-    "impressoes": 5766,
+    "impressoes": 5820,
     "ctr": 1.1,
     "n_videos": 3
    }
@@ -476,8 +482,8 @@
    {
     "titulo": "BARCELONA  X   MANCHESTER CITY  - RODADA 6",
     "url": "https://www.youtube.com/watch?v=RvbY-ZEQAVo",
-    "impressoes": 8755,
-    "ctr": 13.7,
+    "impressoes": 8765,
+    "ctr": 13.6,
     "formato": "Lives",
     "pct_assistido": 0.4
    },
@@ -492,10 +498,10 @@
    {
     "titulo": "PALMEIRAS  X  MAMELODI  SUNDOWNS",
     "url": "https://www.youtube.com/watch?v=z1Utg0ukG-I",
-    "impressoes": 9106,
-    "ctr": 7.4,
+    "impressoes": 10304,
+    "ctr": 6.7,
     "formato": "Lives",
-    "pct_assistido": 0.6
+    "pct_assistido": 0.2
    },
    {
     "titulo": "SANTOS  X  GRÊMIO  -  RODADA 36",
@@ -518,10 +524,10 @@
    {
     "titulo": "TOCA & RECEBE",
     "url": "https://www.youtube.com/watch?v=rCXMB4TIlWI",
-    "impressoes": 2853,
+    "impressoes": 2907,
     "ctr": 0.7,
     "formato": "Lives",
-    "pct_assistido": 8.4
+    "pct_assistido": 7.6
    },
    {
     "titulo": "AINDA  SOBRE A CONQUISTA DO MENGÃO/PEIXE REBOLOU?/AS \"BRIGAS\":FLU  E RAPOSA. QUEM CAI ? VC APOSTA?",
@@ -556,15 +562,15 @@
     "pct_assistido": 6.8
    }
   ],
-  "n_videos": 17,
+  "n_videos": 16,
   "ativado_em": "2026-09-30T04:22:41.545419+00:00"
  },
  "monetizacao": {
-  "views_28d": 9113,
+  "views_28d": 9112,
   "media_diaria": 325,
   "tendencia_pct": 30.0,
   "previsao_views_30d": {
-   "Vídeos longos": 47,
+   "Vídeos longos": 46,
    "Lives": 12607,
    "Shorts": 39
   },
@@ -586,15 +592,11 @@
    ]
   },
   "estimativa_rs": {
-   "pessimista": 19.01,
+   "pessimista": 19.0,
    "provavel": 38.01,
-   "otimista": 76.03
+   "otimista": 76.02
   },
   "serie_diaria": [
-   {
-    "dia": "2026-11-16",
-    "views": 95
-   },
    {
     "dia": "2026-11-17",
     "views": 160
@@ -697,21 +699,25 @@
    },
    {
     "dia": "2026-12-12",
-    "views": 1332
+    "views": 1330
    },
    {
     "dia": "2026-12-13",
     "views": 184
+   },
+   {
+    "dia": "2026-12-14",
+    "views": 96
    }
   ],
   "elegibilidade": {
    "inscritos": 5950,
-   "horas_12m": 2168,
+   "horas_12m": 2160,
    "shorts_90d": 71,
    "meta_inscritos": 1000,
    "meta_horas": 4000,
    "meta_shorts": 10000000,
-   "horas_mes_ritmo": 179,
+   "horas_mes_ritmo": 175,
    "horas_mes_necessarias": 333,
    "monetizado": true,
    "cumpre": true
@@ -724,12 +730,12 @@
    {
     "id": "horas_12m",
     "nome": "Horas assistidas públicas (12 meses)",
-    "atual": 2168,
+    "atual": 2160,
     "meta": 4000,
     "nivel": "anúncios",
     "status": "abaixo",
-    "texto": "2.168 h públicas nos últimos 12 meses (vídeos longos e lives; Shorts, privados e apagados não contam). Nos próximos 30 dias saem da conta ~175 h e entram ~178 h no ritmo atual: projeção de 2.170 h.",
-    "acao": "Faltam 1.832 h. Lives longas e vídeos longos contam; seriam uns 153 h a mais por mês durante um ano."
+    "texto": "2.160 h públicas nos últimos 12 meses (vídeos longos e lives; Shorts, privados e apagados não contam). Nos próximos 30 dias saem da conta ~164 h e entram ~174 h no ritmo atual: projeção de 2.170 h.",
+    "acao": "Faltam 1.840 h. Lives longas e vídeos longos contam; seriam uns 153 h a mais por mês durante um ano."
    },
    {
     "id": "inscritos",
@@ -758,7 +764,7 @@
     "meta": null,
     "nivel": "Supers e membros",
     "status": "abaixo",
-    "texto": "5.950 de 500 inscritos, 57 de 3 envios públicos em 90 dias e 2.168 de 3.000 h (ou 3.000.000 views de Shorts em 90 dias).",
+    "texto": "5.950 de 500 inscritos, 56 de 3 envios públicos em 90 dias e 2.160 de 3.000 h (ou 3.000.000 views de Shorts em 90 dias).",
     "acao": null
    },
    {
@@ -812,12 +818,12 @@
     "acao": null
    }
   ],
-  "horas_publicas": 2168,
+  "horas_publicas": 2160,
   "horas": {
    "por_mes": [
     {
      "mes": "2025-12",
-     "horas": 132
+     "horas": 121
     },
     {
      "mes": "2026-01",
@@ -868,8 +874,8 @@
      "horas": 88
     }
    ],
-   "saem_30d": 175,
-   "entram_30d": 178,
+   "saem_30d": 164,
+   "entram_30d": 174,
    "projecao_30d": 2170,
    "fora_da_conta": 15
   },
@@ -880,14 +886,14 @@
   "nota": "O canal já está no Programa de Parcerias: requisitos de entrada abaixo da meta não tiram a monetização, mas indicam queda de audiência. O que pode tirar é inatividade, advertências ou violação de políticas."
  },
  "recomendacoes": [
-  "Quem mais traz inscritos: Lives (16 nas últimas 4 semanas).",
+  "Quem mais traz inscritos: Lives (12 nas últimas 4 semanas).",
   "Tipo de conteúdo que mais rende: Transmissão de jogo (2,6x a mediana, 20 vídeos); o que menos rende: Resenha multitemas (0,7x).",
   "Tema que mais rende: Jogo e resultado (1,2x a mediana). O radar já dá peso maior a ele.",
-  "Taxa de cliques das miniaturas: 5,4% em 64,030 impressões nas últimas 4 semanas (a maioria dos canais fica entre 2% e 10%).",
-  "Miniatura que mais atrai cliques: Transmissão de jogo (7,6%); a que menos atrai: Sai pro Jogo (programa) (1,2%). Copie o estilo da primeira.",
+  "Taxa de cliques das miniaturas: 5,4% em 64,530 impressões nas últimas 4 semanas (a maioria dos canais fica entre 2% e 10%).",
+  "Miniatura que mais atrai cliques: Transmissão de jogo (7,5%); a que menos atrai: Sai pro Jogo (programa) (1,2%). Copie o estilo da primeira.",
   "\"TOCA & RECEBE\" foi muito mostrado, mas pouco clicado (0,7%): troque a miniatura e o título (o YouTube Studio permite testar até 3 miniaturas).",
-  "Maior origem de público: Página inicial e inscrições (60% das views).",
-  "Melhor momento para publicar: domingo, noite (18h–24h) (mediana de views nos 7 primeiros dias)."
+  "Maior origem de público: Página inicial e inscrições (61% das views).",
+  "Melhor momento para publicar: terça, noite (18h–24h) (mediana de views nos 7 primeiros dias)."
  ],
  "pesos_ajustados_em": "2026-12-14T03:46:14.191192+00:00"
 }
