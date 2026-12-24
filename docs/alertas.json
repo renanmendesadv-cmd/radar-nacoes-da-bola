@@ -1,81 +1,33 @@
 {
- "atualizado_em": "2026-12-20T20:11:35.816538+00:00",
+ "atualizado_em": "2026-12-24T23:06:54.884622+00:00",
  "alertas": [
   {
-   "id": "eGtnc6CCElk",
-   "tema": "Todo time tem a letra \" A \" ? #futebol #futebolbrasileiro #realmadrid #barcelona #flamengo",
+   "id": "0reaw2i4KP0",
+   "tema": "Por Que o Mascote do Corinthians Não É um Gavião? 🦅⚽",
    "clubes": [
-    "Flamengo"
+    "Corinthians"
    ],
    "origem": "Em alta no YouTube (Esportes)",
    "formato_em_alta": "Shorts",
    "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
    "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
    "n_videos": 1,
-   "views": 639736,
-   "velocidade": 104.9,
-   "engajamento": 1.1,
-   "engajamento_pct": 2.6,
+   "views": 520476,
+   "velocidade": 464.1,
+   "engajamento": 1.5,
+   "engajamento_pct": 3.6,
    "ganho_hora": null,
    "exemplos": [
     {
-     "titulo": "Todo time tem a letra \" A \" ? #futebol #futebolbrasileiro #realmadrid #barcelona #flamengo",
-     "canal": "Kairu Fut ",
-     "views": 639736,
-     "url": "https://www.youtube.com/watch?v=eGtnc6CCElk",
+     "titulo": "Por Que o Mascote do Corinthians Não É um Gavião? 🦅⚽",
+     "canal": "FootFlash ⚡",
+     "views": 520476,
+     "url": "https://www.youtube.com/watch?v=0reaw2i4KP0",
      "formato": "Shorts",
-     "views_hora": 21848
+     "views_hora": 68009
     }
    ],
-   "gancho": "Todo time tem a letra \" A \" ? #futebol #futebolbrasileiro #realmadrid #barcelona #flamengo. Foi certo ou errado? Comenta antes de ver o vídeo inteiro.",
-   "avisado_em": "2026-12-20T20:11:35.816538+00:00",
-   "pelo_vigia": true
-  },
-  {
-   "id": "i9OWJcqM2LE",
-   "tema": "Grêmio tem interesse na contratação de Luiz Araújo, do Flamengo",
-   "clubes": [
-    "Flamengo",
-    "Grêmio"
-   ],
-   "origem": "Pauta do radar",
-   "formato_em_alta": "Lives",
-   "sugestao": "Live de debate ou react ao vivo, com o assunto no título",
-   "dica_do_canal": "No seu canal, Transmissão de jogo rende 2,6x a média: puxe o assunto também na próxima live.",
-   "n_videos": 25,
-   "views": 90235,
-   "velocidade": 21.9,
-   "engajamento": 1.7,
-   "engajamento_pct": 4.1,
-   "ganho_hora": null,
-   "exemplos": [
-    {
-     "titulo": "🚨 PLANTÃO URGENTE! FLAMENGO FECHA COMPRA DE GABIGOL! ACABOU DE FECHAR! CONTRATAÇÃO SURPRESA! E+ ",
-     "canal": "Central FLA",
-     "views": 20253,
-     "url": "https://www.youtube.com/watch?v=i9OWJcqM2LE",
-     "formato": "Lives",
-     "views_hora": 4555
-    },
-    {
-     "titulo": "Grêmio avalia contratação de Luiz Araújo, atacante do Flamengo",
-     "canal": "JOGOS DE HOJE NA TV ",
-     "views": 6899,
-     "url": "https://www.youtube.com/watch?v=DHBWfPXECyY",
-     "formato": "Shorts",
-     "views_hora": 946
-    },
-    {
-     "titulo": "GREMIO TENTA CONTRATAÇÃO DE LUIZ ARAUJO! PROPOSTA POR PEDRO? PAPA PROMETE FLAMENGO OFESIVO!",
-     "canal": "Bruno Castanha",
-     "views": 13238,
-     "url": "https://www.youtube.com/watch?v=FNolNfC4e_E",
-     "formato": "Lives",
-     "views_hora": 779
-    }
-   ],
-   "gancho": "Grêmio tem interesse na contratação de Luiz Araújo, do Flamengo. Parece um grande negócio. Olhando de perto, não é bem assim.",
-   "avisado_em": "2026-12-20T20:11:35.816538+00:00",
+   "avisado_em": "2026-12-24T23:06:54.884622+00:00",
    "pelo_vigia": true
   }
  ]
