@@ -1,6 +1,36 @@
 {
- "atualizado_em": "2026-12-24T23:06:54.884622+00:00",
+ "atualizado_em": "2026-12-25T23:04:11.501429+00:00",
  "alertas": [
+  {
+   "id": "DJWX6ps6ubc",
+   "tema": "Carlos Alberto diz que jogou mais que Arrascaeta e Alex 😳 #shorts #futebol #flamengo #arrascaeta",
+   "clubes": [
+    "Flamengo"
+   ],
+   "origem": "Em alta no YouTube (Esportes)",
+   "formato_em_alta": "Shorts",
+   "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
+   "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
+   "n_videos": 1,
+   "views": 521642,
+   "velocidade": 172.5,
+   "engajamento": 1.4,
+   "engajamento_pct": 3.5,
+   "ganho_hora": null,
+   "exemplos": [
+    {
+     "titulo": "Carlos Alberto diz que jogou mais que Arrascaeta e Alex 😳 #shorts #futebol #flamengo #arrascaeta",
+     "canal": "MaxSport - Cortes de Futebol ",
+     "views": 521642,
+     "url": "https://www.youtube.com/watch?v=DJWX6ps6ubc",
+     "formato": "Shorts",
+     "views_hora": 23643
+    }
+   ],
+   "gancho": "Carlos Alberto diz que jogou mais que Arrascaeta e Alex #shorts #futebol #flamengo #arrascaeta. Isso é bom ou ruim para o Flamengo? Responde antes de ver a minha análise.",
+   "avisado_em": "2026-12-25T23:04:11.501429+00:00",
+   "pelo_vigia": true
+  },
   {
    "id": "0reaw2i4KP0",
    "tema": "Por Que o Mascote do Corinthians Não É um Gavião? 🦅⚽",
