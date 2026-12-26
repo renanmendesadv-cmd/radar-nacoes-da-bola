@@ -1,6 +1,36 @@
 {
- "atualizado_em": "2026-12-25T23:04:11.501429+00:00",
+ "atualizado_em": "2026-12-26T20:59:09.297264+00:00",
  "alertas": [
+  {
+   "id": "02HcrrVpsPM",
+   "tema": "POR QUE O GALO QUASE MANDOU RONALDINHO EMBORA?! #futebol #históriasdofutebol #polemica",
+   "clubes": [
+    "Atlético-MG"
+   ],
+   "origem": "Em alta no YouTube (Esportes)",
+   "formato_em_alta": "Shorts",
+   "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
+   "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
+   "n_videos": 1,
+   "views": 707721,
+   "velocidade": 384.1,
+   "engajamento": 1.7,
+   "engajamento_pct": 4.2,
+   "ganho_hora": null,
+   "exemplos": [
+    {
+     "titulo": "POR QUE O GALO QUASE MANDOU RONALDINHO EMBORA?! #futebol #históriasdofutebol #polemica",
+     "canal": "Fut.SoccerTV",
+     "views": 707721,
+     "url": "https://www.youtube.com/watch?v=02HcrrVpsPM",
+     "formato": "Shorts",
+     "views_hora": 32939
+    }
+   ],
+   "gancho": "POR QUE O GALO QUASE MANDOU RONALDINHO EMBORA?! #futebol #históriasdofutebol #polemica. E agora: o que muda para o Atlético-MG?",
+   "avisado_em": "2026-12-26T20:59:09.297264+00:00",
+   "pelo_vigia": true
+  },
   {
    "id": "DJWX6ps6ubc",
    "tema": "Carlos Alberto diz que jogou mais que Arrascaeta e Alex 😳 #shorts #futebol #flamengo #arrascaeta",
@@ -29,35 +59,6 @@
    ],
    "gancho": "Carlos Alberto diz que jogou mais que Arrascaeta e Alex #shorts #futebol #flamengo #arrascaeta. Isso é bom ou ruim para o Flamengo? Responde antes de ver a minha análise.",
    "avisado_em": "2026-12-25T23:04:11.501429+00:00",
-   "pelo_vigia": true
-  },
-  {
-   "id": "0reaw2i4KP0",
-   "tema": "Por Que o Mascote do Corinthians Não É um Gavião? 🦅⚽",
-   "clubes": [
-    "Corinthians"
-   ],
-   "origem": "Em alta no YouTube (Esportes)",
-   "formato_em_alta": "Shorts",
-   "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
-   "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
-   "n_videos": 1,
-   "views": 520476,
-   "velocidade": 464.1,
-   "engajamento": 1.5,
-   "engajamento_pct": 3.6,
-   "ganho_hora": null,
-   "exemplos": [
-    {
-     "titulo": "Por Que o Mascote do Corinthians Não É um Gavião? 🦅⚽",
-     "canal": "FootFlash ⚡",
-     "views": 520476,
-     "url": "https://www.youtube.com/watch?v=0reaw2i4KP0",
-     "formato": "Shorts",
-     "views_hora": 68009
-    }
-   ],
-   "avisado_em": "2026-12-24T23:06:54.884622+00:00",
    "pelo_vigia": true
   }
  ]
