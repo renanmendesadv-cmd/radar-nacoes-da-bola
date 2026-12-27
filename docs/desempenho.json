@@ -1,38 +1,38 @@
 {
- "gerado_em": "2026-12-26T16:40:11.547759+00:00",
+ "gerado_em": "2026-12-27T17:07:13.396415+00:00",
  "canal": {
   "id": "UC7OnJqzY_AFkpMR0pmtR0OQ",
   "nome": "NAÇÕES DA BOLA o canal de todas as torcidas",
   "inscritos": 5960
  },
  "periodo": {
-  "inicio": "2026-11-26",
-  "fim": "2026-12-23",
-  "janela_inicio": "2026-09-25"
+  "inicio": "2026-11-27",
+  "fim": "2026-12-24",
+  "janela_inicio": "2026-09-26"
  },
  "n_videos": 52,
  "n_videos_v7": 40,
  "mediana_v7": 92,
  "resumo_semana": {
   "views": {
-   "atual": 306,
-   "anterior": 2012,
-   "variacao": -84.8
+   "atual": 108,
+   "anterior": 2197,
+   "variacao": -95.1
   },
   "minutos": {
-   "atual": 1861,
-   "anterior": 1166,
-   "variacao": 59.6
+   "atual": 591,
+   "anterior": 2432,
+   "variacao": -75.7
   },
   "inscritos_ganhos": {
-   "atual": 7,
-   "anterior": 5,
-   "variacao": 40.0
+   "atual": 0,
+   "anterior": 11,
+   "variacao": -100.0
   },
   "inscritos_perdidos": {
-   "atual": 1,
+   "atual": 2,
    "anterior": 1,
-   "variacao": 0.0
+   "variacao": 100.0
   }
  },
  "formatos": [
@@ -53,7 +53,7 @@
    "mediana_v7": 0,
    "indice": null,
    "pct_assistido": null,
-   "views": 31,
+   "views": 32,
    "pct_views": 0.4,
    "inscritos": 0,
    "minutos": 4
@@ -64,10 +64,10 @@
    "mediana_v7": 92,
    "indice": 1.0,
    "pct_assistido": 5.0,
-   "views": 7658,
-   "pct_views": 99.6,
-   "inscritos": 14,
-   "minutos": 9361
+   "views": 7483,
+   "pct_views": 99.5,
+   "inscritos": 13,
+   "minutos": 8677
   }
  ],
  "tipos": [
@@ -97,17 +97,17 @@
   },
   {
    "nome": "Outros",
-   "n_videos": 4,
-   "mediana_v7": 44,
-   "indice": 0.48,
+   "n_videos": 5,
+   "mediana_v7": 48,
+   "indice": 0.52,
    "inscritos7": 2,
-   "exemplo": "NDB VAI AINDA REPERCUTIR A DERROTA DO VERDÃO NOS PÊNALTIS/PSG VEM AI. CAMPEÃO DE QUASE TUDO"
+   "exemplo": "ENTREVISTA COM JAJÁ  DO  AJAX  DA VILA RICA"
   },
   {
    "nome": "Perguntas do público",
-   "n_videos": 2,
-   "mediana_v7": 38,
-   "indice": 0.41,
+   "n_videos": 1,
+   "mediana_v7": 31,
+   "indice": 0.34,
    "inscritos7": 0,
    "exemplo": "TOCA E RECEBE"
   }
@@ -122,8 +122,8 @@
   {
    "nome": "Notícia do dia",
    "n_videos": 9,
-   "mediana_v7": 48,
-   "indice": 0.52
+   "mediana_v7": 62,
+   "indice": 0.67
   }
  ],
  "clubes": [
@@ -154,8 +154,8 @@
   {
    "nome": "Sem clube",
    "n_videos": 16,
-   "mediana_v7": 66,
-   "indice": 0.71
+   "mediana_v7": 78,
+   "indice": 0.84
   }
  ],
  "retencao": [
@@ -243,42 +243,42 @@
  "trafego": [
   {
    "origem": "Página inicial e inscrições",
-   "views": 4344,
-   "pct": 56.5
+   "views": 4225,
+   "pct": 56.2
   },
   {
    "origem": "Vídeos sugeridos",
-   "views": 2281,
-   "pct": 29.7
+   "views": 2259,
+   "pct": 30.1
   },
   {
    "origem": "Sites e apps externos",
-   "views": 450,
-   "pct": 5.9
+   "views": 435,
+   "pct": 5.8
   },
   {
    "origem": "Busca do YouTube",
-   "views": 199,
+   "views": 198,
    "pct": 2.6
   },
   {
    "origem": "Outras páginas do YouTube",
-   "views": 154,
+   "views": 152,
    "pct": 2.0
   },
   {
    "origem": "Notificações",
-   "views": 102,
+   "views": 94,
    "pct": 1.3
   },
   {
    "origem": "Página do canal",
-   "views": 86,
+   "views": 82,
    "pct": 1.1
   },
   {
    "origem": "Acesso direto ou desconhecido",
-   "views": 72,
+   "views": 69,
    "pct": 0.9
   }
  ],
@@ -310,8 +310,8 @@
   {
    "quando": "sexta",
    "n_videos": 7,
-   "mediana_v7": 45,
-   "indice": 0.49
+   "mediana_v7": 72,
+   "indice": 0.78
   },
   {
    "quando": "quarta",
@@ -336,8 +336,8 @@
   {
    "quando": "manhã (6h–12h)",
    "n_videos": 18,
-   "mediana_v7": 44,
-   "indice": 0.47
+   "mediana_v7": 45,
+   "indice": 0.49
   }
  ],
  "videos_inscritos": [
@@ -430,40 +430,40 @@
   "Jogo e resultado": 1.149
  },
  "alcance": {
-  "impressoes": 55028,
-  "ctr": 5.6,
+  "impressoes": 53147,
+  "ctr": 5.7,
   "por_formato": [
    {
     "nome": "Lives",
-    "impressoes": 53221,
-    "ctr": 5.7,
+    "impressoes": 51346,
+    "ctr": 5.8,
     "n_videos": 52
    }
   ],
   "por_tipo": [
    {
     "nome": "Transmissão de jogo",
-    "impressoes": 33661,
+    "impressoes": 33640,
     "ctr": 8.1,
     "n_videos": 27
    },
    {
     "nome": "Outros",
-    "impressoes": 8665,
-    "ctr": 1.7,
+    "impressoes": 8667,
+    "ctr": 1.6,
     "n_videos": 5
-   },
-   {
-    "nome": "Resenha multitemas",
-    "impressoes": 7840,
-    "ctr": 1.4,
-    "n_videos": 13
    },
    {
     "nome": "Sai pro Jogo (programa)",
     "impressoes": 3040,
     "ctr": 1.3,
     "n_videos": 5
+   },
+   {
+    "nome": "Resenha multitemas",
+    "impressoes": 5984,
+    "ctr": 1.2,
+    "n_videos": 13
    }
   ],
   "melhores": [
@@ -486,7 +486,7 @@
    {
     "titulo": "PALMEIRAS  X  MAMELODI  SUNDOWNS",
     "url": "https://www.youtube.com/watch?v=z1Utg0ukG-I",
-    "impressoes": 11112,
+    "impressoes": 11113,
     "ctr": 6.3,
     "formato": "Lives",
     "pct_assistido": 0.2
@@ -502,7 +502,7 @@
    {
     "titulo": "ENTREVISTA COM JAJÁ  DO  AJAX  DA VILA RICA",
     "url": "https://www.youtube.com/watch?v=z9XB2PFeoU4",
-    "impressoes": 1295,
+    "impressoes": 1296,
     "ctr": 3.5,
     "formato": "Lives",
     "pct_assistido": 12.6
@@ -510,20 +510,20 @@
   ],
   "piores": [
    {
+    "titulo": "TIMÃO PERDE 2 PONTOS QUE ESTAVAM GANHOS/RIVAIS COMEMORAM/VERDÃO JÁ NO URUGUAI PRONTO PARA  O TÍTULO",
+    "url": "https://www.youtube.com/watch?v=VDAgvFAKBRs",
+    "impressoes": 2671,
+    "ctr": 0.6,
+    "formato": "Lives",
+    "pct_assistido": 5.0
+   },
+   {
     "titulo": "TOCA & RECEBE",
     "url": "https://www.youtube.com/watch?v=rCXMB4TIlWI",
-    "impressoes": 2969,
+    "impressoes": 2970,
     "ctr": 0.8,
     "formato": "Lives",
     "pct_assistido": 6.9
-   },
-   {
-    "titulo": "TIMÃO PERDE 2 PONTOS QUE ESTAVAM GANHOS/RIVAIS COMEMORAM/VERDÃO JÁ NO URUGUAI PRONTO PARA  O TÍTULO",
-    "url": "https://www.youtube.com/watch?v=VDAgvFAKBRs",
-    "impressoes": 4473,
-    "ctr": 1.2,
-    "formato": "Lives",
-    "pct_assistido": 5.0
    },
    {
     "titulo": "ANÁLISE DA ÚLTIMA RODADA DO BRASILEIRÃO E SOBRE O CAMPEONATO  DE UMA FORMA GERAL/REBAIXADOS:MOTIVOS",
@@ -554,12 +554,12 @@
   "ativado_em": "2026-09-30T04:22:41.545419+00:00"
  },
  "monetizacao": {
-  "views_28d": 7691,
-  "media_diaria": 275,
+  "views_28d": 7517,
+  "media_diaria": 268,
   "tendencia_pct": -30.0,
   "previsao_views_30d": {
-   "Vídeos longos": 23,
-   "Lives": 5744,
+   "Vídeos longos": 24,
+   "Lives": 5612,
    "Shorts": 2
   },
   "rpm_referencia": {
@@ -580,15 +580,11 @@
    ]
   },
   "estimativa_rs": {
-   "pessimista": 8.66,
-   "provavel": 17.32,
-   "otimista": 34.65
+   "pessimista": 8.47,
+   "provavel": 16.93,
+   "otimista": 33.86
   },
   "serie_diaria": [
-   {
-    "dia": "2026-11-26",
-    "views": 181
-   },
    {
     "dia": "2026-11-27",
     "views": 76
@@ -696,6 +692,10 @@
    {
     "dia": "2026-12-23",
     "views": 6
+   },
+   {
+    "dia": "2026-12-24",
+    "views": 7
    }
   ],
   "elegibilidade": {
@@ -705,7 +705,7 @@
    "meta_inscritos": 1000,
    "meta_horas": 4000,
    "meta_shorts": 10000000,
-   "horas_mes_ritmo": 167,
+   "horas_mes_ritmo": 155,
    "horas_mes_necessarias": 333,
    "monetizado": true,
    "cumpre": true
@@ -722,7 +722,7 @@
     "meta": 4000,
     "nivel": "anúncios",
     "status": "abaixo",
-    "texto": "2.106 h públicas nos últimos 12 meses (vídeos longos e lives; Shorts, privados e apagados não contam). Nos próximos 30 dias saem da conta ~97 h e entram ~166 h no ritmo atual: projeção de 2.175 h.",
+    "texto": "2.106 h públicas nos últimos 12 meses (vídeos longos e lives; Shorts, privados e apagados não contam). Nos próximos 30 dias saem da conta ~100 h e entram ~154 h no ritmo atual: projeção de 2.160 h.",
     "acao": "Faltam 1.894 h. Lives longas e vídeos longos contam; seriam uns 158 h a mais por mês durante um ano."
    },
    {
@@ -758,11 +758,11 @@
    {
     "id": "atividade",
     "nome": "Canal ativo (envios públicos)",
-    "atual": 8,
+    "atual": 9,
     "meta": 180,
     "nivel": "manter a monetização",
     "status": "ok",
-    "texto": "Último envio público há 8 dias. Canais sem envios por 6 meses podem ter a monetização revisada.",
+    "texto": "Último envio público há 9 dias. Canais sem envios por 6 meses podem ter a monetização revisada.",
     "acao": null
    },
    {
@@ -811,7 +811,7 @@
    "por_mes": [
     {
      "mes": "2025-12",
-     "horas": 13
+     "horas": 12
     },
     {
      "mes": "2026-01",
@@ -823,7 +823,7 @@
     },
     {
      "mes": "2026-03",
-     "horas": 218
+     "horas": 219
     },
     {
      "mes": "2026-04",
@@ -859,13 +859,13 @@
     },
     {
      "mes": "2026-12",
-     "horas": 125
+     "horas": 126
     }
    ],
-   "saem_30d": 97,
-   "entram_30d": 166,
-   "projecao_30d": 2175,
-   "fora_da_conta": 12
+   "saem_30d": 100,
+   "entram_30d": 154,
+   "projecao_30d": 2160,
+   "fora_da_conta": 11
   },
   "pendencias": [
    "Horas assistidas públicas (12 meses)"
@@ -874,12 +874,12 @@
   "nota": "O canal já está no Programa de Parcerias: requisitos de entrada abaixo da meta não tiram a monetização, mas indicam queda de audiência. O que pode tirar é inatividade, advertências ou violação de políticas."
  },
  "recomendacoes": [
-  "Quem mais traz inscritos: Lives (14 nas últimas 4 semanas).",
+  "Quem mais traz inscritos: Lives (13 nas últimas 4 semanas).",
   "Tipo de conteúdo que mais rende: Transmissão de jogo (3,5x a mediana, 19 vídeos); o que menos rende: Resenha multitemas (0,8x).",
   "Tema que mais rende: Jogo e resultado (1,5x a mediana). O radar já dá peso maior a ele.",
-  "Taxa de cliques das miniaturas: 5,6% em 55,028 impressões nas últimas 4 semanas (a maioria dos canais fica entre 2% e 10%).",
-  "Miniatura que mais atrai cliques: Transmissão de jogo (8,1%); a que menos atrai: Sai pro Jogo (programa) (1,3%). Copie o estilo da primeira.",
-  "\"TOCA & RECEBE\" foi muito mostrado, mas pouco clicado (0,8%): troque a miniatura e o título (o YouTube Studio permite testar até 3 miniaturas).",
+  "Taxa de cliques das miniaturas: 5,7% em 53,147 impressões nas últimas 4 semanas (a maioria dos canais fica entre 2% e 10%).",
+  "Miniatura que mais atrai cliques: Transmissão de jogo (8,1%); a que menos atrai: Resenha multitemas (1,2%). Copie o estilo da primeira.",
+  "\"TIMÃO PERDE 2 PONTOS QUE ESTAVAM GANHOS/RIVAIS COMEMORAM/VER\" foi muito mostrado, mas pouco clicado (0,6%): troque a miniatura e o título (o YouTube Studio permite testar até 3 miniaturas).",
   "Maior origem de público: Página inicial e inscrições (56% das views).",
   "Melhor momento para publicar: terça, noite (18h–24h) (mediana de views nos 7 primeiros dias)."
  ],
