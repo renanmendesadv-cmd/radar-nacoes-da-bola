@@ -1,1248 +1,1324 @@
 {
- "flamengo river plate publico": {
-  "dia": "2026-12-27",
+ "flamengo soccer melhor awards": {
+  "dia": "2026-12-28",
   "resultado": {
    "amostra": [
     {
-     "id": "OgU1kWP2HNQ",
-     "titulo": "📣 River es el equipo más convocante del mundo! 🐓 👏 otra año más! #river #carp",
-     "canal": "Lucas De River",
-     "views": 31048,
-     "likes": 2853,
-     "comentarios": 101,
-     "publicado": "2026-12-26T19:07:28Z",
-     "duracao_s": 118,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=OgU1kWP2HNQ"
+     "id": "eHXIvpZ00pI",
+     "titulo": "RODA DE BOBO AUUUARDS 2026 | OS MELHORES E PIORES DO ANO DA CAZÉTV EM UMA NOITE DE GALA!",
+     "canal": "CazéTV",
+     "views": 914459,
+     "likes": 12322,
+     "comentarios": 0,
+     "publicado": "2026-12-27T21:42:18Z",
+     "duracao_s": 0,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=eHXIvpZ00pI"
     },
     {
-     "id": "u8d6EMh4v70",
-     "titulo": "Filipe Luís vira pivô de atrito entre Landim e Sampaoli",
-     "canal": "Mengão de Arquibancada",
-     "views": 1030,
-     "likes": 23,
+     "id": "OIVDiLQ5gYQ",
+     "titulo": "BREAKING: PAPA ENTRE OS 4 MELHORES TÉCNICOS DA AMÉRICA! #Shorts",
+     "canal": "Acima de Tudo Rubro Negro",
+     "views": 1784,
+     "likes": 29,
      "comentarios": 0,
-     "publicado": "2026-12-26T11:56:12Z",
+     "publicado": "2026-12-26T23:57:44Z",
+     "duracao_s": 42,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=OIVDiLQ5gYQ"
+    },
+    {
+     "id": "ENUEoT6_SDM",
+     "titulo": "👑 NOVO TÉCNICO DO MENGÃO DISPUTA O REI DA AMÉRICA COM ABEL FERREIRA! 🔴⚫",
+     "canal": "Plantão Direto",
+     "views": 1771,
+     "likes": 31,
+     "comentarios": 0,
+     "publicado": "2026-12-28T00:00:38Z",
+     "duracao_s": 11,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ENUEoT6_SDM"
+    },
+    {
+     "id": "3I0nB9dfOSE",
+     "titulo": "Flamengo: Lino recebeu prêmio do ZICO!",
+     "canal": "Mengão Prime",
+     "views": 1150,
+     "likes": 43,
+     "comentarios": 0,
+     "publicado": "2026-12-27T01:11:49Z",
+     "duracao_s": 43,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=3I0nB9dfOSE"
+    },
+    {
+     "id": "zqrRCbYNUhE",
+     "titulo": "Papa já desafia Abel antes de estrear! 🔥",
+     "canal": "A voz do Flamengo –  Geraldo Geral",
+     "views": 1059,
+     "likes": 17,
+     "comentarios": 2,
+     "publicado": "2026-12-28T12:28:41Z",
+     "duracao_s": 24,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=zqrRCbYNUhE"
+    },
+    {
+     "id": "JuoQiNw-Fcs",
+     "titulo": "Léo Pereira mais perto de renovar; Papa disputa prêmio com Abel | Giro 27/12 #Flamengo",
+     "canal": "Giro Rubro Negro",
+     "views": 963,
+     "likes": 14,
+     "comentarios": 0,
+     "publicado": "2026-12-27T16:00:22Z",
+     "duracao_s": 58,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=JuoQiNw-Fcs"
+    },
+    {
+     "id": "I1JCqqTbUbw",
+     "titulo": "JOAQUIN PAPA INDICADO A PRÊMIO DE MELHOR TÉCNICO DA AMÉRICA EM 2026!",
+     "canal": "Paparazzo Rubro-Negro",
+     "views": 950,
+     "likes": 75,
+     "comentarios": 1,
+     "publicado": "2026-12-26T22:57:17Z",
+     "duracao_s": 147,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=I1JCqqTbUbw"
+    },
+    {
+     "id": "m9aGnaBY47M",
+     "titulo": "URGENTE, Joaquín Papa, está entre os 4 melhores  Técnicos das Américas!\"",
+     "canal": "Oxente Pah ",
+     "views": 934,
+     "likes": 27,
+     "comentarios": 0,
+     "publicado": "2026-12-27T19:19:05Z",
+     "duracao_s": 9327,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=m9aGnaBY47M"
+    },
+    {
+     "id": "K5IXL5hV1qk",
+     "titulo": "Flamengo perde pro PSG: justo ou roubado?",
+     "canal": "Futebol em 40s",
+     "views": 271,
+     "likes": 3,
+     "comentarios": 1,
+     "publicado": "2026-12-28T19:10:42Z",
+     "duracao_s": 41,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=K5IXL5hV1qk"
+    },
+    {
+     "id": "To2neC6iIJE",
+     "titulo": "Flamengo perde para o Psg o Globe Soccer Awards @futprimepass #flamengo",
+     "canal": "FutPrimePass",
+     "views": 136,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-28T19:15:46Z",
+     "duracao_s": 22,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=To2neC6iIJE"
+    },
+    {
+     "id": "YKOOqMQ9TUE",
+     "titulo": "Técnico do Flamengo e Abel disputam prêmio",
+     "canal": "Noticia Mastigada",
+     "views": 94,
+     "likes": 2,
+     "comentarios": 0,
+     "publicado": "2026-12-27T10:59:39Z",
      "duracao_s": 54,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=u8d6EMh4v70"
+     "url": "https://www.youtube.com/watch?v=YKOOqMQ9TUE"
     },
     {
-     "id": "ARZx1LHHFCo",
-     "titulo": "Maior que Barça e City?! Flamengo top 10 do mundo em público 🔴⚫ #flamengo #shorts",
-     "canal": "De Pai pra Filho Rubro-Negro",
-     "views": 210,
+     "id": "y9S2KIa14g0",
+     "titulo": "Flamengo ganha projeção mundial após premiação em Dubai",
+     "canal": "FLAMENGUISTA ORIGINAL ",
+     "views": 70,
+     "likes": 3,
+     "comentarios": 0,
+     "publicado": "2026-12-28T20:50:16Z",
+     "duracao_s": 20,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=y9S2KIa14g0"
+    },
+    {
+     "id": "N9-7V7_qKKk",
+     "titulo": "TÉCNICO DO FLAMENGO DISPUTA REI DA AMÉRICA COM SCALONI! #flamengo #shorts",
+     "canal": "Pulso da nação",
+     "views": 5,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-26T21:56:20Z",
+     "duracao_s": 33,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=N9-7V7_qKKk"
+    }
+   ],
+   "consulta": "Flamengo Soccer melhor Awards",
+   "n_videos": 13,
+   "mais_de": false,
+   "views": 923646,
+   "top": [
+    {
+     "titulo": "RODA DE BOBO AUUUARDS 2026 | OS MELHORES E PIORES DO ANO DA CAZÉTV EM UMA NOITE DE GALA!",
+     "canal": "CazéTV",
+     "views": 914459,
+     "url": "https://www.youtube.com/watch?v=eHXIvpZ00pI",
+     "publicado": "2026-12-27T21:42:18Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "BREAKING: PAPA ENTRE OS 4 MELHORES TÉCNICOS DA AMÉRICA! #Shorts",
+     "canal": "Acima de Tudo Rubro Negro",
+     "views": 1784,
+     "url": "https://www.youtube.com/watch?v=OIVDiLQ5gYQ",
+     "publicado": "2026-12-26T23:57:44Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "👑 NOVO TÉCNICO DO MENGÃO DISPUTA O REI DA AMÉRICA COM ABEL FERREIRA! 🔴⚫",
+     "canal": "Plantão Direto",
+     "views": 1771,
+     "url": "https://www.youtube.com/watch?v=ENUEoT6_SDM",
+     "publicado": "2026-12-28T00:00:38Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo river plate ranking": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "xMh-RUAnRGg",
+     "titulo": "A torcida do River está revoltada com o Flamengo por causa de um número. #flamengo",
+     "canal": "perfecfla ",
+     "views": 27991,
+     "likes": 1261,
+     "comentarios": 14,
+     "publicado": "2026-12-27T20:35:07Z",
+     "duracao_s": 80,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=xMh-RUAnRGg"
+    },
+    {
+     "id": "HkhT9Y56GgY",
+     "titulo": "GABIGOL MUDOU A HISTÓRIA DO FLAMENGO, 2x1 no River Plate",
+     "canal": "Fut Falando",
+     "views": 8112,
+     "likes": 448,
+     "comentarios": 24,
+     "publicado": "2026-12-28T10:06:42Z",
+     "duracao_s": 87,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HkhT9Y56GgY"
+    },
+    {
+     "id": "Perjzty310k",
+     "titulo": "flamengo diz não e River Plate sondou pulgar de novo e agora o jogador disse não #flamengo #futebol",
+     "canal": "Zuco Mariano no mundo do futebol ",
+     "views": 3395,
+     "likes": 569,
+     "comentarios": 24,
+     "publicado": "2026-12-28T18:23:28Z",
+     "duracao_s": 80,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Perjzty310k"
+    },
+    {
+     "id": "ES_ZtD8Ep0w",
+     "titulo": "FLAMENGO CHEGA A ACORDO COM O RIVER PLATE POR JUAN SAYAGO ATÉ 2027 #shorts",
+     "canal": "Voz do Esporte",
+     "views": 3221,
+     "likes": 74,
+     "comentarios": 0,
+     "publicado": "2026-12-26T22:30:17Z",
+     "duracao_s": 37,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ES_ZtD8Ep0w"
+    },
+    {
+     "id": "Usu3I8nkkJo",
+     "titulo": "Isso aqui é Flamengo !!! Segue ai jogador ⚽ @flabriciooficial #flamengo #riverplate #libertadores",
+     "canal": "FLA BRICIO ",
+     "views": 2839,
+     "likes": 117,
+     "comentarios": 0,
+     "publicado": "2026-12-26T23:24:07Z",
+     "duracao_s": 64,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Usu3I8nkkJo"
+    },
+    {
+     "id": "o2wQwdqk7TA",
+     "titulo": "🚨 River Plate monitora Pulgar e volante descarta deixar o Flamengo",
+     "canal": "NOTICIAS DO FLAMENGO HOJE",
+     "views": 2582,
+     "likes": 24,
+     "comentarios": 0,
+     "publicado": "2026-12-27T12:00:12Z",
+     "duracao_s": 6,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=o2wQwdqk7TA"
+    },
+    {
+     "id": "-g7lMM5Q_gE",
+     "titulo": "River Plate tentou Erick Pulgar e levou um não, Flamengo e estafe descartam a saída 🔴⚫",
+     "canal": "Mengão Vapoo",
+     "views": 1356,
+     "likes": 32,
+     "comentarios": 2,
+     "publicado": "2026-12-28T14:23:00Z",
+     "duracao_s": 43,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=-g7lMM5Q_gE"
+    },
+    {
+     "id": "REzICjMIcgU",
+     "titulo": "River Plate sonda Eric Pugá, mas Flamengo recusa e jogador fica",
+     "canal": "Noticias Flamengo",
+     "views": 1286,
+     "likes": 31,
+     "comentarios": 1,
+     "publicado": "2026-12-26T21:45:31Z",
+     "duracao_s": 80,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=REzICjMIcgU"
+    },
+    {
+     "id": "8s_9VhADiGc",
+     "titulo": "FLAMENGO DISSE NÃO! #flamengo #mengo #mengão #futebol #brasileirão #mercadodabola #riverplate #fla",
+     "canal": "NAÇÃO DO ALÊ",
+     "views": 1264,
+     "likes": 66,
+     "comentarios": 3,
+     "publicado": "2026-12-28T12:01:14Z",
+     "duracao_s": 27,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=8s_9VhADiGc"
+    },
+    {
+     "id": "yV0_OuMKD00",
+     "titulo": "PULGAR FORA DO FLAMENGO? O RIVER AINDA NÃO DESISTIU 😲 #flamengo",
+     "canal": "Arena Futebol Flamengo",
+     "views": 1143,
+     "likes": null,
+     "comentarios": 0,
+     "publicado": "2026-12-28T00:00:25Z",
+     "duracao_s": 61,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=yV0_OuMKD00"
+    },
+    {
+     "id": "IsJWZu2KDCs",
+     "titulo": "Flamengo faz anuncio oficial! #flamengo  #futebol #mercadodabola  #Riverplate",
+     "canal": "Mtesheik Gamer ",
+     "views": 1131,
+     "likes": 27,
+     "comentarios": 2,
+     "publicado": "2026-12-27T02:00:03Z",
+     "duracao_s": 129,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=IsJWZu2KDCs"
+    },
+    {
+     "id": "QX40LV2hmwg",
+     "titulo": "os trintas melhores clubes da América do Sul #palmeiras #flamengo #bocajuniors #riverplate",
+     "canal": "Maycon Rodrigues",
+     "views": 1020,
+     "likes": 8,
+     "comentarios": 1,
+     "publicado": "2026-12-27T21:01:28Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QX40LV2hmwg"
+    },
+    {
+     "id": "vuD9tIIVRUY",
+     "titulo": "🚨URGENTE! FLAMENGO NEGOCIA COM RIVER PLATE PARA MANTER SAYAGO EM 2027!  #shorts #flamengo #futebol",
+     "canal": "Flamengo notícias RJ",
+     "views": 1018,
+     "likes": 25,
+     "comentarios": 0,
+     "publicado": "2026-12-27T22:12:56Z",
+     "duracao_s": 101,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=vuD9tIIVRUY"
+    },
+    {
+     "id": "wks12vukVHs",
+     "titulo": "🚨 Pulgar fica no Flamengo: River Plate é afastado da negociação!",
+     "canal": "FUTEBOL FLASH — canal de torcedor",
+     "views": 943,
+     "likes": 12,
+     "comentarios": 1,
+     "publicado": "2026-12-28T13:30:30Z",
+     "duracao_s": 7,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=wks12vukVHs"
+    },
+    {
+     "id": "NILJqdzyZCk",
+     "titulo": "RIVER PLATE TENTA LEVAR PLATA, ROSSI E PULGAR DO FLAMENGO E ARGENTINOS ENLOUQUECEM",
+     "canal": "Pingua FLA",
+     "views": 527,
      "likes": 8,
      "comentarios": 0,
-     "publicado": "2026-12-27T12:29:25Z",
-     "duracao_s": 66,
+     "publicado": "2026-12-27T11:51:33Z",
+     "duracao_s": 705,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=ARZx1LHHFCo"
+     "url": "https://www.youtube.com/watch?v=NILJqdzyZCk"
     },
     {
-     "id": "2QNFO7HsE0w",
-     "titulo": "Flamengo no top 10 mundial de público: 63.891 por jogo, único brasileiro",
-     "canal": "FLAMENGO HOJE",
+     "id": "Vr1OK8Oh6rU",
+     "titulo": "Qual foi a Libertadores MAIS IMPORTANTE do Flamengo? 🏆 #Shorts",
+     "canal": "FutbolVerdeAmarelo",
+     "views": 425,
+     "likes": 4,
+     "comentarios": 0,
+     "publicado": "2026-12-28T09:00:11Z",
+     "duracao_s": 60,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Vr1OK8Oh6rU"
+    },
+    {
+     "id": "Ps2faiJhnjQ",
+     "titulo": "Gabriel Barbosa #libertadores #libertadores2019 #flamengo#gabigol #riverplate#shorts #pixel",
+     "canal": "Golaço Todo dia",
+     "views": 419,
+     "likes": 4,
+     "comentarios": 0,
+     "publicado": "2026-12-27T14:51:43Z",
+     "duracao_s": 16,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Ps2faiJhnjQ"
+    },
+    {
+     "id": "TENPAreZoe8",
+     "titulo": "FLAMENGO TEM ACORDO #futebol #shorts #mercadodabola #saopaulo #RIVERPLATE #flamengo",
+     "canal": "TEM JOGO!?",
+     "views": 369,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-28T01:00:05Z",
+     "duracao_s": 35,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=TENPAreZoe8"
+    },
+    {
+     "id": "oK3PnDI4W3w",
+     "titulo": "GABIGOL virou uma FINAL PERDIDA em 3 MINUTOS! 😱 Flamengo x River 2019 #shorts",
+     "canal": "FutBola de Plantão",
+     "views": 202,
+     "likes": 17,
+     "comentarios": 0,
+     "publicado": "2026-12-27T12:19:39Z",
+     "duracao_s": 67,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=oK3PnDI4W3w"
+    },
+    {
+     "id": "aDvdVFz6UGk",
+     "titulo": "Copa Libertadores Titles: Boca Juniors, River Plate, Flamengo, Peñarol, Independiente",
+     "canal": "Footbolys",
+     "views": 89,
+     "likes": 0,
+     "comentarios": 1,
+     "publicado": "2026-12-28T18:24:08Z",
+     "duracao_s": 26,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=aDvdVFz6UGk"
+    },
+    {
+     "id": "H_zISezfxaY",
+     "titulo": "GABIGOL TOC TOC #flamengo #gabigol #edit #capcut #riverplate",
+     "canal": "𝑴𝒍𝒛𝒊𝒏𝒏_𝑬𝒅𝒊𝒕𝒛",
+     "views": 69,
+     "likes": 3,
+     "comentarios": 3,
+     "publicado": "2026-12-27T14:08:32Z",
+     "duracao_s": 29,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=H_zISezfxaY"
+    },
+    {
+     "id": "tLzKghpzvbM",
+     "titulo": "flamengo diz NÃO ao river plate #mercadodabola #flamengo #riverplate  #feedshorts  #palmeiras",
+     "canal": "Lucas Dn",
+     "views": 21,
+     "likes": 2,
+     "comentarios": 0,
+     "publicado": "2026-12-28T18:22:09Z",
+     "duracao_s": 105,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=tLzKghpzvbM"
+    },
+    {
+     "id": "ynfeLiCInXs",
+     "titulo": "LIGA DAS AMÉRICAS/ River Plate 3-1 Flamengo| 4° Rodada ",
+     "canal": "Anderson De Paula",
+     "views": 18,
+     "likes": 0,
+     "comentarios": 1,
+     "publicado": "2026-12-27T19:40:41Z",
+     "duracao_s": 661,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=ynfeLiCInXs"
+    },
+    {
+     "id": "DCkRn6SlCxc",
+     "titulo": "Flamengo pode perder o ROSSI DE GRAÇA? 😱 #flamengo #riverplate #shorts",
+     "canal": "O Fla",
      "views": 3,
      "likes": 0,
      "comentarios": 0,
-     "publicado": "2026-12-27T15:06:04Z",
-     "duracao_s": 33,
+     "publicado": "2026-12-28T20:04:42Z",
+     "duracao_s": 14,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=2QNFO7HsE0w"
-    }
-   ],
-   "consulta": "Flamengo River Plate público",
-   "n_videos": 4,
-   "mais_de": false,
-   "views": 32291,
-   "top": [
-    {
-     "titulo": "📣 River es el equipo más convocante del mundo! 🐓 👏 otra año más! #river #carp",
-     "canal": "Lucas De River",
-     "views": 31048,
-     "url": "https://www.youtube.com/watch?v=OgU1kWP2HNQ",
-     "publicado": "2026-12-26T19:07:28Z",
-     "do_canal": false
+     "url": "https://www.youtube.com/watch?v=DCkRn6SlCxc"
     },
     {
-     "titulo": "Filipe Luís vira pivô de atrito entre Landim e Sampaoli",
-     "canal": "Mengão de Arquibancada",
-     "views": 1030,
-     "url": "https://www.youtube.com/watch?v=u8d6EMh4v70",
-     "publicado": "2026-12-26T11:56:12Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Maior que Barça e City?! Flamengo top 10 do mundo em público 🔴⚫ #flamengo #shorts",
-     "canal": "De Pai pra Filho Rubro-Negro",
-     "views": 210,
-     "url": "https://www.youtube.com/watch?v=ARZx1LHHFCo",
-     "publicado": "2026-12-27T12:29:25Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo supercopa venda 28 12": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "qId217FEGlM",
-     "titulo": "Facial obrigatório contra a porcada: acerto ou absurdo?! 😱🔴⚫ #Flamengo #Palmeiras #shorts",
-     "canal": "Manto Vivo CRF",
-     "views": 1199,
-     "likes": 14,
-     "comentarios": 0,
-     "publicado": "2026-12-25T21:00:25Z",
-     "duracao_s": 32,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=qId217FEGlM"
-    },
-    {
-     "id": "Zru-uqfUhRY",
-     "titulo": "🚨 Supercopa exige cadastro facial até de criança e venda abre dia 28",
-     "canal": "NOTICIAS DO FLAMENGO HOJE",
-     "views": 866,
-     "likes": 9,
-     "comentarios": 0,
-     "publicado": "2026-12-26T20:00:13Z",
-     "duracao_s": 6,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Zru-uqfUhRY"
-    },
-    {
-     "id": "Z3lqo4HdwhM",
-     "titulo": "INGRESSOS da Supercopa SEGUNDA! 🔴⚫ Notícias do Mengão #shorts",
-     "canal": "Mengão Todo Dia",
-     "views": 210,
-     "likes": 1,
-     "comentarios": 0,
-     "publicado": "2026-12-27T09:53:28Z",
-     "duracao_s": 41,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Z3lqo4HdwhM"
-    },
-    {
-     "id": "bk5l9Atib4A",
-     "titulo": "SEM ROSTO, SEM INGRESSO! Flamengo x Palmeiras amanhã 14h #shorts",
-     "canal": "FLAMENGO TODO DIA",
-     "views": 47,
-     "likes": 0,
-     "comentarios": 1,
-     "publicado": "2026-12-27T15:01:51Z",
-     "duracao_s": 19,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=bk5l9Atib4A"
-    }
-   ],
-   "consulta": "Flamengo Supercopa venda 28/12",
-   "n_videos": 4,
-   "mais_de": false,
-   "views": 2322,
-   "top": [
-    {
-     "titulo": "Facial obrigatório contra a porcada: acerto ou absurdo?! 😱🔴⚫ #Flamengo #Palmeiras #shorts",
-     "canal": "Manto Vivo CRF",
-     "views": 1199,
-     "url": "https://www.youtube.com/watch?v=qId217FEGlM",
-     "publicado": "2026-12-25T21:00:25Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "🚨 Supercopa exige cadastro facial até de criança e venda abre dia 28",
-     "canal": "NOTICIAS DO FLAMENGO HOJE",
-     "views": 866,
-     "url": "https://www.youtube.com/watch?v=Zru-uqfUhRY",
-     "publicado": "2026-12-26T20:00:13Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "INGRESSOS da Supercopa SEGUNDA! 🔴⚫ Notícias do Mengão #shorts",
-     "canal": "Mengão Todo Dia",
-     "views": 210,
-     "url": "https://www.youtube.com/watch?v=Z3lqo4HdwhM",
-     "publicado": "2026-12-27T09:53:28Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "sao paulo adson contratacao acerta": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "X-r-oUVGr-k",
-     "titulo": "É POR ISSO QUE ADSON PODE DAR MUITO CERTO NO SÃO PAULO! Reagindo aos lances do atacante",
-     "canal": "FB TV - Futebol sem clichê",
-     "views": 3176,
-     "likes": 115,
-     "comentarios": 24,
-     "publicado": "2026-12-27T13:00:01Z",
-     "duracao_s": 884,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=X-r-oUVGr-k"
-    },
-    {
-     "id": "hgoybhUcuXI",
-     "titulo": "São Paulo acerta contratação de Adson, ex-Vasco | poderbrnews.com",
-     "canal": "Poder BR",
-     "views": 96,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T16:21:09Z",
-     "duracao_s": 31,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=hgoybhUcuXI"
-    }
-   ],
-   "consulta": "São Paulo Adson contratação acerta",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 3272,
-   "top": [
-    {
-     "titulo": "É POR ISSO QUE ADSON PODE DAR MUITO CERTO NO SÃO PAULO! Reagindo aos lances do atacante",
-     "canal": "FB TV - Futebol sem clichê",
-     "views": 3176,
-     "url": "https://www.youtube.com/watch?v=X-r-oUVGr-k",
-     "publicado": "2026-12-27T13:00:01Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "São Paulo acerta contratação de Adson, ex-Vasco | poderbrnews.com",
-     "canal": "Poder BR",
-     "views": 96,
-     "url": "https://www.youtube.com/watch?v=hgoybhUcuXI",
-     "publicado": "2026-12-27T16:21:09Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras guanambi raphael veiga": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "zeZt0Af9JBs",
-     "titulo": "VEIGA NA BAHIA! VEJA O QUE ACONTECEU! #palmeiras #bahia #guanambi #raphaelveiga",
-     "canal": "Um Palmeirense",
-     "views": 87438,
-     "likes": 4586,
-     "comentarios": 70,
-     "publicado": "2026-12-27T03:17:51Z",
-     "duracao_s": 68,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=zeZt0Af9JBs"
-    },
-    {
-     "id": "UkO8_Cnoyqg",
-     "titulo": "O jogador do palmeiras e atualmente joga no América do México RaphaelVeiga visita a vó em Guanambi",
-     "canal": "Portal Influência",
-     "views": 3499,
-     "likes": 287,
-     "comentarios": 5,
-     "publicado": "2026-12-26T19:45:03Z",
-     "duracao_s": 134,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=UkO8_Cnoyqg"
-    }
-   ],
-   "consulta": "Palmeiras Guanambi Raphael Veiga",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 90937,
-   "top": [
-    {
-     "titulo": "VEIGA NA BAHIA! VEJA O QUE ACONTECEU! #palmeiras #bahia #guanambi #raphaelveiga",
-     "canal": "Um Palmeirense",
-     "views": 87438,
-     "url": "https://www.youtube.com/watch?v=zeZt0Af9JBs",
-     "publicado": "2026-12-27T03:17:51Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "O jogador do palmeiras e atualmente joga no América do México RaphaelVeiga visita a vó em Guanambi",
-     "canal": "Portal Influência",
-     "views": 3499,
-     "url": "https://www.youtube.com/watch?v=UkO8_Cnoyqg",
-     "publicado": "2026-12-26T19:45:03Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "corinthians sylvinho retornar conversa": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "9ovACu2jn1g",
-     "titulo": "RICARDINHO ASSUME o COMANDO e INICIA REFORMULAÇÃO!| SYLVINHO REVELA CONVERSA| YURI no RIVAL?",
-     "canal": "Capitão Corintiano",
-     "views": 12493,
-     "likes": 393,
-     "comentarios": 20,
-     "publicado": "2026-12-26T14:43:51Z",
-     "duracao_s": 961,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=9ovACu2jn1g"
-    },
-    {
-     "id": "bMqhUYmFcWo",
-     "titulo": "Sylvinho revelou que conversou para voltar ao Corinthians. Por que não houve acordo?",
-     "canal": "Gazeta Fut",
-     "views": 1160,
-     "likes": 1,
-     "comentarios": 0,
-     "publicado": "2026-12-27T10:07:07Z",
-     "duracao_s": 4,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=bMqhUYmFcWo"
-    },
-    {
-     "id": "DTM0XrWyXXk",
-     "titulo": "Sylvinho revela conversa com o Corinthians em 2026 #shorts",
-     "canal": "Diário da Fiel",
-     "views": 1128,
-     "likes": 10,
-     "comentarios": 0,
-     "publicado": "2026-12-27T02:25:23Z",
-     "duracao_s": 46,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=DTM0XrWyXXk"
-    },
-    {
-     "id": "lAhcYDtheVU",
-     "titulo": "Sylvinho revela CONVERSA para voltar ao Corinthians em 2026",
-     "canal": "Diário Timão",
-     "views": 141,
-     "likes": 1,
-     "comentarios": 0,
-     "publicado": "2026-12-26T19:19:43Z",
-     "duracao_s": 46,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=lAhcYDtheVU"
-    },
-    {
-     "id": "yHhh4NGoql0",
-     "titulo": "SYLVINHO REVELA CONVERSA PARA VOLTAR AO CORINTHIANS E AGITA A TORCIDA! #Shorts",
-     "canal": "GSA TV",
-     "views": 9,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-26T21:42:46Z",
-     "duracao_s": 28,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=yHhh4NGoql0"
-    },
-    {
-     "id": "ezY4yIj7qEw",
-     "titulo": "Corinthians aposta em jovens da base para 2027 e novidades na comissão técnica | Corinthians 247",
-     "canal": "Corinthians 247 -  Noticias sobre o Timão",
-     "views": 4,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T08:00:01Z",
-     "duracao_s": 87,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ezY4yIj7qEw"
-    },
-    {
-     "id": "F-SFjNnG29k",
-     "titulo": "SYLVINHO ABRE O JOGO SOBRE VOLTA AO CORINTHIANS E REVELA O QUE ACONTECEU!",
-     "canal": "Timão Atual",
+     "id": "XTOw2xQM2D0",
+     "titulo": "VARELA da 26 metri! Flamengo 1-0 River Plate 😱 Master League PS1 ISS Pro 2 MOD ITA #shorts",
+     "canal": "PSITAmod",
      "views": 2,
      "likes": 0,
      "comentarios": 0,
-     "publicado": "2026-12-27T15:36:45Z",
-     "duracao_s": 151,
+     "publicado": "2026-12-27T10:58:53Z",
+     "duracao_s": 22,
      "live": false,
-     "url": "https://www.youtube.com/watch?v=F-SFjNnG29k"
-    },
-    {
-     "id": "93xWm96hoAU",
-     "titulo": "Cássio e Corinthians voltam a conversar? O que avançou para 2027",
-     "canal": "Raça Timão",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T16:30:39Z",
-     "duracao_s": 147,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=93xWm96hoAU"
+     "url": "https://www.youtube.com/watch?v=XTOw2xQM2D0"
     }
    ],
-   "consulta": "Corinthians Sylvinho retornar conversa",
-   "n_videos": 8,
-   "mais_de": false,
-   "views": 14937,
-   "top": [
-    {
-     "titulo": "RICARDINHO ASSUME o COMANDO e INICIA REFORMULAÇÃO!| SYLVINHO REVELA CONVERSA| YURI no RIVAL?",
-     "canal": "Capitão Corintiano",
-     "views": 12493,
-     "url": "https://www.youtube.com/watch?v=9ovACu2jn1g",
-     "publicado": "2026-12-26T14:43:51Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Sylvinho revelou que conversou para voltar ao Corinthians. Por que não houve acordo?",
-     "canal": "Gazeta Fut",
-     "views": 1160,
-     "url": "https://www.youtube.com/watch?v=bMqhUYmFcWo",
-     "publicado": "2026-12-27T10:07:07Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Sylvinho revela conversa com o Corinthians em 2026 #shorts",
-     "canal": "Diário da Fiel",
-     "views": 1128,
-     "url": "https://www.youtube.com/watch?v=DTM0XrWyXXk",
-     "publicado": "2026-12-27T02:25:23Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras danilo priorizando turquia": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "b4UqCPcx3Wc",
-     "titulo": "DANILO JÁ ESCOLHEU! 😱 Descartou a Turquia e quer o Palmeiras",
-     "canal": "Boletim Alviverde ",
-     "views": 1429,
-     "likes": 26,
-     "comentarios": 4,
-     "publicado": "2026-12-27T00:05:24Z",
-     "duracao_s": 47,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=b4UqCPcx3Wc"
-    },
-    {
-     "id": "ftN_Dx9FXEY",
-     "titulo": "Danilo descarta Turquia e Palmeiras trava em R$ 90,7 mi #Shorts",
-     "canal": "Fatos do Dia",
-     "views": 1044,
-     "likes": 13,
-     "comentarios": 2,
-     "publicado": "2026-12-26T21:19:43Z",
-     "duracao_s": 51,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ftN_Dx9FXEY"
-    },
-    {
-     "id": "QjQBKExx46Y",
-     "titulo": "5 propostas! Danilo descarta Turquia e quer voltar ao Palmeiras #shorts #futebol",
-     "canal": "JOGO AONDE PEQUENO?",
-     "views": 963,
-     "likes": 15,
-     "comentarios": 3,
-     "publicado": "2026-12-26T23:40:11Z",
-     "duracao_s": 53,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=QjQBKExx46Y"
-    },
-    {
-     "id": "E5HoqucPmO4",
-     "titulo": "DANILO RECUSOU A TURQUIA! Prioridade total ao Palmeiras #Shorts",
-     "canal": "Os Porko é Loko Radar",
-     "views": 695,
-     "likes": 12,
-     "comentarios": 0,
-     "publicado": "2026-12-27T14:00:35Z",
-     "duracao_s": 34,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=E5HoqucPmO4"
-    },
-    {
-     "id": "bK58wlXA8Xk",
-     "titulo": "Danilo descarta Turquia e segue priorizando retorno ao Palmeiras #Shorts",
-     "canal": "Noticias Show de Bola",
-     "views": 561,
-     "likes": 6,
-     "comentarios": 0,
-     "publicado": "2026-12-26T21:03:37Z",
-     "duracao_s": 55,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=bK58wlXA8Xk"
-    },
-    {
-     "id": "-b4cpu-eThU",
-     "titulo": "Danilo recusa jogar com Salah e só quer o Palmeiras!",
-     "canal": "Notícia em 30 Segundos",
-     "views": 266,
-     "likes": 7,
-     "comentarios": 0,
-     "publicado": "2026-12-27T15:00:09Z",
-     "duracao_s": 58,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=-b4cpu-eThU"
-    },
-    {
-     "id": "ZeWovIT56yY",
-     "titulo": "DANILO DESCARTA A TURQUIA! Quer o Palmeiras e Botafogo trava a negociação | Mercadão da Bola",
-     "canal": "Arquibancada e Resenha",
-     "views": 159,
-     "likes": 2,
-     "comentarios": 0,
-     "publicado": "2026-12-26T22:52:10Z",
-     "duracao_s": 94,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ZeWovIT56yY"
-    },
-    {
-     "id": "Ucz8RzIs41k",
-     "titulo": "BOMBA! 💣 Danilo disse NÃO à Turquia! Ele só quer o Palmeiras? 😱 #Shorts",
-     "canal": "Verdão em Debate",
-     "views": 96,
-     "likes": 3,
-     "comentarios": 2,
-     "publicado": "2026-12-27T10:20:19Z",
-     "duracao_s": 36,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Ucz8RzIs41k"
-    },
-    {
-     "id": "X0NIfXIy_vk",
-     "titulo": "Danilo descarta Turquia para esperar o Palmeiras",
-     "canal": "Viral do Dia",
-     "views": 12,
-     "likes": 1,
-     "comentarios": 0,
-     "publicado": "2026-12-27T15:00:33Z",
-     "duracao_s": 36,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=X0NIfXIy_vk"
-    },
-    {
-     "id": "aTkP6vGECfU",
-     "titulo": "JAIR É DO BOTAFOGO! DANILO RECUSA A TURQUIA, LUCAS MOURA RENOVA? | Giro do Mercado",
-     "canal": "Zona Mista FC",
-     "views": 7,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T16:21:16Z",
-     "duracao_s": 590,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=aTkP6vGECfU"
-    },
-    {
-     "id": "l1wID15FSCw",
-     "titulo": "DANILO RECUSOU A EUROPA PELO PALMEIRAS?! 😱 O BOTAFOGO TÁ ENCURRELADO",
-     "canal": "Mesa Quente FC",
-     "views": 2,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T14:57:44Z",
-     "duracao_s": 279,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=l1wID15FSCw"
-    },
-    {
-     "id": "0r4ybQrByb8",
-     "titulo": "BOMBA! 💣 DANILO disse NÃO à Turquia! Ele quer o Palmeiras! 😱",
-     "canal": "Verdão em Debate",
-     "views": 1,
-     "likes": 1,
-     "comentarios": 1,
-     "publicado": "2026-12-27T10:17:47Z",
-     "duracao_s": 409,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=0r4ybQrByb8"
-    },
-    {
-     "id": "mSHvSs3ynrw",
-     "titulo": "Palmeiras: Danilo descarta Turquia, São Paulo avança por Adson | Notícias do dia",
-     "canal": "Além das Quatro Linhas",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T11:00:05Z",
-     "duracao_s": 121,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=mSHvSs3ynrw"
-    },
-    {
-     "id": "AV1e4gnVLz8",
-     "titulo": "DANILO RECUSOU A TURQUIA! Prioridade é o Palmeiras, mas Botafogo trava | Os Porko é Loko Radar",
-     "canal": "Os Porko é Loko Radar",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T13:01:00Z",
-     "duracao_s": 309,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=AV1e4gnVLz8"
-    }
-   ],
-   "consulta": "Palmeiras Danilo priorizando Turquia",
-   "n_videos": 14,
-   "mais_de": false,
-   "views": 5235,
-   "top": [
-    {
-     "titulo": "DANILO JÁ ESCOLHEU! 😱 Descartou a Turquia e quer o Palmeiras",
-     "canal": "Boletim Alviverde ",
-     "views": 1429,
-     "url": "https://www.youtube.com/watch?v=b4UqCPcx3Wc",
-     "publicado": "2026-12-27T00:05:24Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Danilo descarta Turquia e Palmeiras trava em R$ 90,7 mi #Shorts",
-     "canal": "Fatos do Dia",
-     "views": 1044,
-     "url": "https://www.youtube.com/watch?v=ftN_Dx9FXEY",
-     "publicado": "2026-12-26T21:19:43Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "5 propostas! Danilo descarta Turquia e quer voltar ao Palmeiras #shorts #futebol",
-     "canal": "JOGO AONDE PEQUENO?",
-     "views": 963,
-     "url": "https://www.youtube.com/watch?v=QjQBKExx46Y",
-     "publicado": "2026-12-26T23:40:11Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo alberto contratacao rubro-negro": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "Kiz7KWF2TlU",
-     "titulo": "🔥 YURI ALBERTO: NEGOCIAÇÃO CAMINHA! 6 BILHÕES! FLAMENGO É O MAIS VALIOSO DO BRASIL! JOGO NO MARANHÃO",
-     "canal": "Mauro Sant Anna",
-     "views": 18213,
-     "likes": 1029,
-     "comentarios": 25,
-     "publicado": "2026-12-25T23:34:56Z",
-     "duracao_s": 1099,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Kiz7KWF2TlU"
-    },
-    {
-     "id": "RKeiieb-S1Q",
-     "titulo": "🚨💣 YURI ALBERTO VIRA ALVO DE DISPUTA! FLAMENGO, PALMEIRAS OU FENERBAHÇE? E AS RENOVAÇÕES...",
-     "canal": "Devoção Rubro Negra",
-     "views": 2002,
-     "likes": 151,
-     "comentarios": 2,
-     "publicado": "2026-12-26T21:30:15Z",
-     "duracao_s": 216,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=RKeiieb-S1Q"
-    },
-    {
-     "id": "kJ3Ro0FQisU",
-     "titulo": "🚨 R$ 2,2 MILHÕES POR MÊS! YURI ALBERTO VALE TODO ESSE INVESTIMENTO?",
-     "canal": "Fla Na Rede Oficial",
-     "views": 1313,
-     "likes": 51,
-     "comentarios": 3,
-     "publicado": "2026-12-26T18:28:23Z",
-     "duracao_s": 90,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=kJ3Ro0FQisU"
-    },
-    {
-     "id": "RmqhC5wV-Rc",
-     "titulo": "Flamengo impõe condição para contratar Yuri Alberto!",
-     "canal": "Plantão Direto",
-     "views": 1202,
-     "likes": 39,
-     "comentarios": 0,
-     "publicado": "2026-12-27T00:00:34Z",
-     "duracao_s": 11,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=RmqhC5wV-Rc"
-    }
-   ],
-   "consulta": "Flamengo Alberto contratação rubro-negro",
-   "n_videos": 4,
-   "mais_de": false,
-   "views": 22730,
-   "top": [
-    {
-     "titulo": "🔥 YURI ALBERTO: NEGOCIAÇÃO CAMINHA! 6 BILHÕES! FLAMENGO É O MAIS VALIOSO DO BRASIL! JOGO NO MARANHÃO",
-     "canal": "Mauro Sant Anna",
-     "views": 18213,
-     "url": "https://www.youtube.com/watch?v=Kiz7KWF2TlU",
-     "publicado": "2026-12-25T23:34:56Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "🚨💣 YURI ALBERTO VIRA ALVO DE DISPUTA! FLAMENGO, PALMEIRAS OU FENERBAHÇE? E AS RENOVAÇÕES...",
-     "canal": "Devoção Rubro Negra",
-     "views": 2002,
-     "url": "https://www.youtube.com/watch?v=RKeiieb-S1Q",
-     "publicado": "2026-12-26T21:30:15Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "🚨 R$ 2,2 MILHÕES POR MÊS! YURI ALBERTO VALE TODO ESSE INVESTIMENTO?",
-     "canal": "Fla Na Rede Oficial",
-     "views": 1313,
-     "url": "https://www.youtube.com/watch?v=kJ3Ro0FQisU",
-     "publicado": "2026-12-26T18:28:23Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "sao paulo adson negocia disputa": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "zcyfq7GfsHw",
-     "titulo": "ADSON NO SÃO PAULO? R$ 600 mil e 2 rivais na disputa!",
-     "canal": "Três Cores, Três Mundiais",
-     "views": 4,
-     "likes": 1,
-     "comentarios": 1,
-     "publicado": "2026-12-27T13:51:39Z",
-     "duracao_s": 147,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=zcyfq7GfsHw"
-    },
-    {
-     "id": "3h-n2IHlAf8",
-     "titulo": "SÃO PAULO FAZ PROPOSTA POR ADSON! Empréstimo com Vasco e disputa com Inter e Fortaleza",
-     "canal": "animacoesfutebol",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T14:05:12Z",
-     "duracao_s": 85,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=3h-n2IHlAf8"
-    }
-   ],
-   "consulta": "São Paulo Adson negocia disputa",
-   "n_videos": 2,
-   "mais_de": false,
-   "views": 4,
-   "top": [
-    {
-     "titulo": "ADSON NO SÃO PAULO? R$ 600 mil e 2 rivais na disputa!",
-     "canal": "Três Cores, Três Mundiais",
-     "views": 4,
-     "url": "https://www.youtube.com/watch?v=zcyfq7GfsHw",
-     "publicado": "2026-12-27T13:51:39Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "SÃO PAULO FAZ PROPOSTA POR ADSON! Empréstimo com Vasco e disputa com Inter e Fortaleza",
-     "canal": "animacoesfutebol",
-     "views": 0,
-     "url": "https://www.youtube.com/watch?v=3h-n2IHlAf8",
-     "publicado": "2026-12-27T14:05:12Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "sao paulo estrelas zico craques": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "cQAsRdHW7RI",
-     "titulo": "Jogo das Estrelas do Zico: veja os craques confirmados!",
-     "canal": "PernaPlays",
-     "views": 232,
-     "likes": 5,
-     "comentarios": 0,
-     "publicado": "2026-12-27T13:00:57Z",
-     "duracao_s": 44,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=cQAsRdHW7RI"
-    },
-    {
-     "id": "tg0ae-FC7eU",
-     "titulo": "HOJE TEM JOGO DAS ESTRELAS!",
-     "canal": "CURIOSO MUNDO ",
-     "views": 69,
-     "likes": 9,
-     "comentarios": 1,
-     "publicado": "2026-12-27T15:10:33Z",
-     "duracao_s": 34,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=tg0ae-FC7eU"
-    },
-    {
-     "id": "w_dRvY6B0Mc",
-     "titulo": "🔴 AO VIVO: JOGO DAS ESTRELAS DE ZICO | DIRETO DE SÃO PAULO | COM IMAGENS NO SPORTV E GE TV",
-     "canal": "Fla 1 ",
-     "views": 0,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-27T14:11:21Z",
-     "duracao_s": 0,
-     "live": true,
-     "url": "https://www.youtube.com/watch?v=w_dRvY6B0Mc"
-    }
-   ],
-   "consulta": "São Paulo Estrelas Zico craques",
-   "n_videos": 3,
-   "mais_de": false,
-   "views": 301,
-   "top": [
-    {
-     "titulo": "Jogo das Estrelas do Zico: veja os craques confirmados!",
-     "canal": "PernaPlays",
-     "views": 232,
-     "url": "https://www.youtube.com/watch?v=cQAsRdHW7RI",
-     "publicado": "2026-12-27T13:00:57Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "HOJE TEM JOGO DAS ESTRELAS!",
-     "canal": "CURIOSO MUNDO ",
-     "views": 69,
-     "url": "https://www.youtube.com/watch?v=tg0ae-FC7eU",
-     "publicado": "2026-12-27T15:10:33Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "🔴 AO VIVO: JOGO DAS ESTRELAS DE ZICO | DIRETO DE SÃO PAULO | COM IMAGENS NO SPORTV E GE TV",
-     "canal": "Fla 1 ",
-     "views": 0,
-     "url": "https://www.youtube.com/watch?v=w_dRvY6B0Mc",
-     "publicado": "2026-12-27T14:11:21Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "palmeiras sub-17 contratacao": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "uXqZEmJKWUo",
-     "titulo": "PRESENTE DE NATAL NO VERDÃO? SAIBA TUDO SOBRE A PROMESSA AFRICANA QUE PODE PINTAR NO PALMEIRAS",
-     "canal": "Enzo Francisco",
-     "views": 6716,
-     "likes": 254,
-     "comentarios": 6,
-     "publicado": "2026-12-26T02:49:32Z",
-     "duracao_s": 683,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uXqZEmJKWUo"
-    },
-    {
-     "id": "jylBbFKyrOk",
-     "titulo": "Palmeiras confia na contratação de joia senegalesa cobiçada pelo Barcelona #Shorts",
-     "canal": "Noticias Show de Bola",
-     "views": 1117,
-     "likes": 17,
-     "comentarios": 0,
-     "publicado": "2026-12-26T01:03:12Z",
-     "duracao_s": 62,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=jylBbFKyrOk"
-    },
-    {
-     "id": "uqyugx42KEk",
-     "titulo": "JOIA DISPUTADA COM O BARÇA! Palmeiras confiante por Dione, de 17 anos | Os Porko é Loko Radar",
-     "canal": "Os Porko é Loko Radar",
-     "views": 5,
-     "likes": 0,
-     "comentarios": 0,
-     "publicado": "2026-12-26T13:00:09Z",
-     "duracao_s": 334,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=uqyugx42KEk"
-    }
-   ],
-   "consulta": "Palmeiras Sub-17 contratação",
-   "n_videos": 3,
-   "mais_de": false,
-   "views": 7838,
-   "top": [
-    {
-     "titulo": "PRESENTE DE NATAL NO VERDÃO? SAIBA TUDO SOBRE A PROMESSA AFRICANA QUE PODE PINTAR NO PALMEIRAS",
-     "canal": "Enzo Francisco",
-     "views": 6716,
-     "url": "https://www.youtube.com/watch?v=uXqZEmJKWUo",
-     "publicado": "2026-12-26T02:49:32Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "Palmeiras confia na contratação de joia senegalesa cobiçada pelo Barcelona #Shorts",
-     "canal": "Noticias Show de Bola",
-     "views": 1117,
-     "url": "https://www.youtube.com/watch?v=jylBbFKyrOk",
-     "publicado": "2026-12-26T01:03:12Z",
-     "do_canal": false
-    },
-    {
-     "titulo": "JOIA DISPUTADA COM O BARÇA! Palmeiras confiante por Dione, de 17 anos | Os Porko é Loko Radar",
-     "canal": "Os Porko é Loko Radar",
-     "views": 5,
-     "url": "https://www.youtube.com/watch?v=uqyugx42KEk",
-     "publicado": "2026-12-26T13:00:09Z",
-     "do_canal": false
-    }
-   ]
-  }
- },
- "flamengo valioso ranking": {
-  "dia": "2026-12-27",
-  "resultado": {
-   "amostra": [
-    {
-     "id": "5V36-4-pKE0",
-     "titulo": "Danilo na TURQUIA! Flamengo é o clubes MAIS VALIOSO no Brasil! Yuri Alberto no Palmeiras?!",
-     "canal": "OPINA PORCO",
-     "views": 39406,
-     "likes": 1906,
-     "comentarios": 155,
-     "publicado": "2026-12-26T12:27:19Z",
-     "duracao_s": 1156,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=5V36-4-pKE0"
-    },
-    {
-     "id": "Kiz7KWF2TlU",
-     "titulo": "🔥 YURI ALBERTO: NEGOCIAÇÃO CAMINHA! 6 BILHÕES! FLAMENGO É O MAIS VALIOSO DO BRASIL! JOGO NO MARANHÃO",
-     "canal": "Mauro Sant Anna",
-     "views": 18213,
-     "likes": 1029,
-     "comentarios": 25,
-     "publicado": "2026-12-25T23:34:56Z",
-     "duracao_s": 1099,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Kiz7KWF2TlU"
-    },
-    {
-     "id": "svHEbAjCnXY",
-     "titulo": "Flamengo aparece como clube mais valioso do Brasil #shorts",
-     "canal": "Mengão Direto",
-     "views": 15566,
-     "likes": 28,
-     "comentarios": 8,
-     "publicado": "2026-12-25T21:05:14Z",
-     "duracao_s": 5,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=svHEbAjCnXY"
-    },
-    {
-     "id": "tJveMxEpZOA",
-     "titulo": "🚨MÍDIA PALMEIRENSE REVOLTADA! FLA O CLUBE MAIS VALIOSO NO BRASIL! \"NEM GANHANDO PRA PASSAR OS CARAS\"",
-     "canal": "Fla Champion",
-     "views": 13005,
-     "likes": 188,
-     "comentarios": 10,
-     "publicado": "2026-12-26T17:39:36Z",
-     "duracao_s": 950,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=tJveMxEpZOA"
-    },
-    {
-     "id": "l0P0HNB0PFo",
-     "titulo": "Flamengo lidera ranking de clubes mais valiosos do Brasil. flamengo é o maior clube do Brasil #crf",
-     "canal": "Zuco Mariano no mundo do futebol ",
-     "views": 6500,
-     "likes": 647,
-     "comentarios": 38,
-     "publicado": "2026-12-26T15:19:55Z",
-     "duracao_s": 107,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=l0P0HNB0PFo"
-    },
-    {
-     "id": "ftPLTdCIUJ0",
-     "titulo": "VOCÊS VIRAM ISSO? FLAMENGO DISPARA NO RANKING DOS CLUBES MAIS VALIOSOS DO BRASIL! #futebol #flamengo",
-     "canal": "FLA VIDA NEWS",
-     "views": 3405,
-     "likes": 408,
-     "comentarios": 19,
-     "publicado": "2026-12-26T10:00:26Z",
-     "duracao_s": 76,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ftPLTdCIUJ0"
-    },
-    {
-     "id": "581LkzfRDpE",
-     "titulo": "Flamengo lidera ranking dos clubes mais valiosos e Vasco fica de fora",
-     "canal": "FLAMENGUISTA ORIGINAL ",
-     "views": 2236,
-     "likes": 31,
-     "comentarios": 22,
-     "publicado": "2026-12-26T23:41:29Z",
-     "duracao_s": 17,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=581LkzfRDpE"
-    },
-    {
-     "id": "1YopfJlkexk",
-     "titulo": "R$ 6,2 BILHÕES?! 😱 O CLUBE MAIS VALIOSO DO BRASIL #flamengo #palmeiras",
-     "canal": "ZECTV",
-     "views": 1659,
-     "likes": 15,
-     "comentarios": 5,
-     "publicado": "2026-12-26T15:00:15Z",
-     "duracao_s": 18,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=1YopfJlkexk"
-    },
-    {
-     "id": "lCeqyBEfsIc",
-     "titulo": "Flamengo o mais valioso do Brasil #flamengo #futebol #futebolbrasileiro",
-     "canal": "388esportes ",
-     "views": 1221,
-     "likes": 13,
-     "comentarios": 3,
-     "publicado": "2026-12-26T16:33:48Z",
-     "duracao_s": 29,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=lCeqyBEfsIc"
-    },
-    {
-     "id": "KNBSEUsOp2g",
-     "titulo": "Flamengo é o time mais valioso do Brasil! Palmeiras vice denovo do Mengão 😂❤️🖤",
-     "canal": "Flavio costa silva",
-     "views": 1211,
-     "likes": 11,
-     "comentarios": 0,
-     "publicado": "2026-12-25T23:17:16Z",
-     "duracao_s": 44,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=KNBSEUsOp2g"
-    },
-    {
-     "id": "tqZk72zrodo",
-     "titulo": "Samuel Lino a €28 milhões: o mais valioso do Flamengo #shorts",
-     "canal": "Radar Rubro-Negro",
-     "views": 1210,
-     "likes": 39,
-     "comentarios": 0,
-     "publicado": "2026-12-25T23:05:24Z",
-     "duracao_s": 43,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=tqZk72zrodo"
-    },
-    {
-     "id": "GOKdHln6rPM",
-     "titulo": "Flamengo Clube Mais Valioso Do Brasil! #flamengo #palmeiras #futebol",
-     "canal": "Vamos Falar Do Mengão",
-     "views": 1135,
-     "likes": 12,
-     "comentarios": 9,
-     "publicado": "2026-12-26T10:00:03Z",
-     "duracao_s": 83,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=GOKdHln6rPM"
-    },
-    {
-     "id": "G-tz3k30CzE",
-     "titulo": "Clube mais valioso do Brasil: o que o Flamengo tem a mais",
-     "canal": "OPINA MENGÂO",
-     "views": 1129,
-     "likes": 26,
-     "comentarios": 1,
-     "publicado": "2026-12-26T14:30:06Z",
-     "duracao_s": 50,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=G-tz3k30CzE"
-    },
-    {
-     "id": "Q8UT4hOuO4Q",
-     "titulo": "Os 5 clubes mais valiosos do Brasil em 2026! 💰 #shorts",
-     "canal": "Nath na Área",
-     "views": 1116,
-     "likes": 16,
-     "comentarios": 0,
-     "publicado": "2026-12-26T17:43:42Z",
-     "duracao_s": 57,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=Q8UT4hOuO4Q"
-    },
-    {
-     "id": "jNolY5wijRg",
-     "titulo": "Flamengo mais valioso do Brasil: R$ 6,229 bilhões em ranking de 2026",
-     "canal": "FLAMENGO HOJE",
-     "views": 1089,
-     "likes": 3,
-     "comentarios": 1,
-     "publicado": "2026-12-26T02:34:53Z",
-     "duracao_s": 42,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=jNolY5wijRg"
-    },
-    {
-     "id": "fZkfZSqOwtY",
-     "titulo": "R$ 173 milhões! Samuel Lino é o mais valioso do Flamengo 🔴⚫ #flamengo #shorts",
-     "canal": "De Pai pra Filho Rubro-Negro",
-     "views": 1083,
-     "likes": 32,
-     "comentarios": 0,
-     "publicado": "2026-12-26T15:00:00Z",
-     "duracao_s": 45,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=fZkfZSqOwtY"
-    },
-    {
-     "id": "PuJOa0070M8",
-     "titulo": "Os 10 clubes mais valiosos do Brasil em 2026! 💰🔥",
-     "canal": "PernaPlays",
-     "views": 1019,
-     "likes": 9,
-     "comentarios": 2,
-     "publicado": "2026-12-25T17:28:06Z",
-     "duracao_s": 59,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=PuJOa0070M8"
-    },
-    {
-     "id": "nIWUyJZ44DQ",
-     "titulo": "Flamengo é o clube mais valioso do Brasil e tem Palmeiras no encalço; veja ranking #Shorts",
-     "canal": "Noticias Show de Bola",
-     "views": 1006,
-     "likes": 6,
-     "comentarios": 1,
-     "publicado": "2026-12-26T01:30:59Z",
-     "duracao_s": 29,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=nIWUyJZ44DQ"
-    },
-    {
-     "id": "dJUHPArlfbo",
-     "titulo": "R$ 6,2 BILHÕES! Flamengo é o clube mais valioso do Brasil 🔴⚫ #Flamengo #Shorts",
-     "canal": "Gigantes da Bola Documentários",
-     "views": 999,
-     "likes": 8,
-     "comentarios": 0,
-     "publicado": "2026-12-26T13:00:30Z",
-     "duracao_s": 30,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=dJUHPArlfbo"
-    },
-    {
-     "id": "4RULLjbMW-E",
-     "titulo": "Flamengo vale R$ 6,2 bilhões e é o clube mais valioso do Brasil #Shorts",
-     "canal": "Futebol Sem Limites",
-     "views": 984,
-     "likes": 33,
-     "comentarios": 0,
-     "publicado": "2026-12-25T21:09:34Z",
-     "duracao_s": 37,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=4RULLjbMW-E"
-    },
-    {
-     "id": "ds_Yzos9UdQ",
-     "titulo": "Samuel Lino vale R$ 173 MILHÕES! O mais valioso do Mengão #flamengo #samuellino #mengao #shorts",
-     "canal": "Canal GustaFla",
-     "views": 975,
-     "likes": 30,
-     "comentarios": 1,
-     "publicado": "2026-12-25T23:07:15Z",
-     "duracao_s": 31,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=ds_Yzos9UdQ"
-    },
-    {
-     "id": "sBe9bqfFlLY",
-     "titulo": "Flamengo lidera o ranking dos clubes mais valiosos do Brasil em 2026",
-     "canal": "Ipiaú TV",
-     "views": 962,
-     "likes": 19,
-     "comentarios": 0,
-     "publicado": "2026-12-27T09:04:03Z",
-     "duracao_s": 121,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=sBe9bqfFlLY"
-    },
-    {
-     "id": "wcje_HNBU0k",
-     "titulo": "clubes mais valiosos do Brasil #brasileirao #campeonatobrasileiro #palmeiras #flamengo #corinthians",
-     "canal": "Maycon Rodrigues",
-     "views": 951,
-     "likes": 7,
-     "comentarios": 0,
-     "publicado": "2026-12-26T23:22:28Z",
-     "duracao_s": 61,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=wcje_HNBU0k"
-    },
-    {
-     "id": "7udbbzwd5js",
-     "titulo": "Os clubes mais valiosos do Brasil #futebol #flamengo",
-     "canal": "Iranildo santoss",
-     "views": 608,
-     "likes": 3,
-     "comentarios": 1,
-     "publicado": "2026-12-26T16:46:03Z",
-     "duracao_s": 89,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=7udbbzwd5js"
-    },
-    {
-     "id": "qeePnBTIRqk",
-     "titulo": "R$ 6,229 bi! Flamengo é o mais valioso do Brasil, Palmeiras fica R$ 1 bi atrás #shorts #futebol",
-     "canal": "JOGO AONDE PEQUENO?",
-     "views": 604,
-     "likes": 2,
-     "comentarios": 1,
-     "publicado": "2026-12-25T21:20:04Z",
-     "duracao_s": 55,
-     "live": false,
-     "url": "https://www.youtube.com/watch?v=qeePnBTIRqk"
-    }
-   ],
-   "consulta": "Flamengo valioso ranking",
+   "consulta": "Flamengo River Plate ranking",
    "n_videos": 25,
    "mais_de": true,
-   "views": 117292,
+   "views": 59445,
    "top": [
     {
-     "titulo": "Danilo na TURQUIA! Flamengo é o clubes MAIS VALIOSO no Brasil! Yuri Alberto no Palmeiras?!",
-     "canal": "OPINA PORCO",
-     "views": 39406,
-     "url": "https://www.youtube.com/watch?v=5V36-4-pKE0",
-     "publicado": "2026-12-26T12:27:19Z",
+     "titulo": "A torcida do River está revoltada com o Flamengo por causa de um número. #flamengo",
+     "canal": "perfecfla ",
+     "views": 27991,
+     "url": "https://www.youtube.com/watch?v=xMh-RUAnRGg",
+     "publicado": "2026-12-27T20:35:07Z",
      "do_canal": false
     },
     {
-     "titulo": "🔥 YURI ALBERTO: NEGOCIAÇÃO CAMINHA! 6 BILHÕES! FLAMENGO É O MAIS VALIOSO DO BRASIL! JOGO NO MARANHÃO",
-     "canal": "Mauro Sant Anna",
-     "views": 18213,
-     "url": "https://www.youtube.com/watch?v=Kiz7KWF2TlU",
-     "publicado": "2026-12-25T23:34:56Z",
+     "titulo": "GABIGOL MUDOU A HISTÓRIA DO FLAMENGO, 2x1 no River Plate",
+     "canal": "Fut Falando",
+     "views": 8112,
+     "url": "https://www.youtube.com/watch?v=HkhT9Y56GgY",
+     "publicado": "2026-12-28T10:06:42Z",
      "do_canal": false
     },
     {
-     "titulo": "Flamengo aparece como clube mais valioso do Brasil #shorts",
-     "canal": "Mengão Direto",
-     "views": 15566,
-     "url": "https://www.youtube.com/watch?v=svHEbAjCnXY",
-     "publicado": "2026-12-25T21:05:14Z",
+     "titulo": "flamengo diz não e River Plate sondou pulgar de novo e agora o jogador disse não #flamengo #futebol",
+     "canal": "Zuco Mariano no mundo do futebol ",
+     "views": 3395,
+     "url": "https://www.youtube.com/watch?v=Perjzty310k",
+     "publicado": "2026-12-28T18:23:28Z",
      "do_canal": false
     }
    ]
   }
  },
- "sao paulo atacante contrato": {
-  "dia": "2026-12-27",
+ "palmeiras supercopa venda abre": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "y7UEio3fVvQ",
+     "titulo": "Palmeirense, já coloca o despertador! ⏰",
+     "canal": "Zaffira Palmeiras",
+     "views": 1559,
+     "likes": 39,
+     "comentarios": 1,
+     "publicado": "2026-12-27T18:46:00Z",
+     "duracao_s": 28,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=y7UEio3fVvQ"
+    },
+    {
+     "id": "KUEOM4Prdb0",
+     "titulo": "INGRESSOS DA SUPERCOPA: VENDA COMEÇA SEGUNDA, SÓ COM RECONHECIMENTO FACIAL #shorts",
+     "canal": "Briga no Topo",
+     "views": 1281,
+     "likes": 16,
+     "comentarios": 1,
+     "publicado": "2026-12-27T13:00:37Z",
+     "duracao_s": 35,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=KUEOM4Prdb0"
+    },
+    {
+     "id": "i4MKriCVsyE",
+     "titulo": "🚨 INGRESSO DE FLAMENGO X PALMEIRAS DEVE SAIR MAIS CARO NA SUPERCOPA! 🔴⚫🔥 #coemengao",
+     "canal": "Coé, Mengão!",
+     "views": 1155,
+     "likes": 20,
+     "comentarios": 0,
+     "publicado": "2026-12-27T23:30:06Z",
+     "duracao_s": 43,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=i4MKriCVsyE"
+    },
+    {
+     "id": "J-YRT-Wb7PU",
+     "titulo": "Flamengo ou Palmeiras: quem manda em final? Supercopa 2027 #shorts",
+     "canal": "Geografia do Gol",
+     "views": 1149,
+     "likes": 11,
+     "comentarios": 1,
+     "publicado": "2026-12-28T13:44:28Z",
+     "duracao_s": 34,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=J-YRT-Wb7PU"
+    },
+    {
+     "id": "Pnj3Q1UbEUo",
+     "titulo": "SUPERCOPA 2027: ingressos HOJE às 14h! Flamengo x Palmeiras em Brasília #Shorts",
+     "canal": "Radar da Série A",
+     "views": 1112,
+     "likes": 20,
+     "comentarios": 2,
+     "publicado": "2026-12-28T11:51:41Z",
+     "duracao_s": 46,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Pnj3Q1UbEUo"
+    },
+    {
+     "id": "HTVI0ySr15Q",
+     "titulo": "Ingressos da Supercopa hoje às 14h: quanto você paga? 😱🔴⚫ #Flamengo #Palmeiras #shorts",
+     "canal": "Manto Vivo CRF",
+     "views": 940,
+     "likes": 13,
+     "comentarios": 2,
+     "publicado": "2026-12-28T16:00:37Z",
+     "duracao_s": 31,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=HTVI0ySr15Q"
+    },
+    {
+     "id": "jreuMX-FjhM",
+     "titulo": "Venda de ingressos começa segunda! Mais no perfil. #Palmeiras #Flamengo #Supercopa",
+     "canal": "Marca o X",
+     "views": 865,
+     "likes": 19,
+     "comentarios": 1,
+     "publicado": "2026-12-27T19:47:47Z",
+     "duracao_s": 45,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=jreuMX-FjhM"
+    },
+    {
+     "id": "QtMBWqxS1rs",
+     "titulo": "Ingressos da Supercopa hoje: Flamengo x Palmeiras #shorts",
+     "canal": "Leon Bonifacio Bora Ferass",
+     "views": 715,
+     "likes": 3,
+     "comentarios": 0,
+     "publicado": "2026-12-28T11:00:04Z",
+     "duracao_s": 26,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=QtMBWqxS1rs"
+    },
+    {
+     "id": "N7x4Qj1AIEg",
+     "titulo": "Flamengo x Palmeiras: como comprar ingresso da Supercopa #shorts",
+     "canal": "Giro da Rodada",
+     "views": 619,
+     "likes": 7,
+     "comentarios": 2,
+     "publicado": "2026-12-27T19:00:32Z",
+     "duracao_s": 32,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=N7x4Qj1AIEg"
+    },
+    {
+     "id": "96t3bZqCXFA",
+     "titulo": "Supercopa: ingressos abrem hoje; jogos na TV | 28/12 #Flamengo #Palmeiras #Futebol",
+     "canal": "news esporte",
+     "views": 606,
+     "likes": 9,
+     "comentarios": 0,
+     "publicado": "2026-12-28T12:11:49Z",
+     "duracao_s": 41,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=96t3bZqCXFA"
+    },
+    {
+     "id": "s0B59GrCSNQ",
+     "titulo": "É HOJE, NAÇÃO! INGRESSO DA SUPERCOPA ÀS 14H! 🔴⚫",
+     "canal": "Nação em Foco com Gugu Rocha",
+     "views": 596,
+     "likes": 17,
+     "comentarios": 0,
+     "publicado": "2026-12-28T15:34:22Z",
+     "duracao_s": 44,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=s0B59GrCSNQ"
+    },
+    {
+     "id": "4gJVWYnTXiY",
+     "titulo": "VENDA DE INGRESSOS PARA A SUPERCOPA DO BRASIL ENTRE FLAMENGO E PALMEIRAS TEM DATA DEFINIDA!",
+     "canal": "OResenhaFutFC",
+     "views": 345,
+     "likes": 6,
+     "comentarios": 0,
+     "publicado": "2026-12-28T00:00:37Z",
+     "duracao_s": 51,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=4gJVWYnTXiY"
+    },
+    {
+     "id": "5nnIhk9Lteg",
+     "titulo": "Supercopa: sem cadastro facial, você NÃO compra ingresso! #Shorts",
+     "canal": "Palestra News",
+     "views": 227,
+     "likes": 4,
+     "comentarios": 1,
+     "publicado": "2026-12-28T15:58:43Z",
+     "duracao_s": 43,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=5nnIhk9Lteg"
+    },
+    {
+     "id": "mXBq55u5c5c",
+     "titulo": "Supercopa Rei: setores exclusivos para o Palmeiras na venda de segunda",
+     "canal": "Giro da Arquibancada",
+     "views": 203,
+     "likes": 1,
+     "comentarios": 1,
+     "publicado": "2026-12-27T19:52:46Z",
+     "duracao_s": 44,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=mXBq55u5c5c"
+    },
+    {
+     "id": "Y8wmPgorHl4",
+     "titulo": "Supercopa: ingressos hoje! Arias eleito melhor reforço e o mercado do Palmeiras",
+     "canal": "Avante Palmeiras",
+     "views": 196,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-28T12:28:27Z",
+     "duracao_s": 48,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Y8wmPgorHl4"
+    },
+    {
+     "id": "jKkBn0tzWjY",
+     "titulo": "Supercopa: venda de ingressos pra Palmeiras contra Flamengo COMEÇA",
+     "canal": "Diário Rubro-Negro",
+     "views": 183,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-27T15:36:45Z",
+     "duracao_s": 46,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=jKkBn0tzWjY"
+    },
+    {
+     "id": "eq8EoG2jFxU",
+     "titulo": "INGRESSOS pra Palmeiras x Flamengo na Supercopa: venda começa HOJE",
+     "canal": "Diário do Verdão",
+     "views": 170,
+     "likes": 3,
+     "comentarios": 0,
+     "publicado": "2026-12-27T15:41:13Z",
+     "duracao_s": 44,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=eq8EoG2jFxU"
+    },
+    {
+     "id": "qLwvEs6In3s",
+     "titulo": "INGRESSOS FLAMENGO X PALMEIRAS NA SUPERCOPA: VENDA HOJE ÀS 14H E CADASTRO FACIAL #jcesportebrasil",
+     "canal": "CACRJFLA",
+     "views": 136,
+     "likes": 5,
+     "comentarios": 1,
+     "publicado": "2026-12-28T18:15:33Z",
+     "duracao_s": 65,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=qLwvEs6In3s"
+    },
+    {
+     "id": "vdHt57nb6M8",
+     "titulo": "Flamengo x Palmeiras: ingressos da Supercopa 2027 à venda! 🔥",
+     "canal": "PernaPlays",
+     "views": 128,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-12-28T17:17:53Z",
+     "duracao_s": 55,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=vdHt57nb6M8"
+    },
+    {
+     "id": "fG5nye7YjJY",
+     "titulo": "JORNAL DA MANHÃ: PALMEIRAS TREINA, SUPERCOPA ÀS 14H E JOÃO PEDRO PREOCUPA! 🇧🇷🔥 #shorts",
+     "canal": "Futebol sem Fronteira",
+     "views": 112,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-28T10:01:41Z",
+     "duracao_s": 124,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=fG5nye7YjJY"
+    },
+    {
+     "id": "VHSNWRSIMH8",
+     "titulo": "Ingressos para Supercopa Rei 2027 começam a venda | Palmeiras 247",
+     "canal": "Palmeiras 247 - Tudo sobre o Porco",
+     "views": 63,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-27T14:30:03Z",
+     "duracao_s": 82,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VHSNWRSIMH8"
+    },
+    {
+     "id": "t36FDeYt2LU",
+     "titulo": "🎟️INGRESSOS DA SUPERCOPA — VENDA ABRE HOJE!💚#Palmeiras #SupercopaRei #ManeGarrincha #Ingressos ",
+     "canal": "SINAL VERDE SEP.",
+     "views": 29,
+     "likes": 5,
+     "comentarios": 3,
+     "publicado": "2026-12-28T14:31:51Z",
+     "duracao_s": 56,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=t36FDeYt2LU"
+    },
+    {
+     "id": "0yQFpJ45DOU",
+     "titulo": "HOJE 14H ABRE A FINAL! Já fez o cadastro facial, Nação? 🔴⚫ Bom dia, Nação #shorts",
+     "canal": "Pulso Rubro-Negro",
+     "views": 7,
+     "likes": 0,
+     "comentarios": 1,
+     "publicado": "2026-12-28T10:00:09Z",
+     "duracao_s": 51,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=0yQFpJ45DOU"
+    },
+    {
+     "id": "SAXNXMuUqME",
+     "titulo": "Palmeiras x Flamengo pela Supercopa Rei: venda abre nesta segunda",
+     "canal": "Tudo Mais Claro",
+     "views": 1,
+     "likes": 0,
+     "comentarios": 1,
+     "publicado": "2026-12-27T19:53:12Z",
+     "duracao_s": 45,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=SAXNXMuUqME"
+    },
+    {
+     "id": "Ql9z592d2wU",
+     "titulo": "Palmeiras x Flamengo pela Supercopa: vendas abrem na segunda-feira",
+     "canal": "Conecta e Descobre",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 1,
+     "publicado": "2026-12-27T19:52:07Z",
+     "duracao_s": 45,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Ql9z592d2wU"
+    }
+   ],
+   "consulta": "Palmeiras Supercopa venda abre",
+   "n_videos": 25,
+   "mais_de": true,
+   "views": 12397,
+   "top": [
+    {
+     "titulo": "Palmeirense, já coloca o despertador! ⏰",
+     "canal": "Zaffira Palmeiras",
+     "views": 1559,
+     "url": "https://www.youtube.com/watch?v=y7UEio3fVvQ",
+     "publicado": "2026-12-27T18:46:00Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "INGRESSOS DA SUPERCOPA: VENDA COMEÇA SEGUNDA, SÓ COM RECONHECIMENTO FACIAL #shorts",
+     "canal": "Briga no Topo",
+     "views": 1281,
+     "url": "https://www.youtube.com/watch?v=KUEOM4Prdb0",
+     "publicado": "2026-12-27T13:00:37Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🚨 INGRESSO DE FLAMENGO X PALMEIRAS DEVE SAIR MAIS CARO NA SUPERCOPA! 🔴⚫🔥 #coemengao",
+     "canal": "Coé, Mengão!",
+     "views": 1155,
+     "url": "https://www.youtube.com/watch?v=i4MKriCVsyE",
+     "publicado": "2026-12-27T23:30:06Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras patrick paula goias": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "7a3T0zSIS7o",
+     "titulo": "PATRICK DE PAULA NO VERDÃO!",
+     "canal": "futebol  Goiano em Destaque ",
+     "views": 1341,
+     "likes": 32,
+     "comentarios": 2,
+     "publicado": "2026-12-28T12:44:56Z",
+     "duracao_s": 12,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7a3T0zSIS7o"
+    },
+    {
+     "id": "6d8Asmxeudw",
+     "titulo": "PATRICK DE PAULA NO GOIÁS: REFORÇO OU APOSTA? VEJA O DEBATE!",
+     "canal": "futebol  Goiano em Destaque ",
+     "views": 768,
+     "likes": 61,
+     "comentarios": 5,
+     "publicado": "2026-12-28T18:15:10Z",
+     "duracao_s": 455,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=6d8Asmxeudw"
+    },
+    {
+     "id": "T4c51jjwU_w",
+     "titulo": "NERES NO PALMEIRAS?! Hugo Souza ameaçou o Yuri 😱⚽",
+     "canal": "Tiu do Fut",
+     "views": 28,
+     "likes": null,
+     "comentarios": 0,
+     "publicado": "2026-12-28T21:00:26Z",
+     "duracao_s": 107,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=T4c51jjwU_w"
+    }
+   ],
+   "consulta": "Palmeiras Patrick Paula Goiás",
+   "n_videos": 3,
+   "mais_de": false,
+   "views": 2137,
+   "top": [
+    {
+     "titulo": "PATRICK DE PAULA NO VERDÃO!",
+     "canal": "futebol  Goiano em Destaque ",
+     "views": 1341,
+     "url": "https://www.youtube.com/watch?v=7a3T0zSIS7o",
+     "publicado": "2026-12-28T12:44:56Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "PATRICK DE PAULA NO GOIÁS: REFORÇO OU APOSTA? VEJA O DEBATE!",
+     "canal": "futebol  Goiano em Destaque ",
+     "views": 768,
+     "url": "https://www.youtube.com/watch?v=6d8Asmxeudw",
+     "publicado": "2026-12-28T18:15:10Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "NERES NO PALMEIRAS?! Hugo Souza ameaçou o Yuri 😱⚽",
+     "canal": "Tiu do Fut",
+     "views": 28,
+     "url": "https://www.youtube.com/watch?v=T4c51jjwU_w",
+     "publicado": "2026-12-28T21:00:26Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "corinthians ricardinho reuniao funcionarios": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "7hK4POVAl1o",
+     "titulo": "Ricardinho se reúne com staff do Timão no CT Joaquim Grava #corinthians #vaicorinthians #timão #sccp",
+     "canal": "InfoTimão - Notícias e Vídeos do Corinthians ",
+     "views": 157,
+     "likes": 16,
+     "comentarios": 1,
+     "publicado": "2026-12-28T20:10:22Z",
+     "duracao_s": 69,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7hK4POVAl1o"
+    },
+    {
+     "id": "7JplcILZDT4",
+     "titulo": "Ricardinho tem primeira reunião após assumir cargo no Corinthians",
+     "canal": "Estadão Esportes",
+     "views": 117,
+     "likes": 6,
+     "comentarios": 0,
+     "publicado": "2026-12-28T20:41:54Z",
+     "duracao_s": 79,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=7JplcILZDT4"
+    }
+   ],
+   "consulta": "Corinthians Ricardinho reunião funcionários",
+   "n_videos": 2,
+   "mais_de": false,
+   "views": 274,
+   "top": [
+    {
+     "titulo": "Ricardinho se reúne com staff do Timão no CT Joaquim Grava #corinthians #vaicorinthians #timão #sccp",
+     "canal": "InfoTimão - Notícias e Vídeos do Corinthians ",
+     "views": 157,
+     "url": "https://www.youtube.com/watch?v=7hK4POVAl1o",
+     "publicado": "2026-12-28T20:10:22Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Ricardinho tem primeira reunião após assumir cargo no Corinthians",
+     "canal": "Estadão Esportes",
+     "views": 117,
+     "url": "https://www.youtube.com/watch?v=7JplcILZDT4",
+     "publicado": "2026-12-28T20:41:54Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo sandro alex projeta": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "MDtO9U54bmQ",
+     "titulo": "Alex Sandro projeta 2027 no Flamengo e revela bastidores de reforços #Shorts",
+     "canal": "Camisa 10 - Canal",
+     "views": 75,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-28T16:20:46Z",
+     "duracao_s": 46,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=MDtO9U54bmQ"
+    },
+    {
+     "id": "0bjy-HI5vBU",
+     "titulo": "Alex Sandro projeta 2027: \"Se não estivermos 100%, outros vão estar\"",
+     "canal": "Davizeracrf10",
+     "views": 68,
+     "likes": 1,
+     "comentarios": 0,
+     "publicado": "2026-12-28T19:38:36Z",
+     "duracao_s": 22,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=0bjy-HI5vBU"
+    },
+    {
+     "id": "WQyEKiCmPCg",
+     "titulo": "Alex Sandro revela bastidores no Flamengo e projeta ano de 2027",
+     "canal": "Fla Sem Boato",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-28T19:54:47Z",
+     "duracao_s": 38,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=WQyEKiCmPCg"
+    }
+   ],
+   "consulta": "Flamengo Sandro Alex projeta",
+   "n_videos": 3,
+   "mais_de": false,
+   "views": 143,
+   "top": [
+    {
+     "titulo": "Alex Sandro projeta 2027 no Flamengo e revela bastidores de reforços #Shorts",
+     "canal": "Camisa 10 - Canal",
+     "views": 75,
+     "url": "https://www.youtube.com/watch?v=MDtO9U54bmQ",
+     "publicado": "2026-12-28T16:20:46Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Alex Sandro projeta 2027: \"Se não estivermos 100%, outros vão estar\"",
+     "canal": "Davizeracrf10",
+     "views": 68,
+     "url": "https://www.youtube.com/watch?v=0bjy-HI5vBU",
+     "publicado": "2026-12-28T19:38:36Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Alex Sandro revela bastidores no Flamengo e projeta ano de 2027",
+     "canal": "Fla Sem Boato",
+     "views": 0,
+     "url": "https://www.youtube.com/watch?v=WQyEKiCmPCg",
+     "publicado": "2026-12-28T19:54:47Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "palmeiras bertinato goleiro renova": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "Jp0lzfBXoQA",
+     "titulo": "Bertinato FICA: goleiro renova com o Palmeiras até 2027",
+     "canal": "Diário do Verdão",
+     "views": 257,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-12-28T19:39:09Z",
+     "duracao_s": 44,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Jp0lzfBXoQA"
+    }
+   ],
+   "consulta": "Palmeiras Bertinato goleiro renova",
+   "n_videos": 1,
+   "mais_de": false,
+   "views": 257,
+   "top": [
+    {
+     "titulo": "Bertinato FICA: goleiro renova com o Palmeiras até 2027",
+     "canal": "Diário do Verdão",
+     "views": 257,
+     "url": "https://www.youtube.com/watch?v=Jp0lzfBXoQA",
+     "publicado": "2026-12-28T19:39:09Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "corinthians ricardinho executivo comissao": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "vbxBiSby1hg",
+     "titulo": "EXECUTIVO DE FUTEBOL RICARDINHO SE REÚNE COM COMISSÃO TÉCNICA E STAFF DO TIMÃO",
+     "canal": "Corinthians TV",
+     "views": 5561,
+     "likes": 825,
+     "comentarios": 45,
+     "publicado": "2026-12-28T18:36:21Z",
+     "duracao_s": 75,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=vbxBiSby1hg"
+    },
+    {
+     "id": "aKRcO3eR1aw",
+     "titulo": "🚨 Corinthians anuncia SAÍDA de 7 da comissão #shorts",
+     "canal": "Corinthians News",
+     "views": 484,
+     "likes": 14,
+     "comentarios": 0,
+     "publicado": "2026-12-28T20:26:42Z",
+     "duracao_s": 20,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=aKRcO3eR1aw"
+    },
+    {
+     "id": "yp8Dap48oXg",
+     "titulo": "Corinthians: Ricardinho comanda o Timão pra 2027! 😱 #corinthians #ricardinho #futebol",
+     "canal": "Futebol em Campo",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-28T20:08:43Z",
+     "duracao_s": 59,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=yp8Dap48oXg"
+    }
+   ],
+   "consulta": "Corinthians Ricardinho executivo comissão",
+   "n_videos": 3,
+   "mais_de": false,
+   "views": 6045,
+   "top": [
+    {
+     "titulo": "EXECUTIVO DE FUTEBOL RICARDINHO SE REÚNE COM COMISSÃO TÉCNICA E STAFF DO TIMÃO",
+     "canal": "Corinthians TV",
+     "views": 5561,
+     "url": "https://www.youtube.com/watch?v=vbxBiSby1hg",
+     "publicado": "2026-12-28T18:36:21Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "🚨 Corinthians anuncia SAÍDA de 7 da comissão #shorts",
+     "canal": "Corinthians News",
+     "views": 484,
+     "url": "https://www.youtube.com/watch?v=aKRcO3eR1aw",
+     "publicado": "2026-12-28T20:26:42Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Corinthians: Ricardinho comanda o Timão pra 2027! 😱 #corinthians #ricardinho #futebol",
+     "canal": "Futebol em Campo",
+     "views": 0,
+     "url": "https://www.youtube.com/watch?v=yp8Dap48oXg",
+     "publicado": "2026-12-28T20:08:43Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo valioso encalco": {
+  "dia": "2026-12-28",
   "resultado": {
    "amostra": [],
-   "consulta": "São Paulo atacante contrato",
+   "consulta": "Flamengo valioso encalço",
    "n_videos": 0,
    "mais_de": false,
    "views": 0,
    "top": []
+  }
+ },
+ "palmeiras cima vitor": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "VNGaPb2yXFs",
+     "titulo": "Vitor Roque caiu de 20 para 9 GOLS: a volta por cima vem em 2027?",
+     "canal": "Diário do Verdão",
+     "views": 303,
+     "likes": 5,
+     "comentarios": 0,
+     "publicado": "2026-12-28T11:17:27Z",
+     "duracao_s": 47,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=VNGaPb2yXFs"
+    }
+   ],
+   "consulta": "Palmeiras cima Vitor",
+   "n_videos": 1,
+   "mais_de": false,
+   "views": 303,
+   "top": [
+    {
+     "titulo": "Vitor Roque caiu de 20 para 9 GOLS: a volta por cima vem em 2027?",
+     "canal": "Diário do Verdão",
+     "views": 303,
+     "url": "https://www.youtube.com/watch?v=VNGaPb2yXFs",
+     "publicado": "2026-12-28T11:17:27Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "flamengo alberto yuri pessoalmente": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "V4GeTDBG_rA",
+     "titulo": "🎤 AO VIVO! YURI ALBERTO A CAMINHO DO RIO? FLAMENGO PREPARA UMA NOVA ERA PARA 2027!",
+     "canal": "FLAMANÍACO OFICIAL",
+     "views": 9067,
+     "likes": 244,
+     "comentarios": 5,
+     "publicado": "2026-12-28T08:14:01Z",
+     "duracao_s": 3515,
+     "live": true,
+     "url": "https://www.youtube.com/watch?v=V4GeTDBG_rA"
+    },
+    {
+     "id": "JDvXU4WNd8c",
+     "titulo": "Yuri Alberto vem ao Rio e pode fechar com o Flamengo por seis meses! Entenda!",
+     "canal": "CRF Express",
+     "views": 11,
+     "likes": 2,
+     "comentarios": 1,
+     "publicado": "2026-12-28T14:00:34Z",
+     "duracao_s": 141,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=JDvXU4WNd8c"
+    },
+    {
+     "id": "Xibj7PU6fX0",
+     "titulo": "LIVRE NO MERCADO! YURI ALBERTO ACEITA BAIXAR SALÁRIO NO FLA! #flamengo #shorts",
+     "canal": "Pulso da nação",
+     "views": 4,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-28T16:08:12Z",
+     "duracao_s": 36,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=Xibj7PU6fX0"
+    }
+   ],
+   "consulta": "Flamengo Alberto Yuri pessoalmente",
+   "n_videos": 3,
+   "mais_de": false,
+   "views": 9082,
+   "top": [
+    {
+     "titulo": "🎤 AO VIVO! YURI ALBERTO A CAMINHO DO RIO? FLAMENGO PREPARA UMA NOVA ERA PARA 2027!",
+     "canal": "FLAMANÍACO OFICIAL",
+     "views": 9067,
+     "url": "https://www.youtube.com/watch?v=V4GeTDBG_rA",
+     "publicado": "2026-12-28T08:14:01Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "Yuri Alberto vem ao Rio e pode fechar com o Flamengo por seis meses! Entenda!",
+     "canal": "CRF Express",
+     "views": 11,
+     "url": "https://www.youtube.com/watch?v=JDvXU4WNd8c",
+     "publicado": "2026-12-28T14:00:34Z",
+     "do_canal": false
+    },
+    {
+     "titulo": "LIVRE NO MERCADO! YURI ALBERTO ACEITA BAIXAR SALÁRIO NO FLA! #flamengo #shorts",
+     "canal": "Pulso da nação",
+     "views": 4,
+     "url": "https://www.youtube.com/watch?v=Xibj7PU6fX0",
+     "publicado": "2026-12-28T16:08:12Z",
+     "do_canal": false
+    }
+   ]
+  }
+ },
+ "corinthians nascimento sub-17 guilherme": {
+  "dia": "2026-12-28",
+  "resultado": {
+   "amostra": [
+    {
+     "id": "gdlw9JanTWw",
+     "titulo": "Corinthians promove técnico do Sub-17 para a comissão de Clarence Seedorf",
+     "canal": "Taquaritinga Notícias",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "publicado": "2026-12-28T17:47:49Z",
+     "duracao_s": 33,
+     "live": false,
+     "url": "https://www.youtube.com/watch?v=gdlw9JanTWw"
+    }
+   ],
+   "consulta": "Corinthians Nascimento sub-17 Guilherme",
+   "n_videos": 1,
+   "mais_de": false,
+   "views": 0,
+   "top": [
+    {
+     "titulo": "Corinthians promove técnico do Sub-17 para a comissão de Clarence Seedorf",
+     "canal": "Taquaritinga Notícias",
+     "views": 0,
+     "url": "https://www.youtube.com/watch?v=gdlw9JanTWw",
+     "publicado": "2026-12-28T17:47:49Z",
+     "do_canal": false
+    }
+   ]
   }
  }
 }
