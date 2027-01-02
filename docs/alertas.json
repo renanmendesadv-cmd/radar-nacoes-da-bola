@@ -1,6 +1,44 @@
 {
- "atualizado_em": "2027-01-01T00:49:31.563471+00:00",
+ "atualizado_em": "2027-01-02T00:49:16.722880+00:00",
  "alertas": [
+  {
+   "id": "Wdih1gBBtYA",
+   "tema": "Reforço do Palmeiras, Lucas Barbosa 'fura apresentação' e canta hino do clube na virada",
+   "clubes": [
+    "Palmeiras"
+   ],
+   "origem": "Pauta do radar",
+   "formato_em_alta": "Shorts",
+   "sugestao": "Short de 30 a 60 s com a sua opinião ou reação (poste o mesmo vídeo como Reels no Instagram)",
+   "dica_do_canal": "Seu canal quase não tem Shorts: é uma chance de testar o formato com um assunto que já está bombando.",
+   "n_videos": 2,
+   "views": 21960,
+   "velocidade": 44.1,
+   "engajamento": 3.4,
+   "engajamento_pct": 7.9,
+   "ganho_hora": null,
+   "exemplos": [
+    {
+     "titulo": "NOVO REFORÇO PARA 2027, LUVAS BARBOSA JÁ CANTOU O HINO DO PALMEIRAS NA VIRADA DE ANO!",
+     "canal": "Um Palmeirense",
+     "views": 21954,
+     "url": "https://www.youtube.com/watch?v=Wdih1gBBtYA",
+     "formato": "Shorts",
+     "views_hora": 1879
+    },
+    {
+     "titulo": "Será que o Lucas Barbosa tá feliz que vai jogar no Palmeiras?",
+     "canal": "Eu quero ver Gol",
+     "views": 6,
+     "url": "https://www.youtube.com/watch?v=MxCXhwIpdi4",
+     "formato": "Shorts",
+     "views_hora": 1
+    }
+   ],
+   "gancho": "Reforço do Palmeiras, Lucas Barbosa 'fura apresentação' e canta hino do clube na virada. Todo mundo vai falar do óbvio; eu vou falar do que ninguém percebeu.",
+   "avisado_em": "2027-01-02T00:49:16.722880+00:00",
+   "pelo_vigia": true
+  },
   {
    "id": "TOSYBInPn3k",
    "tema": "Top Melhores Momentos do Cruzeiro em 2026 #shorts #futebol #ranking #top5 #memes",
